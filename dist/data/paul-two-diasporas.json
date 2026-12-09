@@ -58,12 +58,14 @@
         {
           "src": "assets/photo-5-0.svg",
           "caption": "第二聖殿重建模型",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "second-temple.jpg"
         },
         {
           "src": "assets/photo-5-1.svg",
           "caption": "古代猶太離散地圖",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "jewish-diaspora-map.jpg"
         }
       ]
     },
@@ -79,22 +81,26 @@
         {
           "src": "assets/photo-6-0.svg",
           "caption": "西坡里考古遺址",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "sepphoris.jpg"
         },
         {
           "src": "assets/photo-6-1.svg",
           "caption": "拿撒勒",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "nazareth.jpg"
         },
         {
           "src": "assets/photo-6-2.svg",
           "caption": "希伯來聖經手稿",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "hebrew-bible.jpg"
         },
         {
           "src": "assets/photo-6-3.svg",
           "caption": "七十士譯本手稿",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "septuagint.jpg"
         }
       ]
     },
@@ -110,17 +116,20 @@
         {
           "src": "assets/photo-7-0.svg",
           "caption": "希臘文猶太墓碑",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "greek-jewish-tombstone.jpg"
         },
         {
           "src": "assets/photo-7-1.svg",
           "caption": "七枝燈臺墓碑",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "menorah-tombstone.jpg"
         },
         {
           "src": "assets/photo-7-2.svg",
           "caption": "希伯來文墓碑",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "hebrew-tombstone.jpg"
         }
       ]
     },
@@ -136,12 +145,14 @@
         {
           "src": "assets/photo-8-0.svg",
           "caption": "公元70年耶路撒冷圍城",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "jerusalem-ad70.jpg"
         },
         {
           "src": "assets/photo-8-1.svg",
           "caption": "提多凱旋門浮雕",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "arch-of-titus.jpg"
         }
       ]
     },
@@ -167,12 +178,14 @@
         {
           "src": "assets/photo-10-0.svg",
           "caption": "巴比倫塔木德",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "babylonian-talmud.jpg"
         },
         {
           "src": "assets/photo-10-1.svg",
           "caption": "希臘文次經",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "greek-apocrypha.jpg"
         }
       ]
     },
@@ -228,12 +241,14 @@
         {
           "src": "assets/photo-15-0.svg",
           "caption": "大數古羅馬遺址",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "tarsus.jpg"
         },
         {
           "src": "assets/photo-15-1.svg",
           "caption": "使徒保羅肖像",
-          "placeholder": true
+          "placeholder": true,
+          "suggestedFilename": "apostle-paul.jpg"
         }
       ]
     },
