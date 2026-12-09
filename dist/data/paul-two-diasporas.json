@@ -56,15 +56,15 @@
       "diagram": "assets/diagram-5.svg",
       "images": [
         {
-          "src": "assets/photo-5-0.svg",
+          "src": "assets/paul-two-diasporas/second-temple.jpg",
           "caption": "第二聖殿重建模型",
-          "placeholder": true,
+          "placeholder": false,
           "suggestedFilename": "second-temple.jpg"
         },
         {
-          "src": "assets/photo-5-1.svg",
+          "src": "assets/paul-two-diasporas/jewish-diaspora-map.jpg",
           "caption": "古代猶太離散地圖",
-          "placeholder": true,
+          "placeholder": false,
           "suggestedFilename": "jewish-diaspora-map.jpg"
         }
       ]
