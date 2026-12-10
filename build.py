@@ -40,3 +40,7 @@ for size in (192,512):
     for y in (65,82,99,116):
         d.line((43*s,y*s,84*s,y*s), fill='#a78a66',width=int(3*s));d.line((108*s,y*s,149*s,y*s),fill='#a78a66',width=int(3*s))
     im.save(p/f'assets/icon-{size}.png')
+
+# Restore the original ordered presentation after regenerating the initial data.
+import runpy
+runpy.run_path('fidelity.py')
