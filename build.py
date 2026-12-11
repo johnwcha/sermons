@@ -44,3 +44,5 @@ for size in (192,512):
 # Restore the original ordered presentation after regenerating the initial data.
 import runpy
 runpy.run_path('fidelity.py')
+
+runpy.run_path('translation_review.py')

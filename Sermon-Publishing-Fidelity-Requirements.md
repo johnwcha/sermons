@@ -1,7 +1,7 @@
 # Sermon Library — Content Preservation & Publishing Requirements
 ## 講道研讀網站：原始對話內容與版面保留規範
 
-Status: documented observations; implementation pending approval.
+Status: R01–R10 implemented; R11 approved for translation review.
 Reference: https://sermon-library-zh.johnwcha.chatgpt.site
 Repository: https://github.com/johnwcha/sermons
 Baseline: original Chinese translation of “Why Is Paul So Hard to Understand?”, all 17 sections and appendix, together with the supplied English transcript.
@@ -23,7 +23,9 @@ Publish the original response faithfully, not a summary or redesigned transcript
 | R09 | Original English, Greek and Hebrew are omitted. | Retain all original-language terminology, script, diacritics, transliteration and bilingual names. Future translations should include relevant original terms where useful; do not silently add speculative material to an archived verbatim translation. |
 | R10 | Overall website layout differs from chat. | Preserve section headings, paragraphs, emphasis, horizontal rules, quotations, lists, tables, images, cards, grids and diagrams as faithfully as browser and mobile layouts permit. No condensation or unapproved reordering. |
 
-## Proposed data model (not yet implemented)
+| R11 | Translator commentary inserted into the sermon translation changes the speaker’s voice. | Translate the original English faithfully and sentence by sentence, preserving person, tone, claims, questions and emphasis. Do not add qualifiers such as「講者認為」or「按照講者的說法」unless present in the source. Clearly separate translator notes, historical caveats, and supplemental diagrams/tables from sermon body; check each section against the English and preserve the English unchanged. |
+
+## Data model
 Each sermon contains ordered sections with original title, timestamp range and ordered content blocks. Each block has a stable id and type, e.g. paragraph, quote, list, table, image, gallery, diagram, callout, heading, divider. Store the original content and formatting metadata, and render blocks in sequence. Preserve English transcript separately with section-level alignment; when paragraph-level alignment is available, retain it without changing either language's words. For dual-language view, keep Chinese visual blocks at their original positions; use stacked layout on smaller screens.
 
 Illustrative JSON:
@@ -59,7 +61,7 @@ This is an example schema, not actual source text or a required exact implementa
 8. Report any unresolved discrepancies explicitly. Do not claim verbatim fidelity if original image bytes or visual details are missing.
 
 ## Future translation guideline
-Use the same workflow for every new sermon. Include useful English, Greek and Hebrew original terms with Traditional Chinese translations, preserving original scripts and transliterations. Distinguish the speaker's statements from editorial notes and supplementary research.
+Use the same workflow for every new sermon. Include useful English, Greek and Hebrew original terms with Traditional Chinese translations, preserving original scripts and transliterations. Distinguish the speaker's statements from editorial notes and supplementary research. Translator annotations must be explicitly labeled 「譯者補註（非原講道正文）」. Preserve the speaker’s original first-person narration, and do not silently correct disputed claims or transcript anomalies; explain them separately.
 
 ## Scope of this document
-This is a requirements and acceptance checklist, not authorization to modify the site. No website or repository changes were performed as part of documenting these observations.
+This is a requirements and acceptance checklist. R11 was approved for implementation and source comparison on 2026-12-11.
