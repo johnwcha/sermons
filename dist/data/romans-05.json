@@ -1,0 +1,840 @@
+{
+  "id": "romans-05",
+  "title": "羅馬書第五課｜當基督徒成了恨惡神的人",
+  "englishTitle": "When Christians Become God-Haters · Romans 1:18–32",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-05.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 1:18–32",
+  "sourcePrefix": "romans-05/",
+  "translationFile": "source/romans-05/Romans-05-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "全章的結語與詩篇五十篇",
+      "englishTitle": "Closing the chapter with Psalm 50",
+      "timestamp": "00:03–02:55",
+      "blocks": [
+        {
+          "id": "r05-1-1",
+          "type": "paragraph",
+          "text": "我知道我們在《羅馬書》第一章花的時間實在多得出奇，不過今天就會講完了。從某些方面來說，這一章我們上了好幾課，今天這一課在情感上、在文化上，可能最叫人難以接受。保羅向來說話直截了當，這回他正面談到罪，尤其是性方面的越軌行為（sexual perversion）。"
+        },
+        {
+          "id": "r05-1-2",
+          "type": "paragraph",
+          "text": "我相信，性方面的越軌行為和淫亂，是我們這個時代最嚴重、也最突出的問題。為甚麼呢？恐怖主義固然危及我們的性命和肢體，淫亂卻危及我們的靈魂，因而也危及我們永恆的前途。"
+        },
+        {
+          "id": "r05-1-3",
+          "type": "paragraph",
+          "text": "這問題使世界分裂，也使我們的國家分裂。它使教會分裂，給教會帶來極深的傷害。有些歷史最悠久、最為人熟知的基督教宗派，近來竟為了淫亂這個問題分裂了。他們這樣背離神、背離祂的誡命，實在令人震驚。"
+        },
+        {
+          "id": "r05-1-4",
+          "type": "paragraph",
+          "text": "我想先讀一段詩篇。這段話很刺痛人心，也跟今天的課很有關係。是《詩篇》五十篇16至23節。"
+        },
+        {
+          "id": "r05-1-5",
+          "type": "quote",
+          "text": "可是神對惡人說：「你有甚麼權利宣講我的律法，把我的約掛在嘴邊？你那麼恨惡受教，把我的話拋到背後。你看見賊就跟他結夥，跟行淫的人同夥。你放任自己的口說惡言，驅使自己的舌頭行詭詐。你坐著說自己親人的壞話，毀謗你同母的兄弟。"
+        },
+        {
+          "id": "r05-1-6",
+          "type": "quote",
+          "text": "「你做這些事，難道我要默不作聲嗎？哦，你大概以為我跟你一模一樣。我卻要責備你，當面指控你。你們這些忘記神的人，要好好想想，因為我要把你們撕碎，沒有人能救你們。凡以感謝為祭獻上的，就是尊榮我。那走正路的人，我要讓他看見神的救恩。」"
+        }
+      ],
+      "images": [],
+      "en": "I know we've spent an inordinate amount of time in chapter 1 of Romans, but today we'll conclude it. Now, in some ways, today's lesson might be the most emotionally and culturally challenging of the several lessons we've had on this chapter because Paul, never one to mince words, deals headon with sin and especially with sexual perversion. And I believe that sexual perversion and sexual immorality is the single most serious and dominant issue of our time. And this is because while terrorism is certainly a danger to life and limb, sexual immorality is a danger to our souls and therefore to our eternal futures. It's an issue that's not just divided the world and and and our nation. It's divided and deeply damaged the church in an astounding turn away from God, away from his commandments. Some of the longest standing, most recognized Christian denominations have recently split over the issue of sexual immorality. Now, I want to begin by quoting a portion of a psalm that is quite poignant and pertinent to our lesson today. It's Psalm 50 16- 23. But to the wicked, God says, \"What right do you have to proclaim my laws or take my covenant on your lips?\" When you so hate to receive instruction, and you fling my words behind you. When you see a thief, you join up with him. You throw your lot in with adulterers. You give your mouth free reign for evil and harness your tongue to deceit. You sit and speak against your kins kinsmen. You slander your own mother's son. When you do such things, should I stay silent? Oh, you may have thought I was just like you, but I will rebuke and indict you to your face. Consider this, you who forget God, for I will tear you to pieces with no one to save you. Whoever offers thanksgiving as his sacrifice honors me. And to him who goes the right way, I will show the salvation of God."
+    },
+    {
+      "id": "2",
+      "title": "我們憑甚麼倚靠神的約？",
+      "englishTitle": "What right do we have?",
+      "timestamp": "02:55–04:21",
+      "blocks": [
+        {
+          "id": "r05-2-1",
+          "type": "paragraph",
+          "text": "這首詩問，我們恨惡接受神的教導，反倒像詩裡說的，把神的話「拋到你背後」，那麼，誰還有甚麼權利倚靠神所立的約呢？"
+        },
+        {
+          "id": "r05-2-2",
+          "type": "paragraph",
+          "text": "讓我用今天的話來說。你說自己已經奉耶穌基督（Jesus Christ）的名得救了，卻不願遵守神的律法，不願順從聖經的真理。神說，祂要引領那行得正的人得到救恩。"
+        },
+        {
+          "id": "r05-2-3",
+          "type": "paragraph",
+          "text": "我們要是避開神的話，怎麼知道甚麼是對的？要是背棄祂的妥拉（Torah），又怎麼知道呢？妥拉可是用了多達六百個涉及人類各種活動的案例，把是非對錯界定得清清楚楚。"
+        },
+        {
+          "id": "r05-2-4",
+          "type": "paragraph",
+          "text": "從某個意義上說，接下來我們要聽保羅講的，就是針對這首詩所作的猶太式米德拉什（midrash），或者你也可以說，是一篇講道。他寫《羅馬書》這一段時，心裡很可能正想著這段經文。"
+        }
+      ],
+      "images": [],
+      "en": "What right, this psalm asks, does anyone have to depend on God's covenants when we hate to receive God's instructions and instead we fling God's word behind you. It says, let me say that in modern terms. You say you've been saved in the name of Jesus Christ, but you don't want to obey God's laws. You don't want to comply with the truth of the Bible. It is the person who does right that God says he will guide to salvation. How do we know what right is if we shun God's word? If we turn our backs on his Torah, where right and wrong are clearly defined in as many as 600 case examples of human activity. In a sense, what we are about to hear Paul say is a Jewish midrash or a sermon if you would on this psalm. probably he had this passage in script of scripture in mind when he pinned this portion of the book of Romans."
+    },
+    {
+      "id": "3",
+      "title": "朗讀羅馬書一章18至32節",
+      "englishTitle": "Reading Romans 1:18–32",
+      "timestamp": "04:21–07:27",
+      "blocks": [
+        {
+          "id": "r05-3-1",
+          "type": "paragraph",
+          "text": "請把聖經翻到《羅馬書》第一章。我們從18節看到末了。用《猶太人全本聖經》（Complete Jewish Bible）的，請翻到1402頁。《羅馬書》第一章，從14節開始，哦，是18節。《猶太人全本聖經》1402頁。"
+        },
+        {
+          "id": "r05-3-2",
+          "type": "quote",
+          "text": "從天上顯明出來的，是神的忿怒，向著人一切的不敬虔和邪惡，就是那些以邪惡不斷壓制真理的人。因為關於神，人所能知道的，對他們來說明明可見，是神讓他們看得明白的。"
+        },
+        {
+          "id": "r05-3-3",
+          "type": "quote",
+          "text": "自從宇宙受造以來，祂那些看不見的特質，就是祂永恆的大能和神性，一直都清晰可見，因為從祂所造的萬物就能夠領會。所以他們無可推諉。他們雖然知道神是誰，卻不把祂當作神來榮耀祂，也不感謝祂。反倒思想變得虛妄，沒有辨識力的心也昏暗了。"
+        },
+        {
+          "id": "r05-3-4",
+          "type": "quote",
+          "text": "他們自稱有智慧，卻成了愚昧人。他們竟拿不朽之神的榮耀，去換些不過是仿照必死的人、飛鳥、走獸和爬蟲做成的像。"
+        },
+        {
+          "id": "r05-3-5",
+          "type": "quote",
+          "text": "因此，神就任憑他們順著心中卑污的私慾，彼此糟蹋身體，做出羞恥的事。他們把神的真理換成虛假，敬拜、事奉受造之物，取代了造物主。願頌讚歸給祂，直到永遠。阿們！"
+        },
+        {
+          "id": "r05-3-6",
+          "type": "quote",
+          "text": "因此，神就任憑他們陷在可恥的情慾裡。女人把自然的性關係換成違反自然的。男人也一樣，放棄了與異性自然的關係，彼此慾火中燒。男人跟男人行可恥的事，在自己身上受到與他們的倒行逆施相稱的懲罰。"
+        },
+        {
+          "id": "r05-3-7",
+          "type": "quote",
+          "text": "換句話說，他們既然認為神不值得去認識，神就任憑他們照著自己毫無價值的想法，去做不合宜的事。他們充滿了各樣的不義、邪惡、貪婪和敗德，滿心是嫉妒、兇殺、爭吵、欺詐和惡意。他們說閒話，毀謗人，恨惡神，蠻橫、驕傲、自誇，圖謀惡事，違背父母，無知、無信、無情、無憐憫。"
+        },
+        {
+          "id": "r05-3-8",
+          "type": "quote",
+          "text": "哦，他們再清楚不過了，神公義的判決是，做這些事的人該死。可是他們自己一直做，還為同樣這麼做的人喝采。"
+        }
+      ],
+      "images": [],
+      "en": "So open your Bibles to Romans chapter 1. We're going to look at verse 18 onto the end. If you have a complete Jewish Bible, it's page 1402. Romans chapter 1 starting at verse 14 rather 18 page 1402 in a complete Jewish Bible what is revealed is God's anger from heaven against all the godlessness wickedness of people who in their wickedness keep suppressing the truth because what is known about God's God is plain to them since God has made it plain to them. For ever since the creation of the universe, his invisible qualities, both his eternal power and his divine nature have been clearly seen because they can be understood from what he's made. Therefore, they have no excuse because although they know who God is, they do not glorify him as God or thank him. On the contrary, they have become futile in their thinking. Their un undescerning hearts have become darkened. Claiming to be wise, they've become fools. In fact, they've exchanged the glory of the immortal God for mere images like a mortal human being or like birds or or animals and reptiles. This is why God has given them up to the vileeness of their hearts lusts, to the shameful misuse of each other's bodies. They have exchanged the truth of God for falsehood by worshiping and serving the created things rather than the creator. Praise be he forever. Amen. This is why God has given them up to degrading passions so that their women exchange natural sexual relations for the unnatural. Likewise, the men giving up natural relations with the opposite sex, they burn with passion for one another. Men committing shameful acts with other men and receiving in their own persons the penalty appropriate to their perversion. In other words, since they have not considered God worth knowing, God's given them up to their worthless ways of thinking so that they do improper things. They are filled with every kind of wickedness, evil, greed, and vice stuffed with jealousy, murder, quarreling, dishonesty, and ill will. They're gossips, slanderers, haters of God. They are insolent, arrogant, boastful. They plan evil schemes. They disobey their parents. They're brainless, faithless, heartless, and ruthless. Oh, they know well enough God's righteous decree that people who do such things deserve to die. Yet, not only do they keep doing them, they applaud others who do the same."
+    },
+    {
+      "id": "4",
+      "title": "道德如何一步步敗壞",
+      "englishTitle": "Moral degeneration",
+      "timestamp": "07:27–09:50",
+      "blocks": [
+        {
+          "id": "r05-4-1",
+          "type": "paragraph",
+          "text": "讓我把保羅在《羅馬書》第一章這一段的結論告訴大家。一個人反叛神，否認自己需要倚靠神和祂的誡命，就必然會經歷一個道德逐漸敗壞的過程。"
+        },
+        {
+          "id": "r05-4-2",
+          "type": "paragraph",
+          "text": "往往這個人根本沒察覺自己正經歷這種敗壞。同樣常見的是，這位男士或女士雖然在走下坡，看起來卻很健康，跟當地那個自鳴得意的社會，跟那個自認是道德真理源頭的政府，都完全合拍。換句話說，在那個日漸敗壞的人眼中，一切都好得很，因為大家都在做同樣的事，看起來也都差不多。"
+        },
+        {
+          "id": "r05-4-3",
+          "type": "paragraph",
+          "text": "也請留意，保羅這話並非單對外邦人說，也非單對猶太人說。這是一句適用於全人類的概括性陳述。明白嗎？可是，他這封信既然是特別寫給羅馬（Rome）的信徒，顯然他們當中可能有人也捲進了這種道德敗壞。他沒有挑出哪一群人來痛罵。這話適用於每個人，從福音的信息來看，尤其適用於信徒群體。"
+        },
+        {
+          "id": "r05-4-4",
+          "type": "paragraph",
+          "text": "從另一個角度看，第18節保羅提到神向人一切的不敬虔和邪惡發怒，到了本章快結束的地方，保羅就把甚麼叫作不敬虔、甚麼叫作邪惡具體說明了。人落到道德敗壞的地步，除了自己，誰也不能怪。"
+        }
+      ],
+      "images": [],
+      "en": "Let me give you Paul's bottom line to this portion of Romans chapter 1. It is that the man who rebelss against God and he denies his dependence upon God and his commandments inevitably becomes subject to a process of moral degeneration. Often this moral degeneration is not something that the man realizes is happening to him. And equally as often, it is because his or her degenerative condition looks to be healthy and fully in tune with a self-satisfied local society and a government that believes that it's the source of moral truth. In other words, all looks fine and well to the degenerating man because everybody else is doing the same thing and it looks about the same way. Please also notice that Paul is not speaking only to Gentiles or only to Jews. Rather, it is a general statement that applies to all humanity in general. All right? And yet since his letter is specifically to the believers in Rome, so apparently some of them may be caught up in this moral degeneration. So he is not picking out any particular group to rail against. This applies to everyone, especially the believing community in light of the gospel message. And in another sense, what we see is that in verse 18, when Paul speaks of God's anger against all the godlessness, the wickedness of the people, later towards the end of this chapter, Paul defines what godlessness and wickedness look like and that people people have no one else to blame for their degenerative moral condition than themselves."
+    },
+    {
+      "id": "5",
+      "title": "「是魔鬼叫我做的」",
+      "englishTitle": "The devil made me do it",
+      "timestamp": "09:50–11:01",
+      "blocks": [
+        {
+          "id": "r05-5-1",
+          "type": "paragraph",
+          "text": "幾十年前，我想你們有些人還記得，有位喜劇演員叫弗利普・威爾遜（Flip Wilson）。他演短劇時常說一句名言。"
+        },
+        {
+          "id": "r05-5-2",
+          "type": "quote",
+          "text": "是魔鬼叫我做的！（The devil made me do it.）"
+        },
+        {
+          "id": "r05-5-3",
+          "type": "paragraph",
+          "text": "對呀，每次都很好笑。可是看來許多基督徒還真相信，自己行為不端、自己作惡，甚至別人作惡，都是撒但在他們生命中活動的結果。保羅可沒這麼說，聖經也沒這麼說。魔鬼可以引誘，卻沒有能力強迫。人是心甘情願去作惡的。所以《羅馬書》第一章這整段，把不敬虔和邪惡的責任直接放在每一個罪人肩上，沒有推給撒但。"
+        }
+      ],
+      "images": [],
+      "en": "You know, many decades ago, I think some of you will remember, there was a comedian named Flip Wilson who often used a famous line in his skits. The devil made me do it. Yeah. And it was always funny. But it seems that many Christians indeed believe that their own bad behavior or their own wickedness, even the wickedness of others, is the result of Satan's activity in their lives. You know, Paul makes no such claim to that. And neither does the Bible. The devil may tempt, but he does not have the power to coersse. humans willingly do evil. And so this entire section of Romans chapter 1 places the responsibility for godlessness and wickedness not upon Satan but directly upon the shoulders of each sinner."
+    },
+    {
+      "id": "6",
+      "title": "從大自然認識神",
+      "englishTitle": "Natural law and Psalm 19",
+      "timestamp": "11:01–13:03",
+      "blocks": [
+        {
+          "id": "r05-6-1",
+          "type": "paragraph",
+          "text": "上回我們稍稍談過，我還要再說一次。從保羅的觀點來看，沒有人能辯稱自己不知道自己在反叛神。人要在神眼中行得正，所需要知道的關於神的事，都顯明在神的創造裡了。"
+        },
+        {
+          "id": "r05-6-2",
+          "type": "paragraph",
+          "text": "讓我換個詞來說。神的屬性顯明在大自然（nature）裡。當然，我們得明白，這裡的大自然包括神以創造大能造出來的一切看得見、摸得著的東西。"
+        },
+        {
+          "id": "r05-6-3",
+          "type": "paragraph",
+          "text": "保羅究竟是甚麼意思？這種想法到底合不合理？這些問題引起了許多爭論。說到底，亞馬遜叢林（Amazon jungle）深處一個與世隔絕的部落，你怎麼能指望他們認識神呢？"
+        },
+        {
+          "id": "r05-6-4",
+          "type": "paragraph",
+          "text": "但毫無疑問，這可不是保羅想出來的甚麼新教義。他那個時代的猶太教普遍也是這樣相信的，因為這是《希伯來聖經》的一項基本信條。有人稱這原則為自然律（natural law）。我覺得這名稱很恰當。《詩篇》十九篇就是個好例子。十九篇1至5節。"
+        },
+        {
+          "id": "r05-6-5",
+          "type": "quote",
+          "text": "交給樂長。大衛的詩。諸天宣告神的榮耀，穹蒼述說祂雙手的作為。日日發出言語，夜夜顯露知識。沒有言語，沒有一個字，也聽不見它們的聲音，它們的準繩卻遍及全地，它們的話傳到世界的盡頭。"
+        }
+      ],
+      "images": [],
+      "en": "Although we lightly touched on it last time, I want to repeat that from Paul's viewpoint, no one can plead that they do not know that they are rebelling against God. Because what needs to be known about God, that they might do right in his eyes, is revealed in God's creation. Let me say that using a different term. God's attributes are revealed in nature. Assuming we understand that nature is everything that is visible and tangible and that is the result of God's creative force. There has been much debate over just what Paul means by this and whether such a thought is even reasonable. I mean, after all, how can some isolated tribe in the middle of the Amazon jungle be expected to know God? But without doubt, this is not some new doctrine that Paul's come up with. Judaism in general in his day believed the same way because it was a basic tenant of the Hebrew Bible. Some refer to this principle as the principle of natural law. And I think it's an appropriate label. A good example of this is found in Psalm 19. Psalm 19 1-5. For the leader, a psalm of David. The heavens declare the glory of God. The dome of the sky speaks the work of his hands. Every day it utters speech. Every night it reveals knowledge. without speech, without a word, without their voices being heard, their line goes out throughout all the earth and their words to the end of the world."
+    },
+    {
+      "id": "7",
+      "title": "受造之物好比神的影子",
+      "englishTitle": "Creation as a shadow",
+      "timestamp": "13:03–14:49",
+      "blocks": [
+        {
+          "id": "r05-7-1",
+          "type": "paragraph",
+          "text": "你看，神為了顯明自己，做了一件只有祂才能做的事。祂這樣把自己顯明出來，就是創造。事實上，受造界，這大地、天空、宇宙、人類、大自然，跟神的屬性如此相像，我們甚至可以說，受造界就像神經過時投下的影子。"
+        },
+        {
+          "id": "r05-7-2",
+          "type": "paragraph",
+          "text": "《創世記》一章27節豈不是告訴我們，神照著自己的形像造了人嗎？人是神造的。所以我們是一個形像，是祂的影子。可是你知道，影子本身並非造物主。有造物主存在，有祂在場，才有那個影子。"
+        },
+        {
+          "id": "r05-7-3",
+          "type": "paragraph",
+          "text": "影子永遠沒法自己產生，也無法獨立存在。影子本身沒有生命。看起來它好像有生命，其實那生命是在投下影子的那一位裡面。正因如此，神塑造了亞當（Adam）這個人的影子以後，還得把自己的生命吹進他裡面。"
+        }
+      ],
+      "images": [],
+      "en": "So you see, God has acted in a way that only he could in order to disclose himself. And this disclosure of his is the creation. In fact, the creation, the earth, the sky, the universe, humanity, nature so closely resembles God's attributes that it is possible to say that the creation is like a shadow of God passing by. Are we not told in Genesis 1:27 that God made mankind in his image? Man is of God's creation. So we are an image. We are a shadow of him. But you know the shadow itself is not the creator and the shadow is merely the result of the existence and the presence of the creator. A shadow can never generate itself. It can't exist by itself. A shadow has no life of itself. Whatever life it seems to have is actually contained in the creator of that shadow. And because this is true, God had to breathe life from himself into that human shadow Adam after he formed him."
+    },
+    {
+      "id": "8",
+      "title": "從窗外的景色想到造物主",
+      "englishTitle": "The view from my window",
+      "timestamp": "14:49–16:52",
+      "blocks": [
+        {
+          "id": "r05-8-1",
+          "type": "paragraph",
+          "text": "所以保羅能滿有把握地說，所有人，所有人，生來就知道神存在，也知道祂基本的屬性，因為這一切都可以從大自然看出來。"
+        },
+        {
+          "id": "r05-8-2",
+          "type": "paragraph",
+          "text": "多少次我仰望夜空，站在那裡驚歎，這夜空竟無邊無際！那一片幽黑的太空，那千百萬個光點，變化何等繁多，延伸得何等遼闊！更常有的是，一天裡我會好幾次停下來，單單望著辦公室窗外，看那水面燦爛的藍，看那些花草樹木美得驚人的綠，心想，怎麼會這麼美呢？可是，受造之物可能比造它的那一位更美、更壯麗嗎？永遠不可能。"
+        },
+        {
+          "id": "r05-8-3",
+          "type": "paragraph",
+          "text": "諷刺的是，人類要是單憑大自然給我們的線索去認識神，結果卻很糟。我們本該敬拜神、榮耀神，到頭來卻可能去敬拜受造之物，敬拜大自然，取代了造物主。"
+        },
+        {
+          "id": "r05-8-4",
+          "type": "paragraph",
+          "text": "說到底，自從亞當和夏娃（Eve）在伊甸園（Garden of Eden）墮落，我們就有了向惡的傾向。這使我們天生就傾向於拒絕對神的真認識，轉向自己造的神明。這就是人類的困境。只有一帖藥能治，就是基督的福音。"
+        }
+      ],
+      "images": [],
+      "en": "Therefore, Paul can say with confidence that all humans all humans have an innate understanding not only of God's existence but of his basic attributes because they could it can all be seen in nature. I mean, how often I've looked into the night sky and stood aruck at the infinite nature of it and at the variation and extent of that black ether and those millions of pinpoints of light. Even more often, I'll I'll I'll pause several times during the day to just gaze out my office window at the glorious blue of the water and the stunning greens of the plants and the trees and wonder how beautiful it is. And yet, can a creation ever be more beautiful and magnificent than its creator? Never. And yet, ironically, when humanity depends solely upon taking our cues from nature as concerns God, we get bad results. We're supposed to worship and glorify God. Instead, we can wind up worshiping the created things, worshiping nature instead of the creator. I mean, essentially humans, because of our evil inclinations that began in the Garden of Eden with the fall of Adam and Eve, we're wired to reject a true knowledge of God and instead turn to gods of our own making. This is the human dilemma. There's only one cure for it, the gospel of Christ."
+    },
+    {
+      "id": "9",
+      "title": "「認識神」是甚麼意思？",
+      "englishTitle": "Knowing God",
+      "timestamp": "16:52–19:30",
+      "blocks": [
+        {
+          "id": "r05-9-1",
+          "type": "paragraph",
+          "text": "再看第21節。第21節解釋，人不肯承認神本來是怎樣的一位，也不肯照祂的身分敬拜祂，這才使他們思想變得虛妄，心也昏暗了。"
+        },
+        {
+          "id": "r05-9-2",
+          "type": "paragraph",
+          "text": "我們得知道，保羅談到從大自然認識神，那個「認識」的意思非常有限。人可以意識到有神，單憑觀察大自然卻永遠無法跟祂建立個人的關係。人往往不去尋求神，不把神當神來承認，倒轉向偶像，轉向我們親手造出來的東西。"
+        },
+        {
+          "id": "r05-9-3",
+          "type": "paragraph",
+          "text": "在希臘思想裡，「認識神」（to know God）比較是指領會祂、察知祂的本相。這是對理性知識的渴望。在希伯來思想裡，認識神更多是指親自敬拜祂、榮耀祂，藉此以行動承認祂。"
+        },
+        {
+          "id": "r05-9-4",
+          "type": "paragraph",
+          "text": "這裡我們就看見保羅採用希伯來思維方式的鮮明證據。他解釋認識神究竟是怎麼回事，又解釋這種認識在人當中應當怎樣表現出來，就是向祂獻上讚美和敬拜。這點在這裡尤其明顯。"
+        },
+        {
+          "id": "r05-9-5",
+          "type": "paragraph",
+          "text": "所以，那些以為認識神主要是動動腦筋的人，其實思想已經變得虛妄了。他們陶醉在自己以為很有智慧的想法裡，其實他們是愚昧人。他們愚昧的結果就是自己欺騙自己，憑著那一身所謂的智慧，開始拿真的去換假的。他們選擇把榮耀歸給別人，或者歸給飛鳥、走獸、爬蟲。實際上他們是藉著形像來做這件事，就是人、飛鳥、走獸和爬蟲的偶像。"
+        }
+      ],
+      "images": [],
+      "en": "But then in verse 21, verse 21 explains that it is the refusal of humans to recognize God for who he is and to worship him as such that leads to them becoming futile in their thinking and having their hearts darkened. We need to be aware that when Paul speaks of knowing God from nature, that means it in a very limited sense. People can have an awareness of God but never establish a personal relationship with him just by looking at nature. Instead of seeking God and acknowledging God as God, humanity tends instead to turn to idols, items of our own creation. In Greek thought, to know God more meant to apprehend and to perceive him as he really is. It's a desire for intellectual knowledge. But in Hebrew thought, to know God more means to actively acknowledge him by worshiping and glorifying him in a personal way. Thus, we are we we see the shining evidence of Paul's Hebrew thought patterns, especially apparent in his explanation of what knowing God amounts to and how it ought to manifest itself among humans as praise and worship unto him. So those who think that knowing God is primarily an intellectual exercise have actually become futile in their thinking even though they are so enamored with what they believe are their wise thoughts but in fact they're fools. The result of their foolishness is they've become selfdeceived and they begin to exchange the authentic for the fake in all their supposed wisdom. They choose to give glory to other human beings or to birds or animals or reptiles. And actually this is done using images, idols of humans and birds and animals and reptiles."
+    },
+    {
+      "id": "10",
+      "title": "拿真的去換假的",
+      "englishTitle": "Exchanging the real for the imitation",
+      "timestamp": "19:30–22:14",
+      "blocks": [
+        {
+          "id": "r05-10-1",
+          "type": "paragraph",
+          "text": "這種邪惡的交換，拿敬拜真神去換敬拜假貨，敬拜受造之物的形像，是舊約常談的題目。《詩篇》一百零六篇就是個例子。那裡談到以色列人出埃及（Egypt）途中造的金牛犢。一百零六篇19、20節這樣說。"
+        },
+        {
+          "id": "r05-10-2",
+          "type": "quote",
+          "text": "他們在何烈山（Horeb）造了一頭牛犢，敬拜一尊金屬鑄成的像。就這樣，他們拿自己的榮耀換了一頭吃草的牛的形像。"
+        },
+        {
+          "id": "r05-10-3",
+          "type": "paragraph",
+          "text": "總括來說，保羅說，一個人拒絕承認以色列（Israel）的神是真神、是造物主，是因為他自己選擇這樣做。他這樣做是出於自己的邪惡。他完全沒有藉口，因為不管嘴上怎麼說、行為怎麼樣，他生來就知道有這位真神。"
+        },
+        {
+          "id": "r05-10-4",
+          "type": "paragraph",
+          "text": "直到差不多三百年前，才有人知道無神論（atheism）這回事。無神論者再三發誓，說自己甚麼神都不拜，實際上卻頌揚自己是世上最高等的存在，是一切生物中最優越的。這就洩露了實情，他們拜的無非是自己。他們不願意別人展示任何神存在的證據，因為一看見，良心就會刺痛。他們寧可安安穩穩地躲在自己編造的想像世界裡。"
+        },
+        {
+          "id": "r05-10-5",
+          "type": "paragraph",
+          "text": "無神論這個宗教，對，它是個宗教，敬拜的是自己。更有甚者，那些所謂才華橫溢的科學家，堅持宇宙和生命不知怎地就自發地、自己產生了。保羅說有些人自稱有智慧，反成了愚昧人，今天這話就應驗在他們身上。當然，保羅絕對想像不到竟有人不相信有神明、有靈界，因為他那個時代沒有這種人。可是把他的話用在這裡，真是再貼切不過了。"
+        }
+      ],
+      "images": [],
+      "en": "Now this idea of this wicked exchanging the worshiping of the true God for worshiping fakes, images of created things is a frequent Old Testament subject. An example is Psalm 106 when the subject is the golden calf created by the Israelites during their exodus from Egypt. In Psalm 106 19 and 20 it says in Horeb they fashioned a cast a calf. They worshiped a cast metal image. Thus they exchanged their glory for the image of an ox that eats grass. So to sum it up, Paul is saying that a human who refuses to acknowledge the God of Israel as the true God and creator does so because they choose to do so. They do it from their own wickedness. They have utterly no excuse for it because despite what they might say or do, they innately know of the true God. And now, while atheism was not known until barely 300 years ago, in fact, while atheists swear up and down that they don't worship any god at all, in fact, while they celebrate themselves as the highest beings in existence, the most superior of all living things. And this belies the truth that they are simply worshiping themselves. They don't want anyone else displaying any evidence of God because it pricks their conscience when they see it. They prefer to stay safely ensconced in their makebelieve self-made world. The religion of atheism and yes it's a religion is of worship of self. Even more are so-called brilliant scientists who insist that the creation of the universe and life was just somehow spontaneous, self-produced are in modern times the fulfillment of Paul's words about those who claim to be wise but they become fools. Now, while Paul would never have imagined of people who don't believe in gods and in the spirit world because no such people existed in his day, in fact, that application couldn't be more spot-on."
+    },
+    {
+      "id": "11",
+      "title": "神「任憑」他們是甚麼意思？",
+      "englishTitle": "God gave them up",
+      "timestamp": "22:14–25:36",
+      "blocks": [
+        {
+          "id": "r05-11-1",
+          "type": "paragraph",
+          "text": "現在我們要進入《羅馬書》第一章的一段話。有些宗派、有些牧師，還有為數眾多而且越來越多的會眾，幾乎完全拒絕了這段話。我相信這段所涉及的，也許是當代最重大的危險、最叫人困擾的問題。這裡談的是同性性行為（homosexuality）和其他形式的性方面的越軌行為，並且嚴厲地譴責這些事。"
+        },
+        {
+          "id": "r05-11-2",
+          "type": "paragraph",
+          "text": "不過，在談這個問題之前，第24節說了一件既重要又有爭議的事。第一，第24節解釋了神為甚麼到了某個地步，就會把人交給他們自己的罪。祂這樣做，是因為他們無可推諉。第18至23節的每一句話都在為第24節鋪路。"
+        },
+        {
+          "id": "r05-11-3",
+          "type": "paragraph",
+          "text": "第二，我們得正視「神已經任憑他們」（God has given them up）這句話的意思。這是甚麼意思？神已經任憑他們。有些英譯本說神「棄絕了」（abandoned），有的說神「把他們交了出去」（turned them over），還有的說神「把他們交付了」（delivered them）。這些翻的都是希臘文 paraditoy。每一種英譯都很符合這個字的字面意思，用不著咬文嚼字。"
+        },
+        {
+          "id": "r05-11-4",
+          "type": "paragraph",
+          "text": "這話是說，人存心拒絕神，結果神就撇下他們，任由他們陷入道德敗壞和邪惡中。可是，「撇下」或「交出去」究竟是甚麼意思？難道神只是鬆開手，讓該發生的事就這麼發生嗎？換句話說，祂相當被動嗎？還是祂在這過程中更主動一些？"
+        },
+        {
+          "id": "r05-11-5",
+          "type": "paragraph",
+          "text": "我們回頭看舊約，找找「交出去」、「神撇下他們，任憑他們……」這類相同的用語。舊約這樣用的時候，往往是在說以色列悖逆的時候。在那些情況下，神除了突然轉過身去，不再賜福給以色列，還推了他們一把，把他們推向仇敵，推向他們應得的刑罰。這有點像法官判了罪犯有罪，接著把他交給獄卒關起來。"
+        },
+        {
+          "id": "r05-11-6",
+          "type": "paragraph",
+          "text": "那麼，這些拒絕神的惡人，神把他們交給了甚麼呢？經文說祂把他們交出去。交給甚麼？他們在世上所受的刑罰是甚麼？就是被交給自己心中道德敗壞的私慾。經文就是這麼告訴我們的。"
+        }
+      ],
+      "images": [],
+      "en": "But now we enter that portion of Romans chapter 1 that has been all but rejected by some denominations or pastors, a large growing number of congregation members. It's the portion that I believe is perhaps the most important dangers and bedoubling of the modern era. It's the portion that deals with homosexuality and other forms of sexual perversion and it severely denounces it. But before we deal with that, verse 24 says something important and controversial. First, verse 24 explains that the reason that at some point God will turn people over to their sins is this. He does it because they have no excuse. Everything from verses 18- 23 has set the stage for verse 24. Now second, we have to face what it means by God has given them up. What does that mean? God's given them up. Now some English versions say God's abandoned. Others say God's turned them over. Yet others say God's delivered them. These all trans translate the Greek word paraditoy. And each one of these English translations fits pretty well with the literal meaning of this word. So there's no need to quibble. What's being said is that God abandoned people to their moral degeneration and wickedness as a result of their intentional rejection of him. But what does abandon or hand over mean? I mean, does God just sort of let go and he just allows whatever is going to happen to happen? In other words, something rather passive action or is he more active in the process? Well, when we look in the Old Testament and to where the same term handed over, God abandoned them to something like that. When we find in the Old Testament, it's used that way. Often it's speaking of Israel when they're in rebellion. And in those cases, it's not simply that God suddenly merely turned his back on Israel and stopped blessing them, but rather that he also gives them a nudge towards their enemies and their deserved punishment. You know, it's a little like the judge who convicts a criminal criminal, then he hands them over to the jailer for incarceration. Now, what has God given these wicked people who reject him over to? Says he turns them over to. What does he turn them over to? What's their earthly punishment? Is to be turned over to their morally depraved lusts of their heart. That's what we're told."
+    },
+    {
+      "id": "12",
+      "title": "誰作主？",
+      "englishTitle": "Who is master?",
+      "timestamp": "25:36–27:46",
+      "blocks": [
+        {
+          "id": "r05-12-1",
+          "type": "paragraph",
+          "text": "記得，聖經用「心」（heart）這個詞時，指的是人的理智所在，就是人的心思（mind）。在整個聖經時代，人們都相信思考是在心臟這個器官裡進行的。"
+        },
+        {
+          "id": "r05-12-2",
+          "type": "paragraph",
+          "text": "保羅在這裡表達的是第二聖殿時期猶太教一個大家都很熟悉的原則。人要麼事奉造他的主，要麼服事自己向惡的傾向。也就是說，人總得選擇事奉、順服神，或是服事、順從自己。沒有第三條路，沒有中間地帶。"
+        },
+        {
+          "id": "r05-12-3",
+          "type": "paragraph",
+          "text": "這個法利賽人（Pharisees）和愛色尼人都認同的原則，耶舒亞（Yeshua）也接受，也這樣教導。《馬太福音》六章24節。"
+        },
+        {
+          "id": "r05-12-4",
+          "type": "quote",
+          "text": "沒有人能給兩個主人當奴僕。你要麼恨第一個，愛第二個，要麼輕看第二個，忠於第一個。你不能既做神的奴僕，又做金錢的奴僕。"
+        },
+        {
+          "id": "r05-12-5",
+          "type": "paragraph",
+          "text": "拉比教導說，要麼你的心控制你，要麼你控制你的心。也就是說，要麼你的心叫你臣服，要麼你叫你的心臣服。意思是，當你的心、你的思想控制你時，神就無法控制你了。"
+        },
+        {
+          "id": "r05-12-6",
+          "type": "paragraph",
+          "text": "拉比為甚麼說義人必須制伏自己的心呢？因為神在聖經裡，在《耶利米書》十七章9節這樣教導他們。"
+        },
+        {
+          "id": "r05-12-7",
+          "type": "quote",
+          "text": "人心比甚麼都詭詐，而且病入膏肓。誰能測透呢？"
+        }
+      ],
+      "images": [],
+      "en": "Now remember, when the term heart is used in the holy scriptures, it's referring to the seat of intellect, to the human mind, which during the entire biblical era was believed to occur in the heart organ. What Paul is expressing here is a well understood Jewish principle from second temple Judaism. It is that a man must serve either his creator or serve his own evil inclination. That is a human will always choose either to serve and obey God or to serve and obey ourself. There's no third way. There's no middle ground. Yeshua accepted and taught this same principle that both the Pharisees and the essence agreed upon. Matthew 6:24, \"No one can be a slave to two masters. For ye will either hate the first and love the second or scorn the second and be loyal to the first. You can't be a slave to both God and money.\" The rabbis taught that either your heart controls you or you control your heart. That is your heart either brings you under subjection or you bring your heart under subjection. with the idea being that when your heart, your mind controls you, then God cannot. Why did the rabbis say that a righteous person must bring their hearts into subjection? Because in holy scripture, God taught them in Jeremiah 17:9, the heart is more deceitful than anything else. and it's mortally sick. Who can fathom it?"
+    },
+    {
+      "id": "13",
+      "title": "「在心裡說」與「對心說」",
+      "englishTitle": "In the heart and to the heart",
+      "timestamp": "27:46–30:04",
+      "blocks": [
+        {
+          "id": "r05-13-1",
+          "type": "paragraph",
+          "text": "有一部猶太米德拉什叫《創世記大註釋》（Genesis Ribbah），我們在裡面讀到對《創世記》八章21節的這段註解。那節經文有一句是「耶和華對自己的心說」。拉比怎麼說呢？"
+        },
+        {
+          "id": "r05-13-2",
+          "type": "quote",
+          "text": "惡人受制於自己的心。"
+        },
+        {
+          "id": "r05-13-3",
+          "type": "paragraph",
+          "text": "換句話說，就是受制於自己的激情、自己的私慾。因此神的話裡這樣說。"
+        },
+        {
+          "id": "r05-13-4",
+          "type": "quote",
+          "text": "「愚頑人在自己心裡說。」《詩篇》十四篇。「以掃（Esau）在自己心裡說。」《創世記》二十七章41節。「耶羅波安（Jeroboam）在自己心裡說。」《列王紀上》十二章26節。「這時哈曼（Hammon）在自己心裡說。」《以斯帖記》六章6節。"
+        },
+        {
+          "id": "r05-13-5",
+          "type": "paragraph",
+          "text": "你看，義人卻把自己的心掌握在自己手中。所以經上寫著："
+        },
+        {
+          "id": "r05-13-6",
+          "type": "quote",
+          "text": "「哈拿（Hana）向自己的心說話。」《撒母耳記上》一章13節。「大衛（David）對自己的心說。」《撒母耳記上》二十七章1節。「但以理（Daniel）向自己的心立定主意。」《但以理書》一章8節。「耶和華對自己的心說。」《創世記》三十四章10節。"
+        },
+        {
+          "id": "r05-13-7",
+          "type": "paragraph",
+          "text": "所以我們千萬不要聽從自己的心。絕不要讓我們的心控制我們。我們得制伏自己的心、自己的思想。讓它服在甚麼之下？服在一個重生的心思之下，這心思已經得了醫治，是神的話、神的真理、神的光醫治了它。"
+        },
+        {
+          "id": "r05-13-8",
+          "type": "paragraph",
+          "text": "聖經一再警告我們不要聽從自己的心。可是基督徒尤其喜歡談自己怎麼跟著心走，或者說自己的心叫自己做甚麼，還覺得這是件大好事。聖經說的恰恰相反。"
+        }
+      ],
+      "images": [],
+      "en": "In the Jewish Midrash called Genesis Ribbah, we read this commentary about a passage in Genesis 8 21. The passage part of the passage is and the Lord said to his heart, well the rabbis say the wicked stand in subjection to their hearts. In other words, meaning their passions, their lusts. Thus, it says in God's word that the fool has said in his heart in Psalm 14, Esau said in his heart in Genesis 27:41, Jeroboam said in his heart in First Kings 12:26, now Hammon said in his heart in Esther 6:6. See, but the righteous have their hearts under their control. Hence it's written, now Hana, she spoke at her heart. 1st Samuel 1:13. And David said to his heart, 1st Samuel 27:1, but Daniel prop uh proposed to his heart in Daniel 1:8. And the Lord said to his heart in Genesis 34:10. So we must never listen to our heart. Never let our heart control us. Rather, we must bring our hearts, our minds under subjection. Subjection to what? To a regenerated mind that has been healed by God's word, by God's truth, God's light. The Bible warns against listening to our hearts time and time again. And yet Christians especially love to talk about how they follow their hearts for their hearts telling them to do something and they think this is a really good thing. The Holy Scripture says the exact opposite."
+    },
+    {
+      "id": "14",
+      "title": "教會怎樣看待同性性行為？",
+      "englishTitle": "Churches and homosexuality",
+      "timestamp": "30:04–33:12",
+      "blocks": [
+        {
+          "id": "r05-14-1",
+          "type": "paragraph",
+          "text": "第24節最後幾個字談到彼此糟蹋身體，做出羞恥的事。顯然這說的是性方面的越軌行為。接下來幾節更清楚地表明，保羅此刻針對的那一種性方面的越軌行為，就是同性性行為。"
+        },
+        {
+          "id": "r05-14-2",
+          "type": "paragraph",
+          "text": "我無意用這堂課的大部分時間細談同性性行為的種種情形和罪惡。聖經本身論到這件事，應該已經夠充分了。不信的人以同性性行為和其他駭人聽聞的淫亂行為為樂，還提倡這些事，我們大可不必驚訝。他們跟神沒有關係。他們沒有道德上的指南針，也沒有聖靈引導他們。可是，那些自稱是信徒的人呢？"
+        },
+        {
+          "id": "r05-14-3",
+          "type": "paragraph",
+          "text": "所以我想談的是，基督教會越來越傾向於認同同性戀，認為這是好的，是另一種可以接受的生活方式。"
+        },
+        {
+          "id": "r05-14-4",
+          "type": "paragraph",
+          "text": "現在有好些基督教宗派和猶太教派別按立同性戀者擔任教職。還有些宗派已經決定為同性伴侶主持婚禮。我不想只這樣籠統地說說，卻不舉出具體例子來。"
+        },
+        {
+          "id": "r05-14-5",
+          "type": "paragraph",
+          "text": "猶太教保守派（Conservative Jewish Movement）、猶太教改革派（Refor Jewish Movement）、聖公會（Episcopal Church）、福音信義會（Evangelical Lutheran Church）、美國長老教會（Presbyterian Church USA），還有基督聯合教會（United Church of Christ），都已把接納同性戀為正常而美好的事寫進教會和會堂的規章。他們全都按立同性戀者擔任領袖，也主持同性婚禮。"
+        },
+        {
+          "id": "r05-14-6",
+          "type": "paragraph",
+          "text": "這些教會和會堂反覆說的，不外乎是聖經對同性戀這個題目隻字未提，這是他們的主張，或者說，這種禁令已經不適用了，因為它只適用於古代。即使這禁令出現在新約裡，就像《羅馬書》第一章這裡一樣，他們還是這麼說。"
+        },
+        {
+          "id": "r05-14-7",
+          "type": "paragraph",
+          "text": "另一個主要論點，哦，這個你們應該很熟悉了，因為神是愛。神就是愛。愛勝過一切。所以任何形式的性關係，包括同性之間，只要有愛在裡頭，那就是好的。耶穌也會大力贊同，還會譴責任何出言反對的人，說他們是死不悔改、心存偏見的人。"
+        }
+      ],
+      "images": [],
+      "en": "Well, the final words of verse 24 speak of the shameful misuse of each other's bodies. Obviously, this is speaking of sexual perversion, but the next few verses make it clear that the particular sexual perversion that Paul is addressing at the moment is homosexuality. Now, it's not my intention to make the bulk of this lesson about the details and evils of homosexuality. The Bible itself ought to be sufficient enough to address it. That nonbelievers enjoy and advocate for homosexuality and other sexually immoral outrages should not be surprising to us. They have no relationship with God. They have no moral compass, no Holy Spirit to guide them. But what about professed believers? So what I want to do, I want to address the everinccreasing bent of the Christian church to accept homosexuality as good and an acceptable alternative lifestyle. We have a number of church denominations and Jewish sects who now ordain gay ministers. Other denominations have decided to perform gay marriages. I don't want to just throw that out there without specifics. The conservative Jewish movement, the Refor Jewish Movement, the Episcopal Church, the Evangelical Lutheran Church, the Presbyterian Church USA, and the United Church of Christ have all made it church and synagogue law to accept homosexuality as normal and good. They all ordain gay leadership and perform same-sex marriages. The common refrain from these churches and synagogues is that either the Bible is silent. They claim on the subject of homosexuality or that such a prohibition no longer applies because it was only meant for ancient times. even if the prohibition is presented in the New Testament like here in Romans chapter 1. The other primary argument is oh this ought to be familiar because God's love. God is love. Love trumps everything. So if love is involved in sexual relations in any form, including same sex, well then it's good. And Jesus hardily approves of it and he would condemn anyone who would speak against it as unrepentant bigots."
+    },
+    {
+      "id": "15",
+      "title": "吉米・克里奇的聲明",
+      "englishTitle": "A statement by Jimmy Creech",
+      "timestamp": "33:12–34:44",
+      "blocks": [
+        {
+          "id": "r05-15-1",
+          "type": "paragraph",
+          "text": "下面是基督教 LGBT 運動領袖之一吉米・克里奇（Jimmy Creech）最近發表的聲明。他當了三十年聯合衛理公會（United Methodist）的牧師。他當然不能代表所有自認是基督徒的同性戀者說話，不過他代表的確實是相當大的一群人。他是這樣說的。"
+        },
+        {
+          "id": "r05-15-2",
+          "type": "quote",
+          "text": "我怎麼看神對同性戀的立場？我相信，女同性戀者、男同性戀者和雙性戀者都是神奇妙創造的一部分。祂造他們，叫他們就是現在這樣的人。神全然愛他們、珍視他們。"
+        },
+        {
+          "id": "r05-15-3",
+          "type": "quote",
+          "text": "我相信神無意讓任何人孤單一人，祂要人彼此作伴，一同生活。我也相信神期望健康、相愛的關係包含性愛。當然，聖經沒有這麼說，但也沒有否定這一點。"
+        },
+        {
+          "id": "r05-15-4",
+          "type": "quote",
+          "text": "我相信這是真的，一方面因為聖經強調神的創造是美好的，強調愛有至高的價值，另一方面也因為今天我們有條件更深入地了解人性。"
+        },
+        {
+          "id": "r05-15-5",
+          "type": "quote",
+          "text": "我不相信神要我們活在古代聖經文化那個小小的世界裡。祂要我們活在祂那個更廣闊、不斷演變的世界裡，從科學、理性和經驗汲取知識。"
+        }
+      ],
+      "images": [],
+      "en": "Here's a recent statement made by one of the leaders of the Christian LGBT movement, Jimmy Creech, who is a 30-year United Methodist pastor. And while he certainly doesn't speak for all gay people who claim Christianity, he speaks for a pretty large group. Here's what he says. How do I view God's position on homosexuality? Well, I believe lesbian, gay, and bisexual people to be part of God's wondrous creation. And he created them to be just who they are and completely loved and treasured by God. I believe God does not intend for anyone to be alone but to live in companionship. And I believe God expects healthy, loving relationships to include sexual love. Now, the Bible doesn't say this, of course, but either does it deny it. Now, I believe this to be true not only because of the Bible's emphasis on the goodness of God's creation and the supreme value of love, but because of the greater understanding of human nature that we now have available us available to us today. I do not believe that God intends us to live in the small world of ancient biblical culture, but rather in God's larger evolving world informed by science, reason, and experience."
+    },
+    {
+      "id": "16",
+      "title": "早期教父怎樣讀羅馬書一章27節？",
+      "englishTitle": "Early readings of Romans 1:27",
+      "timestamp": "34:44–37:08",
+      "blocks": [
+        {
+          "id": "r05-16-1",
+          "type": "paragraph",
+          "text": "還有一種論點，在我們這個時代被當成了真理。人們說，這種反對同性戀的傾向只是現代才有的。照這種說法，《羅馬書》這一段，連同新舊約裡另外至少五段常被人拿來說是反對同性戀的經文，按古人所理解的原意，其實都跟同性性行為毫無關係。"
+        },
+        {
+          "id": "r05-16-2",
+          "type": "paragraph",
+          "text": "為此，我想讀一段早期教父加巴拉（Gabala）的塞維里安（searian）約在主後四百年寫的《羅馬書》註釋給大家聽。這段註釋專門談《羅馬書》一章27節。經文是這樣的。"
+        },
+        {
+          "id": "r05-16-3",
+          "type": "quote",
+          "text": "男人也一樣，放棄了與異性自然的關係，彼此慾火中燒。男人跟男人行可恥的事，在自己身上受到與他們的倒行逆施相稱的懲罰。"
+        },
+        {
+          "id": "r05-16-4",
+          "type": "paragraph",
+          "text": "塞維里安這樣說。"
+        },
+        {
+          "id": "r05-16-5",
+          "type": "quote",
+          "text": "保羅說這話並非隨口說說，他是因為聽說羅馬有一個同性戀群體。"
+        },
+        {
+          "id": "r05-16-6",
+          "type": "paragraph",
+          "text": "在新約時代的希臘羅馬世界（Greco-Roman world），同性戀相當普遍，也完全為人所接受，甚至很受推崇。我們今天用的 lesbian 這個詞，就來自萊斯博斯島（Lesbos）上那些女同性戀者遠播的惡名。"
+        },
+        {
+          "id": "r05-16-7",
+          "type": "paragraph",
+          "text": "所以，正如塞維里安所說，保羅寫信給羅馬人，可不是因為腦子裡忽然冒出這個念頭。羅馬城是羅馬帝國（Roman Empire）的中心，也是淫亂的大本營，尤其是同性性行為。羅馬的皇帝們可是以此聞名的。尼祿（Nero）利用小男孩的身體，把這種事玩成了一門藝術。"
+        },
+        {
+          "id": "r05-16-8",
+          "type": "paragraph",
+          "text": "所以保羅針對的是羅馬信徒當時面對的一個具體問題。他寫的那些信，今天我們稱為書信（epistles），每一封都是這樣處理的。"
+        }
+      ],
+      "images": [],
+      "en": "Now, the other argument that passes for truth in our time is that this bent against homosexuality is only a modern one. And that what the Bible meant to ancient people in this Romans passage and in at least five other passages in the Old and New Testaments that are frequently used as saying this is anti-gay that they actually have nothing to do with homosexual behavior. To that end, I'd like to quote to you a passage from a commentary on the book of Romans written by the early church father searian of Gabala about 400 AD. Now this regards the specific passage of Romans 127 that reads like this. And likewise the men giving up natural relations with the opposite sex burn with passion for one another. men committing shameful acts with other men and receiving in their own persons the penalty appropriate to their perversion. Searian says this, Paul did not say this lightly, but because he had heard there was a homosexual community in Rome. In the Greco Roman world of the New Testament, homosexuality was not only common, it was fully accepted, even highly regarded. We get the modern term lesbian from the notorious reputations of the homosexual women of the aisle of Lesbos. So, as Searian says, Paul wasn't writing to the Romans because this thought just kind of popped into his mind as the center of the Roman Empire. The city of Rome was ground zero for sexual immorality and especially homosexuality. I mean, Rome's emperors were noted for it. Nero turned it into an art form using the bodies of young boys. So Paul was addressing a specific problem that believers in Rome were facing and this was his protocol for all of his letters that we today call the epistles."
+    },
+    {
+      "id": "17",
+      "title": "另一位教父的《羅馬書講道集》",
+      "englishTitle": "Homilies on Romans",
+      "timestamp": "37:08–39:51",
+      "blocks": [
+        {
+          "id": "r05-17-1",
+          "type": "paragraph",
+          "text": "還有一位早期教父，跟塞維里安同時代的金口約翰（Christo），說了下面這番話。這段摘自他著名的《羅馬書講道集》。他說："
+        },
+        {
+          "id": "r05-17-2",
+          "type": "quote",
+          "text": "男女雙方都放縱自己，這清楚證明敗壞已經到了極點。留意保羅措辭何等審慎。他沒有說他們彼此愛慕，他說他們被情慾焚燒。"
+        },
+        {
+          "id": "r05-17-3",
+          "type": "quote",
+          "text": "正常的性交慾望把兩性結合在一起。可是魔鬼把這慾望拿走，變成了別的東西，就使兩性彼此分離，違背神的律法，硬把原為一體的拆成兩個。魔鬼一心要毀滅人類。"
+        },
+        {
+          "id": "r05-17-4",
+          "type": "quote",
+          "text": "保羅卻直指這種性罪惡的根源，就是從扭曲的教導而來的不敬虔，以及隨之而來、作為報應的不法。"
+        },
+        {
+          "id": "r05-17-5",
+          "type": "paragraph",
+          "text": "所以我要說的，第一，這兩位早期教父在主後四百年左右所作的評論證明，有人聲稱教會直到相當近代才開始說同性性行為是錯的，還暗示聖經沒有出言反對，這根本就是謊話。"
+        },
+        {
+          "id": "r05-17-6",
+          "type": "paragraph",
+          "text": "第二，我覺得剛才讀給你們聽的金口約翰（Chrissum）那最後一句，真是一語中的。性罪惡真正的根源是不敬虔。可悲的是，這種不敬虔來自講臺上扭曲的教導，也來自不法（lawlessness）。"
+        },
+        {
+          "id": "r05-17-7",
+          "type": "paragraph",
+          "text": "我擔心的，除了有些宗派整個向 LGBT 運動讓步以外，還有其他宗派也搖搖欲墜，至少也在設法對同性戀者和跨性別者採取非常寬容的態度。"
+        },
+        {
+          "id": "r05-17-8",
+          "type": "paragraph",
+          "text": "教宗方濟各（Pope Francis）最近公開向同性戀者和跨性別者道歉，為的是沒有邀請他們進入天主教會（Catholic Church），沒有更充分地接納他們和他們在性方面的選擇。天主教會的領袖怎麼能發表這樣的聲明呢？靠著扭曲神的話，靠著違背神的律法。聖經把這叫作不法。"
+        }
+      ],
+      "images": [],
+      "en": "Another early church father Christo who lived at the same time as Searian says this that's taken from his famous homalies on Romans. He says this is clear proof of the ultimate degree of corruption when both sexes sexes are abandoned. Notice how deliberate Paul measures his words for he does not say that they're enamored with one another but that they were consumed with lust. The normal desire for sexual intercourse united the sexes to one another. But by taking this away and turning it into something else, the devil divided the sexes from each other and forced what was one to become two in opposition to the laws of God. The devil was bent on destroying the human race. But Paul goes straight to the source of this sexual evil, ungodliness, which comes from twisted teaching and lawlessness, which is its reward. So the point is that first of all these comments from two early church fathers around 400 AD is proof that the claim that is only fairly recently that the church began to say that homosexuality is wrong and to suggest that the Bible doesn't the Bible doesn't speak against this is simply a lie. But second, I think that the last sentence that I read to you from Chrissum nails it. The real source of sexual evil is ungodliness, which comes sadly from twisted teaching from the pulpit and from lawlessness. Now, what concerns me is not only that entire denominations have given in to the LGBT movement, but other denominations are teetering, or at least finding ways to be very tolerant of gays and transgenders. Pope Francis has recently issued an open apology to gays and transgenders for not inviting them into the Catholic Church and more fully embracing them and their sexual choices. How could the leader of the Catholic Church declare such a thing? By twisting God's word and by being disobedient to God's laws. This is what the Bible calls lawlessness."
+    },
+    {
+      "id": "18",
+      "title": "「不值得認識」與「毫無價值的思想」",
+      "englishTitle": "Worth knowing and worthless thinking",
+      "timestamp": "39:51–41:54",
+      "blocks": [
+        {
+          "id": "r05-18-1",
+          "type": "paragraph",
+          "text": "《羅馬書》第一章這幾段告訴我們，人離神遠到某個地步，我不知道那條線確切劃在哪裡，祂就會把他們交給他們自己的罪。祂也告訴我們，拜偶像和性方面的越軌行為形影不離。"
+        },
+        {
+          "id": "r05-18-2",
+          "type": "paragraph",
+          "text": "所以到了第28節，保羅大致把前幾節的話換個說法，再講一遍，好把他的意思講清楚。其中格外突出的一點是，那些覺得神「不值得認識」（worth knowing）的人，神就任憑他們按自己那套「毫無價值的思想」（worthless ways of thinking）行事。"
+        },
+        {
+          "id": "r05-18-3",
+          "type": "paragraph",
+          "text": "神有意讓這件事產生這樣的結果，就是第一章末了幾節那一長串錯事、惡行。從某個意義上說，刑罰就是神停止約束那個人，不再攔阻他做出各式各樣的性方面的越軌行為，也不再攔阻他犯下這一連串的惡行，變得更加邪惡。"
+        },
+        {
+          "id": "r05-18-4",
+          "type": "paragraph",
+          "text": "我要告訴你們，許多聖經註釋家覺得《羅馬書》這一段非常棘手，因為他們不喜歡這段話所含的意思。他們擔心這聽起來太嚴厲，會把尋道的人嚇跑。他們心目中新約的神，就是耶穌，應當是一位只講慈愛和憐憫的神。他們擔心這段話會使自己這套看法露出破綻。這聽起來可不怎麼有同情心，也不怎麼寬容。他們擔心聽起來太像在定人的罪，判決太不可更改了。"
+        }
+      ],
+      "images": [],
+      "en": "What these passages in Romans chapter 1 tell us is that when people move far enough away from God, and I don't know exactly where that line is, he will turn them over to their sin. And he tells us that idolatry and sexual perversion go handin glove. So in verse 28, Paul more or less repeats the previous few verses using a little different terms to make his point. And the point that jumps out is that those who do not find God worth knowing will be given up to their worthless ways of thinking. And it is God's intention that the result's going to be this long laundry list of wrong things of vices that we find in these final few verses of chapter 1. In a sense, the punishment is that God is ceasing the restraining or rather the restraint of that individual from committing all manner of sexual perversion and becoming even more wicked by doing this list of vices. I'm going to tell you that many Bible commentators have a very difficult time with this section of Romans because they don't like what it implies. They worry this is going to sound too harsh and it's going to turn off seekers. They worry that this is going to put a in their armor about their thoughts that the New Testament God Jesus is supposed to be strictly a God of love and mercy. This doesn't sound very compassionate or tolerant. They worry that it sounds too judgmental, too permanent."
+    },
+    {
+      "id": "19",
+      "title": "罪、贖罪與信靠耶舒亞",
+      "englishTitle": "Sin, atonement and trust in Yeshua",
+      "timestamp": "41:54–44:44",
+      "blocks": [
+        {
+          "id": "r05-19-1",
+          "type": "paragraph",
+          "text": "各位，經文怎麼說就是怎麼說。這話沒法裹上一層糖衣。第32節說，列出的這一切惡行都使犯罪的人該死。你們要明白，從猶太人的角度看，這除了意味著死刑，還意味著永遠與神隔絕。因為按著摩西（Moses）的律法，也就是保羅依然持守的律法，這就是它的意思。"
+        },
+        {
+          "id": "r05-19-2",
+          "type": "paragraph",
+          "text": "律法是這樣的。如果你犯的罪是可以贖的，獻上牲畜作祭物就行了。可是如果你犯的罪是獻牲畜也不能贖的，那就沒有任何一種贖罪的辦法了。你永恆的命運已經定了。你以不義之身死去，地獄就是你永遠的家。"
+        },
+        {
+          "id": "r05-19-3",
+          "type": "paragraph",
+          "text": "如今耶舒亞已經來過，又離去了。保羅當然明白，一個人的罪可以因著對耶舒亞的信心和信靠而得赦免。可是你看，這裡的重點、這裡談的題目並不在此。"
+        },
+        {
+          "id": "r05-19-4",
+          "type": "paragraph",
+          "text": "千萬別弄錯了。保羅這番話裡連一絲這樣的暗示也沒有，說一個人可以把他列出的任何一種惡行當成生活方式，同時又能名副其實地宣稱自己信靠耶舒亞。這根本不可能。"
+        },
+        {
+          "id": "r05-19-5",
+          "type": "paragraph",
+          "text": "事實上，保羅所描述的是一個心思敗壞（reprobate mind）的人。他選擇不去認識神，結果神就任憑他陷入性方面的越軌行為和其他這些罪中。所以，今天有些基督徒圈子裡流行一種想法，說一個人可以熱衷於過同性戀的生活，同時又自稱是基督徒，這純粹是自欺。"
+        },
+        {
+          "id": "r05-19-6",
+          "type": "paragraph",
+          "text": "這可不怎麼政治正確，對吧？各位，這就是真相。其餘的都只是欺騙。"
+        },
+        {
+          "id": "r05-19-7",
+          "type": "paragraph",
+          "text": "《馬太福音》七章21至23節，你們都聽過一百遍了。"
+        },
+        {
+          "id": "r05-19-8",
+          "type": "quote",
+          "text": "不是每一個對我說「主啊，主啊」的人都能進天國。只有遵行我天父旨意的人才能進去。"
+        },
+        {
+          "id": "r05-19-9",
+          "type": "quote",
+          "text": "到那一天，許多人會對我說：「主啊，主啊，我們不是奉你的名說預言嗎？不是奉你的名趕鬼嗎？不是奉你的名行神蹟嗎？」"
+        },
+        {
+          "id": "r05-19-10",
+          "type": "quote",
+          "text": "我就要當面告訴他們：「我從來不認識你們。你們這些行不法之事的人，離開我！」"
+        }
+      ],
+      "images": [],
+      "en": "Folks, it says what it says. There is no candy coating this. Verse 32 states that all these vices listed make the sinner worthy of death. Understand from a Jewish perspective, this not only means capital punishment, it means eternal separation from God. Because under the law of Moses, which Paul still upholds, that is what it means. The law is that if you've committed a sin that can be atoned for that an animal sacrifice will do. But if you commit a sin that cannot be atoned for by an animal sacrifice, then there is no atonement for sin of any kind. Your eternal fate sealed. You die an unrighteous death hells your eternal home. Well, now that Yeshua has come and gone, Paul certainly understands that a person's sins can be forgiven by faith and trust in Yeshua. But see, that's not the point or the subject here. Now, make no mistake, there is not a hint in Paul's statement that a person could live the lifestyle of any of these vices that he lists and then simultaneously legitimately claim trust in Yeshua. It's just not possible. In fact, what Paul has described is a person with a reprobate mind who has chosen not to know God and as a result, God has given them over to sexual perversion as well as these other sins. So this modern-day thought in some Christian circles that a person can enthusiastically live a homosexual lifestyle at the same time claiming Christianity is simply selfdeception. Not very politically correct, is that? That's the truth, folks. The rest is just deception. Matthew 7:21-23, you've heard this a hundred times. Not everyone that says to me, Lord, Lord, will enter the kingdom of heaven. Only those who do what my father in heaven once. On that day, many will say to me, Lord, Lord, didn't we prophesy in your name? Didn't we expel demons in your name? Didn't we perform miracles in your name? and I will tell them to their faces, I never knew you. Get away from me, you workers of lawlessness."
+    },
+    {
+      "id": "20",
+      "title": "人知道自己做錯了嗎？",
+      "englishTitle": "Knowing right from wrong",
+      "timestamp": "44:44–46:14",
+      "blocks": [
+        {
+          "id": "r05-20-1",
+          "type": "paragraph",
+          "text": "第32節還說了一件很簡單、我們卻不能忽略的事。那些做保羅所說的這一切錯事的人，知道自己做錯了。"
+        },
+        {
+          "id": "r05-20-2",
+          "type": "paragraph",
+          "text": "用不著別人告訴他們性方面的越軌行為是錯的。大自然本身就告訴我們了。也用不著別人告訴他們，毀謗、欺詐、圖謀惡事是錯的。我們是造物主神所造的人，這種認知早已寫進我們的 DNA 裡。"
+        },
+        {
+          "id": "r05-20-3",
+          "type": "paragraph",
+          "text": "殺人犯殺人，難道是因為不知道殺人是錯的嗎？這跟受教育無關。賊偷東西，並非因為覺得偷竊是對的。行淫的人行淫，並非因為覺得行淫是好事。同性戀者發生同性性關係，也並非因為相信這是神對他們的旨意。"
+        },
+        {
+          "id": "r05-20-4",
+          "type": "paragraph",
+          "text": "他們做這些事，是因為他們想做，因為他們聽從自己的心，想滿足肉體的慾望。他們替自己的錯誤行為找理由，保羅說，因為他們存心拿真理換了謊言。"
+        }
+      ],
+      "images": [],
+      "en": "Now, verse 32 also makes a simple claim that we need to not overlook. It is that people who do all these wrong things that Paul has spoken about know that they're doing wrong. They don't have to be told that sexual perversion is wrong. Nature itself tells us that they don't have to be told that slander, dishonesty, planning evil schemes is wrong. Knowing this is built into our DNA as humans created by a creator God. Murderers don't murder because they don't know murder is wrong. It's not a matter of education. Thieves don't steal because they think stealing's right. Adulterers don't practice adultery because they think it's good. And homosexuals don't practice samesex sexual relations because they believe it's God's will for them. They do these things because they want to do them. because they listen to their hearts and want to fulfill their fleshly desires. They rationalize their wrong behavior because they have willfully exchange truth for a lie, says Paul."
+    },
+    {
+      "id": "21",
+      "title": "為別人喝采的人呢？",
+      "englishTitle": "Applauding others",
+      "timestamp": "46:14–47:56",
+      "blocks": [
+        {
+          "id": "r05-21-1",
+          "type": "paragraph",
+          "text": "保羅在《羅馬書》這一段的結尾又說了一件事，叫神學家傷透了腦筋。他說，為別人做這些可憎的事喝采，跟自己去做這些事沒有分別。"
+        },
+        {
+          "id": "r05-21-2",
+          "type": "paragraph",
+          "text": "所以，就性方面的越軌行為而言，即使你自己不是同性戀者，也不是跨性別者，卻為他們那些帶來毀滅的罪鼓掌、加油，照保羅的話，你就跟他們算在一起了。我讀過一些相當牽強曲折的解釋，想把這幾個字說成完全不同的意思，可是實在沒甚麼說服力。"
+        },
+        {
+          "id": "r05-21-3",
+          "type": "paragraph",
+          "text": "我得說，這個原則確實不容易理解。為甚麼一個人只是鼓掌、喝采，鼓勵別人做錯事，罪責就跟親自做錯事的人一樣重呢？但這裡沒有別的解法。保羅的確是這樣說的。這就是他的意思。"
+        },
+        {
+          "id": "r05-21-4",
+          "type": "paragraph",
+          "text": "所以，身為信徒，我們只剩下一個選擇。我們接受這話。我們明白這是真的，即使這真理很難接受，尤其是在現代西方社會。我們心裡因此很不舒服。可是你知道，輪不到我們把神的話送上審判臺。我們的本分是從中學習，相信它，遵行它。"
+        },
+        {
+          "id": "r05-21-5",
+          "type": "paragraph",
+          "text": "下星期，我們要開始讀《羅馬書》第二章。"
+        }
+      ],
+      "images": [],
+      "en": "Paul ends this section of Romans by saying something else that has troubled theologians to no end. He says that to applaud others who do these heinous deeds is no different than doing them yourself. So in the case of sexual perversion, if you're not gay, you're not transgender, but you applaud and cheer them on in their destructive sins, you are counted as alongside of them. according to Paul. I've read some pretty tortured attempts to make these few words out to be something else entirely, but they're just not convincing. Well, I must say, you know, this really is not an easy principle to understand why a person who only applauds and cheers others to do wrong is as guilty as the one who does the wrong. There is no way other way to understand that this indeed is the saying of Paul. This is what he means. So as believers it only leaves us with one option. We accept it. We understand that it's true even if it's a difficult truth especially in modern western society. So our minds are uncomfortable with it. But you know, it's not up to us to put God's word on trial. It's up to us to learn from it, to believe it, and to obey it. Next week, we'll begin Romans chapter 2."
+    },
+    {
+      "id": "22",
+      "title": "片尾旁白",
+      "englishTitle": "Closing announcement",
+      "timestamp": "47:56–48:08",
+      "blocks": [
+        {
+          "id": "r05-22-1",
+          "type": "paragraph",
+          "text": "想收看更多扎實研讀聖經的教導，跟湯姆・布拉德福德（Tom Bradford）一起重新發現神的話，今天就上網或透過串流電視收看 Torah Class，也可以下載 Torah Class 行動應用程式。"
+        }
+      ],
+      "images": [],
+      "en": "For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Torah Class today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ],
+  "translatorNotes": [
+    "小標題由譯者編排。48:08 是末行字幕的起點。經文按課堂朗讀翻譯。歷史、宗派政策、個人言論及性倫理的判斷均保留講道原意，引文依逐字稿翻譯，未另據原著或錄音核定。",
+    "22:43–25:36｜原稿作 paraditoy。羅 1:24、26、28 的希臘文為 παρέδωκεν（paredōken），原形 παραδίδωμι（paradidōmi），本課譯為「交付」及「任憑」。",
+    "25:36–30:04｜essence 依上下文暫譯為愛色尼人（Essenes）。Genesis Ribbah 通常拼作 Genesis Rabbah（בראשית רבה）。「耶和華對自己的心說」前引創 8:21，後報創 34:10，所引句對應前者。正文保留兩處報讀。",
+    "35:18–38:51｜searian of Gabala、Christo／Chrissum 依地名與著作暫辨為 Severian of Gabala 和 John Chrysostom（金口約翰）。引文範圍按上下文判讀。",
+    "原稿有重複音節、殘句與疑似同音誤記，例如 put a in their armor 及太 7:21 的 once。中文依語境譯出，保留有意義的重複與口頭更正。英文保留原字。"
+  ]
+}
