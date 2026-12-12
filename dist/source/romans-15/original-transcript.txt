@@ -1,0 +1,3367 @@
+00:03 We are going to spend
+00:05 
+
+00:05 considerable time today defining terms
+00:09 
+
+00:09 and words that have become common in our
+00:13 
+
+00:13 Christianes
+00:15 
+
+00:15 vocabularies.
+00:17 
+
+00:17 But we don't either don't actually have
+00:20 
+
+00:20 a definite understanding of those words
+00:22 
+
+00:22 and terms in our minds or we take them
+00:24 
+
+00:24 differently than how they were actually
+00:26 
+
+00:26 meant.
+00:28 
+
+00:28 So before we conclude Romans 6 and get
+00:31 
+
+00:31 started on chapter 7, I want to begin by
+00:33 
+
+00:33 taking another shot at explaining why
+00:36 
+
+00:36 Paul must be understood
+00:40 
+
+00:40 so very unlike he traditionally has been
+00:44 
+
+00:44 and why this is no easy task.
+00:47 
+
+00:47 Why do I harp on this so much? Because
+00:50 
+
+00:50 like it or not, what Paul says in the
+00:53 
+
+00:53 New Testament forms the core of most
+00:57 
+
+00:57 Christian doctrine.
+00:60 
+
+00:60 Whether it should or not, that's another
+01:02 
+
+01:02 matter.
+01:04 
+
+01:04 Now, Bible translators
+01:07 
+
+01:07 are forever in a bind.
+01:10 
+
+01:10 They are all well aware that at times
+01:14 
+
+01:14 what they are attempting to translate
+01:17 
+
+01:17 from the biblical Hebrew or the Greek to
+01:20 
+
+01:20 English
+01:22 
+
+01:22 is probably a Jewish idiom or an
+01:26 
+
+01:26 expression that is from an ancient era
+01:30 
+
+01:30 200 or 3,000 years ago.
+01:33 
+
+01:33 Even if it is fairly clear to them that
+01:36 
+
+01:36 the phrase under translation seems to be
+01:40 
+
+01:40 an idiom or an expression, they don't
+01:44 
+
+01:44 necessarily know for certain what it
+01:47 
+
+01:47 meant to the writer or to the people of
+01:49 
+
+01:49 his day.
+01:53 
+
+01:53 And if the meaning of that expression
+01:55 
+
+01:55 isn't entirely clear to them, then the
+01:58 
+
+01:58 dilemma is this.
+02:01 
+
+02:01 Do they go ahead and transliterate the
+02:04 
+
+02:04 Hebrew or Greek word for word
+02:08 
+
+02:08 resulting in a passage that is likely to
+02:12 
+
+02:12 mean something to a 21st century English
+02:16 
+
+02:16 speaker that it could not have meant to
+02:18 
+
+02:18 the writer
+02:21 
+
+02:21 or
+02:23 
+
+02:23 do they just
+02:25 
+
+02:25 translate it dynamically?
+02:28 
+
+02:28 A dynamic translation means to interpret
+02:32 
+
+02:32 and write down not what the words
+02:35 
+
+02:35 literally say
+02:37 
+
+02:37 rather what those words mean to
+02:40 
+
+02:40 communicate at least in the opinion of
+02:43 
+
+02:43 the translator.
+02:47 
+
+02:47 Now, let me give you some well-known
+02:51 
+
+02:51 English examples of idioms and
+02:53 
+
+02:53 expressions from American culture to
+02:56 
+
+02:56 help illustrate my point about dynamic
+02:59 
+
+02:59 translation.
+03:02 
+
+03:02 Don't cry over spilled milk. Now, think
+03:04 
+
+03:04 about what these words are actually
+03:06 
+
+03:06 saying, but what they mean to you.
+03:09 
+
+03:09 Don't cry over spilled milk.
+03:13 
+
+03:13 Don't let the cat out of the bag.
+03:17 
+
+03:17 Let the chips fall where they may.
+03:22 
+
+03:22 Don't count your chickens before they
+03:24 
+
+03:24 hatch.
+03:26 
+
+03:26 Every cloud has a silver lining.
+03:32 
+
+03:32 Kill two birds with one stone.
+03:37 
+
+03:37 See, I could go on and on and on with
+03:40 
+
+03:40 these idioms and expressions that are
+03:42 
+
+03:42 simply part of our everyday
+03:45 
+
+03:45 conversation.
+03:47 
+
+03:47 Idioms and expressions are designed to
+03:50 
+
+03:50 be memorable and to communicate
+03:53 
+
+03:53 something that is uniquely connected to
+03:57 
+
+03:57 one's particular culture.
+04:02 
+
+04:02 They work.
+04:04 
+
+04:04 And it is infrequent that if I should
+04:07 
+
+04:07 use these idioms while conversing with
+04:11 
+
+04:11 another American that the other person
+04:14 
+
+04:14 would not instantly understand my
+04:16 
+
+04:16 meaning.
+04:18 
+
+04:18 In fact,
+04:20 
+
+04:20 in but a few words,
+04:23 
+
+04:23 these idioms sometimes convey something
+04:26 
+
+04:26 very specific that it might otherwise
+04:29 
+
+04:29 take a paragraph or two to define.
+04:33 
+
+04:33 But something very different happens
+04:36 
+
+04:36 when an American talks to a non-American
+04:41 
+
+04:41 using the same idioms.
+04:44 
+
+04:44 In fact, it usually doesn't even help if
+04:47 
+
+04:47 the American can speak the foreign
+04:49 
+
+04:49 language of his or her conversation
+04:52 
+
+04:52 partner because if those American idioms
+04:55 
+
+04:55 and expressions are translated to the
+04:58 
+
+04:58 foreign language word for word,
+05:01 
+
+05:01 disregarding the culture, the foreign
+05:04 
+
+05:04 person still doesn't get it.
+05:08 
+
+05:08 or worse, he accepts what is said as
+05:11 
+
+05:11 meaning exactly what it sounds like to
+05:13 
+
+05:13 them.
+05:15 
+
+05:15 I remember some years ago in Brazil
+05:18 
+
+05:18 talking to a business associate and
+05:20 
+
+05:20 telling him, "A deal is a deal."
+05:25 
+
+05:25 And he looked at me with this odd
+05:28 
+
+05:28 expression. He said, "Well, of course it
+05:29 
+
+05:29 is. And a cat is a cat and a car is a
+05:32 
+
+05:32 car."
+05:35 
+
+05:35 I mean, he kind of wondered if I thought
+05:36 
+
+05:36 he was stupid
+05:39 
+
+05:39 or because I said something that is so
+05:41 
+
+05:41 blatantly obvious to any thinking person
+05:43 
+
+05:43 that perhaps he was being insulted.
+05:46 
+
+05:46 It actually took about a five-minute
+05:48 
+
+05:48 conversation for me to explain and
+05:50 
+
+05:50 nuance this American expression, a deal
+05:53 
+
+05:53 is a deal in Brazilian cultural terms
+05:57 
+
+05:57 that finally made sense to him.
+06:01 
+
+06:01 See, this is what we're dealing with
+06:03 
+
+06:03 when we are interpreting Paul
+06:07 
+
+06:07 and at times when interpreting other
+06:09 
+
+06:09 writers of the Bible books. See, Paul,
+06:13 
+
+06:13 it's going to surprise you, Paul's not
+06:14 
+
+06:14 an American,
+06:19 
+
+06:19 and he's not a European,
+06:23 
+
+06:23 and he doesn't think like one or talk
+06:26 
+
+06:26 like one. Big shock.
+06:30 
+
+06:30 I got news for you. It's a big shock to
+06:32 
+
+06:32 most of the church.
+06:35 
+
+06:35 Maybe even heresy.
+06:40 
+
+06:40 See, the Old Testament
+06:43 
+
+06:43 can be very challenging to interpret.
+06:47 
+
+06:47 But let me tell you, it gets murkier in
+06:50 
+
+06:50 some ways when we're dealing with the
+06:52 
+
+06:52 Greek New Testament.
+06:54 
+
+06:54 Why? Because by this point in history,
+06:58 
+
+06:58 Jewish tradition, Hollica, had become
+07:02 
+
+07:02 fully integrated into Jewish society. So
+07:06 
+
+07:06 many Jewish religious beliefs expressed
+07:10 
+
+07:10 using certain unique terms and
+07:11 
+
+07:11 expressions were nearly universally
+07:14 
+
+07:14 accepted within Jewish culture and just
+07:17 
+
+07:17 taken for granted.
+07:20 
+
+07:20 And as what happens in many languages,
+07:24 
+
+07:24 abbreviations,
+07:26 
+
+07:26 idioms, expressions are eventually
+07:29 
+
+07:29 developed as a kind of a shorthand
+07:33 
+
+07:33 to express the essence of these various
+07:36 
+
+07:36 beliefs.
+07:37 
+
+07:37 For instance, a popular Christian
+07:41 
+
+07:41 religious expression is once saved
+07:43 
+
+07:43 always saved.
+07:47 
+
+07:47 It is shorthand for a rather long and
+07:51 
+
+07:51 complex assertion about the nature and
+07:55 
+
+07:55 workings of redemption.
+07:58 
+
+07:58 But it only has meaning to a Christian
+08:01 
+
+08:01 who holds to a similar belief system and
+08:06 
+
+08:06 who lives in the same culture.
+08:09 
+
+08:09 Outside of that, those words are either
+08:12 
+
+08:12 misunderstood or they hold no
+08:14 
+
+08:14 discernable meaning at all.
+08:18 
+
+08:18 Now, Paul brings us
+08:21 
+
+08:21 a unique set of translation and
+08:25 
+
+08:25 interpretation difficulties.
+08:28 
+
+08:28 As a highly educated Pharisee and rabbi,
+08:32 
+
+08:32 he not only thought and explained
+08:34 
+
+08:34 religious matters in terms that were
+08:36 
+
+08:36 standard to his Jewish culture, but he
+08:40 
+
+08:40 also thought and explained things in
+08:42 
+
+08:42 terms of how he was taught at the
+08:45 
+
+08:45 Academy of Gamliel of which he was a
+08:47 
+
+08:47 star pupil.
+08:50 
+
+08:50 See, there's a unique structure and
+08:52 
+
+08:52 protocol that rabbis use to state or
+08:56 
+
+08:56 debate religious principles and and
+08:59 
+
+08:59 regulations of Judaism that we can
+09:02 
+
+09:02 identify within Paul's statements,
+09:05 
+
+09:05 provided we know what to look for.
+09:09 
+
+09:09 And I've already pointed out some of
+09:10 
+
+09:10 these. I've showed you that what Paul
+09:13 
+
+09:13 seems to be saying according to our 21st
+09:17 
+
+09:17 century way of using the English
+09:19 
+
+09:19 language within a western culture and
+09:22 
+
+09:22 especially within the 21st century
+09:24 
+
+09:24 church which holds certain doctrinal
+09:27 
+
+09:27 viewpoints that aren't quite as
+09:28 
+
+09:28 universal as we might assume.
+09:31 
+
+09:31 Sometimes these don't always jive with
+09:34 
+
+09:34 what he meant
+09:37 
+
+09:37 in his first century Jewish culture that
+09:40 
+
+09:40 had Judaism at its center.
+09:46 
+
+09:46 Rather, Paul is using words and
+09:48 
+
+09:48 expressions that they were every day.
+09:52 
+
+09:52 They were common. They were well
+09:54 
+
+09:54 understood in a Jewish society, but they
+09:57 
+
+09:57 can mean something else entirely to our
+09:59 
+
+09:59 ears. Our
+10:03 
+
+10:03 job, difficult as it may be,
+10:07 
+
+10:07 is to discover what he meant to
+10:09 
+
+10:09 communicate to his contemporaries, not
+10:12 
+
+10:12 what it sounds like it means to us
+10:16 
+
+10:16 2,000 years later in an entirely
+10:18 
+
+10:18 different cultural setting.
+10:22 
+
+10:22 For example,
+10:24 
+
+10:24 I speak regularly to you about the good
+10:27 
+
+10:27 inclination and the evil inclination.
+10:31 
+
+10:31 Now, these are not standard western
+10:35 
+
+10:35 church terms,
+10:37 
+
+10:37 but they are standard Jewish terms from
+10:42 
+
+10:42 the Old and the New Testament era.
+10:46 
+
+10:46 And the concept of humans being born
+10:49 
+
+10:49 with good and evil inclinations is
+10:51 
+
+10:51 perfectly valid biblically speaking.
+10:54 
+
+10:54 Even if Christianity uses different
+10:56 
+
+10:56 terms to express a a very similar
+10:59 
+
+10:59 theological concept,
+11:02 
+
+11:02 Paul of course uses the Jewish concepts
+11:06 
+
+11:06 behind those very Jewish terms and
+11:09 
+
+11:09 idioms to express himself in his letters
+11:13 
+
+11:13 that form so much of our New Testament.
+11:16 
+
+11:16 I mean, think about it. What else would
+11:18 
+
+11:18 he use?
+11:21 
+
+11:21 But if we don't recognize that fact, if
+11:24 
+
+11:24 we can't explore what it meant from his
+11:27 
+
+11:27 Jewish point of view of the first
+11:29 
+
+11:29 century AD, it's all but guaranteed
+11:32 
+
+11:32 we're going to derive some very strange
+11:34 
+
+11:34 doctrines from those words. Or we're
+11:36 
+
+11:36 going to find Paul making conflicting
+11:39 
+
+11:39 statements
+11:41 
+
+11:41 or seeming to disagree with either the
+11:45 
+
+11:45 Torah or at times even with Christ.
+11:50 
+
+11:50 Now, I tell you this because especially
+11:54 
+
+11:54 passages in Romans chapter 6 and 7 get
+11:57 
+
+11:57 misunderstood
+11:59 
+
+11:59 because many Bible commentators, nearly
+12:01 
+
+12:01 all pastors and Bible teachers do not
+12:04 
+
+12:04 recognize the Jewish cultural
+12:07 
+
+12:07 expressions that Paul is using for what
+12:10 
+
+12:10 they are.
+12:11 
+
+12:11 Now, let me give you some examples of
+12:13 
+
+12:13 this issue using rather standard foreign
+12:17 
+
+12:17 expressions from our era.
+12:20 
+
+12:20 which when directly translated to
+12:23 
+
+12:23 English certainly have a meaning, but
+12:26 
+
+12:26 the some of the words
+12:28 
+
+12:28 do not actually mean what it sounds to
+12:30 
+
+12:30 our ears like it means.
+12:34 
+
+12:34 In German, there is an expression that
+12:36 
+
+12:36 lit literally says, "You have tomatoes
+12:39 
+
+12:39 on your eyes."
+12:44 
+
+12:44 Now, we can certainly understand those
+12:46 
+
+12:46 words, can't we?
+12:48 
+
+12:48 Okay. And we can go rush to a mirror and
+12:51 
+
+12:51 see if we really do have tomatoes
+12:53 
+
+12:53 resting on our eyes. But in German
+12:56 
+
+12:56 idiom, this has nothing to do with
+12:58 
+
+12:58 tomatoes.
+13:00 
+
+13:00 It means you're just not seeing what
+13:02 
+
+13:02 everybody else obviously does.
+13:06 
+
+13:06 Another example comes from Sweden.
+13:10 
+
+13:10 The expression is there's no cow on the
+13:13 
+
+13:13 ice.
+13:19 
+
+13:19 There's no cow on the ice.
+13:23 
+
+13:23 And of course, while those words
+13:25 
+
+13:25 certainly have meaning to us in English,
+13:28 
+
+13:28 in reality, this idiom has nothing to do
+13:30 
+
+13:30 with cows or ice.
+13:35 
+
+13:35 It means there's nothing to worry about.
+13:47 
+
+13:47 Now, as an aside, I sure thank the Lord
+13:49 
+
+13:49 that those two idioms aren't Hebrew
+13:51 
+
+13:51 expressions found in the New Testament.
+13:54 
+
+13:54 I mean, otherwise, tomatoes, cows, ice
+13:57 
+
+13:57 would undoubtedly hold prominent places
+13:59 
+
+13:59 in our Christian doctrines and and our
+14:01 
+
+14:01 in our church services. Maybe that's
+14:03 
+
+14:03 where holy cow came from. I don't know.
+14:14 
+
+14:14 Well, let's continue with our study
+14:19 
+
+14:19 of the book of Romans. And I'm going to
+14:21 
+
+14:21 continue to point out
+14:23 
+
+14:23 when we're dealing with apparent Jewish
+14:27 
+
+14:27 cultural expressions and what they seem
+14:30 
+
+14:30 to have meant at that time.
+14:33 
+
+14:33 What those words meant then
+14:37 
+
+14:37 is what they need to mean to us now or
+14:41 
+
+14:41 we have missed the point.
+14:43 
+
+14:43 So open your Bibles to Romans chapter 6.
+14:47 
+
+14:47 Romans chapter 6,
+14:50 
+
+14:50 page 1408. If you have a complete Jewish
+14:52 
+
+14:52 Bible, we're going to start reading at
+14:54 
+
+14:54 verse 12.
+14:57 
+
+14:57 Romans chapter 6 will be we'll take up
+14:60 
+
+14:60 at verse 12.
+15:06 
+
+15:06 Therefore, do not let sin rule in your
+15:10 
+
+15:10 mortal bodies so that it makes you obey
+15:13 
+
+15:13 its desires. And do not offer any part
+15:16 
+
+15:16 of yourselves to sin as an instrument
+15:18 
+
+15:18 for wickedness. On the contrary, offer
+15:21 
+
+15:21 yourselves to God as people alive from
+15:24 
+
+15:24 the dead, and your various parts to God
+15:26 
+
+15:26 as instruments for righteousness. For
+15:29 
+
+15:29 sin will not have authority over you
+15:31 
+
+15:31 because you're not under legalism, but
+15:33 
+
+15:33 under grace. Therefore, what conclusion
+15:36 
+
+15:36 should we reach? Let's go on sinning
+15:39 
+
+15:39 because we're not under legalism, but
+15:41 
+
+15:41 under grace. Heaven forbid. Don't you
+15:45 
+
+15:45 know that if you present yourselves to
+15:47 
+
+15:47 someone as obedient slaves, then of the
+15:50 
+
+15:50 one whom you are obeying, you are
+15:52 
+
+15:52 slaves,
+15:54 
+
+15:54 whether of sin, which leads to death, or
+15:56 
+
+15:56 of obedience, which leads to being made
+15:58 
+
+15:58 righteous. By God's grace, you who were
+16:01 
+
+16:01 once slaves to sin, obeyed from your
+16:04 
+
+16:04 heart the pattern of teaching to which
+16:06 
+
+16:06 you were exposed. And after you had been
+16:08 
+
+16:08 set free from sin, you became enslaved
+16:12 
+
+16:12 to righteousness.
+16:13 
+
+16:13 Now, I'm using popular language because
+16:15 
+
+16:15 your human nature is so weak. For just
+16:18 
+
+16:18 as you used to offer your various parts
+16:20 
+
+16:20 as slaves to impurity and lawlessness,
+16:23 
+
+16:23 which led to more lawlessness,
+16:26 
+
+16:26 so now offer your various parts as
+16:29 
+
+16:29 slaves to righteousness, which leads to
+16:32 
+
+16:32 being made holy, set apart for God. For
+16:35 
+
+16:35 when you were slaves of sin, you were
+16:38 
+
+16:38 free in relationship to righteousness.
+16:40 
+
+16:40 But what benefit did you derive from the
+16:42 
+
+16:42 things of which you are now ashamed?
+16:46 
+
+16:46 The end result of those things was
+16:47 
+
+16:47 death.
+16:49 
+
+16:49 However, now freed from sin, enslaved to
+16:52 
+
+16:52 God, you do get the benefit, and it
+16:55 
+
+16:55 consists in being made holy, set apart
+16:57 
+
+16:57 for God, and its end result is eternal
+17:00 
+
+17:00 life.
+17:02 
+
+17:02 For what one earns from sin is death.
+17:06 
+
+17:06 But eternal life is what one receives as
+17:09 
+
+17:09 a free gift from God in union with the
+17:11 
+
+17:11 Messiah Yeshua, our Lord.
+17:16 
+
+17:16 I want to review something important
+17:17 
+
+17:17 with you.
+17:21 
+
+17:21 In Romans, we have heard Paul speak
+17:23 
+
+17:23 about three distinct kinds of divine
+17:26 
+
+17:26 law. Now, I pause to do this because
+17:30 
+
+17:30 precious few Bible commentators
+17:32 
+
+17:32 acknowledge
+17:34 
+
+17:34 that there are three and insist there is
+17:36 
+
+17:36 but one use and meaning
+17:40 
+
+17:40 for the word law.
+17:44 
+
+17:44 There is the kind of divine law like
+17:47 
+
+17:47 Paul says that Adam received. This was a
+17:51 
+
+17:51 direct commandment one- on-one from the
+17:54 
+
+17:54 Lord that's really only meant for that
+17:57 
+
+17:57 person.
+17:59 
+
+17:59 Then there's another kind of divine law
+18:02 
+
+18:02 that all human beings are born with.
+18:06 
+
+18:06 We innately know these laws and all
+18:09 
+
+18:09 humans are required to obey them. This
+18:12 
+
+18:12 is typically called the natural law.
+18:16 
+
+18:16 Finally, there's the third kind of
+18:18 
+
+18:18 divine law that was given to the
+18:20 
+
+18:20 Israelites on Mount Si, the law of
+18:23 
+
+18:23 Moses.
+18:25 
+
+18:25 Now, Paul has gone to great lengths to
+18:28 
+
+18:28 explain that no matter which of these
+18:30 
+
+18:30 three kinds of divine law a person might
+18:33 
+
+18:33 violate, it is sin.
+18:36 
+
+18:36 And therefore, that person becomes a
+18:38 
+
+18:38 sinner.
+18:40 
+
+18:40 And since the law of Moses didn't even
+18:42 
+
+18:42 come to mankind until after the
+18:45 
+
+18:45 Israelites had been down to Egypt and
+18:47 
+
+18:47 left, then only two kinds of divine law
+18:52 
+
+18:52 had existed up until then. A direct
+18:55 
+
+18:55 command, oneonone from God and the
+18:59 
+
+18:59 natural law.
+19:01 
+
+19:01 Thus, all human beings, regardless of
+19:04 
+
+19:04 race, nationality, or ethnicity, at all
+19:07 
+
+19:07 times in history,
+19:10 
+
+19:10 have been subject to one kind of divine
+19:14 
+
+19:14 law or the other. And so, all human
+19:17 
+
+19:17 beings could and did sin.
+19:23 
+
+19:23 What's the consequence of sin?
+19:26 
+
+19:26 God's wrath.
+19:28 
+
+19:28 Ultimately, eternal death. You see that
+19:32 
+
+19:32 and what to do about it. That has been
+19:35 
+
+19:35 the focus of the book of Romans. But it
+19:38 
+
+19:38 is equally important that we understand
+19:41 
+
+19:41 that apart from divine law,
+19:46 
+
+19:46 Paul also weaves in another kind of law
+19:51 
+
+19:51 into his dissertation,
+19:53 
+
+19:53 into this letter that goes unnoticed
+19:57 
+
+19:57 to the untrained eye. He weaves in
+20:01 
+
+20:01 Jewish law, holah,
+20:04 
+
+20:04 tradition,
+20:06 
+
+20:06 man-made law as opposed to divine law.
+20:12 
+
+20:12 We have to watch for this.
+20:15 
+
+20:15 So, as Bible believers, our challenge is
+20:18 
+
+20:18 that when Paul speaks of law,
+20:22 
+
+20:22 which of the three kinds of divine law
+20:25 
+
+20:25 and one kind of man-made law is he
+20:27 
+
+20:27 speaking of?
+20:29 
+
+20:29 The major difficulty
+20:32 
+
+20:32 in identifying which is which is because
+20:35 
+
+20:35 in all cases Paul uses only one Greek
+20:40 
+
+20:40 word for all four kinds of law. Nomos
+20:46 
+
+20:46 and when we translate nomos to English
+20:50 
+
+20:50 it means law. So, a Bible student really
+20:54 
+
+20:54 has their work cut out for them when
+20:56 
+
+20:56 reading Paul's letters, especially so
+20:59 
+
+20:59 the book of Romans. Now, although we
+21:02 
+
+21:02 discussed verse 14 last time, we're
+21:06 
+
+21:06 going to briefly follow up on it since
+21:08 
+
+21:08 it is a perfect example of Jewish idiom
+21:13 
+
+21:13 that meant one thing to Jews then, but
+21:17 
+
+21:17 communicate something different
+21:20 
+
+21:20 to most Christians today. It says this,
+21:24 
+
+21:24 "For sin will not have authority over
+21:26 
+
+21:26 you because you are under not under law,
+21:29 
+
+21:29 but you're under grace." Now, I quoted
+21:31 
+
+21:31 the eminent Bible commentator CEB
+21:34 
+
+21:34 Cranfield, who points out that even
+21:37 
+
+21:37 though it might sound so to our
+21:39 
+
+21:39 English-speaking ears, this does not
+21:42 
+
+21:42 imply that the law of Moses is dead to
+21:45 
+
+21:45 Christians. Rather, we must instead
+21:49 
+
+21:49 understand
+21:50 
+
+21:50 what under law and under grace meant.
+21:55 
+
+21:55 But before that,
+21:57 
+
+21:57 what is meant by sin will not have
+21:60 
+
+21:60 authority over you?
+22:03 
+
+22:03 We have learned that those living under
+22:06 
+
+22:06 the dominion of sin are therefore living
+22:09 
+
+22:09 under the authority of death.
+22:13 
+
+22:13 Since sin and death are fused together
+22:15 
+
+22:15 as one.
+22:18 
+
+22:18 And who are those living under the
+22:21 
+
+22:21 dominion of sin?
+22:24 
+
+22:24 All who come from Adam. Us. Everybody.
+22:29 
+
+22:29 Thus, what is being contrasted by Paul
+22:32 
+
+22:32 are the consequences
+22:34 
+
+22:34 of what happens to a sinner according to
+22:38 
+
+22:38 the law of Moses versus what happens to
+22:41 
+
+22:41 a sinner who by God's grace has been
+22:44 
+
+22:44 righteous, has been justified.
+22:55 
+
+22:55 The consequences of sinning, which is
+22:58 
+
+22:58 God's wrath upon us,
+23:01 
+
+23:01 has been the topic since midway through
+23:04 
+
+23:04 Romans chapter 1.
+23:07 
+
+23:07 And Paul has been preaching that by
+23:10 
+
+23:10 means of a sinner trusting in the
+23:12 
+
+23:12 faithful works of Messiah Yeshua, that
+23:15 
+
+23:15 sinner can be protected from God's
+23:18 
+
+23:18 wrath, which is due to him.
+23:22 
+
+23:22 Thus, the consequences
+23:25 
+
+23:25 of sinning under law is God's wrath,
+23:29 
+
+23:29 which is death. But the consequences for
+23:33 
+
+23:33 committing those same sins under the
+23:36 
+
+23:36 gracious act of God righteousing the
+23:39 
+
+23:39 sinner, we call that grace, is the
+23:42 
+
+23:42 avoidance of God's wrath.
+23:48 
+
+23:48 So then in verse 15 we again encounter
+23:53 
+
+23:53 Jewish idiom and in this case it is
+23:56 
+
+23:56 Jewish idiom used especially by rabbis
+24:01 
+
+24:01 in the standard rabbitic way that a
+24:04 
+
+24:04 matter of scripture interpretation and a
+24:06 
+
+24:06 resultant ruling about it is created.
+24:10 
+
+24:10 Paul puts words in his straw man's
+24:14 
+
+24:14 mouth.
+24:15 
+
+24:15 And the words are in response to Paul
+24:18 
+
+24:18 seemingly implying that if we're free
+24:22 
+
+24:22 from law, then we must also be free from
+24:26 
+
+24:26 sinning.
+24:28 
+
+24:28 So the straw man says, "Well, then let's
+24:31 
+
+24:31 just go on sinning because we're not
+24:33 
+
+24:33 under law, we're under grace."
+24:37 
+
+24:37 And in standard rabbitic expression
+24:39 
+
+24:39 that's that that is a strong
+24:41 
+
+24:41 disagreement with a proposed theological
+24:45 
+
+24:45 ruling. Paul responds, "Heaven forbid."
+24:49 
+
+24:49 And then starting in verse 16, he goes
+24:51 
+
+24:51 on to explain
+24:54 
+
+24:54 why the straw man's idea that it's that
+24:57 
+
+24:57 under grace it's okay to continue
+24:60 
+
+24:60 sinning is simply not correct.
+25:04 
+
+25:04 Now to make his case,
+25:06 
+
+25:06 Paul again resorts to using the
+25:09 
+
+25:09 fundamental doctrine of Judaism called
+25:12 
+
+25:12 the two masters. The doctrine of the two
+25:15 
+
+25:15 masters.
+25:17 
+
+25:17 Now please take note while the concept
+25:20 
+
+25:20 of a person not serving two masters can
+25:23 
+
+25:23 be found existing in the broadest sense
+25:26 
+
+25:26 in the Torah such as the commandment in
+25:28 
+
+25:28 Exodus to serve no other gods but the
+25:30 
+
+25:30 God of Israel. It is not explicitly
+25:34 
+
+25:34 stated in the Bible
+25:36 
+
+25:36 until we read it in the New Testament
+25:40 
+
+25:40 in Luke 16:13.
+25:42 
+
+25:42 No servant can be a slave to two
+25:43 
+
+25:43 masters,
+25:45 
+
+25:45 for he will either hate the first and
+25:47 
+
+25:47 love the second or scorn the second and
+25:48 
+
+25:48 be loyal to the first. You cannot be a
+25:50 
+
+25:50 slave to both God and money. So
+25:54 
+
+25:54 why don't we hear
+25:57 
+
+25:57 this doctrine of the two masters before
+26:01 
+
+26:01 the New Testament?
+26:03 
+
+26:03 Was it an innovation of Christ who
+26:06 
+
+26:06 essentially created and spoke the
+26:08 
+
+26:08 doctrine of the two masters as a new
+26:10 
+
+26:10 kind of Christian doctrine? No. This was
+26:15 
+
+26:15 a longestablished doctrine of Judaism.
+26:19 
+
+26:19 Yeshua was merely using something
+26:21 
+
+26:21 familiar.
+26:24 
+
+26:24 Now remember,
+26:26 
+
+26:26 Judaism was the result of the Babylonian
+26:29 
+
+26:29 exile.
+26:31 
+
+26:31 So Paul knew of this Jewish doctrine of
+26:34 
+
+26:34 the two masters since his childhood.
+26:38 
+
+26:38 Therefore, he uses the doctrine of two
+26:40 
+
+26:40 masters to make his point because the
+26:43 
+
+26:43 Jewish believers in Rome would have
+26:45 
+
+26:45 instantly picked up on it and accepted
+26:47 
+
+26:47 its validity.
+26:50 
+
+26:50 And Paul says that if you obey your
+26:53 
+
+26:53 inner instinct to sin,
+26:56 
+
+26:56 well, that makes you a slave to it.
+26:60 
+
+26:60 And since the Jews connected sinning to
+27:03 
+
+27:03 our evil inclination,
+27:05 
+
+27:05 then they saw the evil inclination as
+27:08 
+
+27:08 one master
+27:10 
+
+27:10 and the good inclination as a second
+27:13 
+
+27:13 master. And Paul reminds his readers,
+27:16 
+
+27:16 you can't sl be slaves to both.
+27:20 
+
+27:20 Once we are slaves to the master of sin,
+27:24 
+
+27:24 but now we are slaves to the master of
+27:26 
+
+27:26 righteousness, God.
+27:31 
+
+27:31 He does something kind of interesting
+27:35 
+
+27:35 in verse 19.
+27:38 
+
+27:38 He sort of apologizes
+27:41 
+
+27:41 for using the choice of words that he
+27:43 
+
+27:43 did.
+27:46 
+
+27:46 Why?
+27:48 
+
+27:48 Because in the diaspora and especially
+27:50 
+
+27:50 so in the capital of the Roman Empire,
+27:53 
+
+27:53 Rome,
+27:55 
+
+27:55 being a slave was a low and degrading
+27:59 
+
+27:59 thing.
+28:02 
+
+28:02 So using the metaphor of slavery to
+28:05 
+
+28:05 express a believer's devotion to obeying
+28:08 
+
+28:08 God was to use something disgusting,
+28:12 
+
+28:12 absolutely inappropriate in Roman
+28:15 
+
+28:15 culture.
+28:17 
+
+28:17 So while Paul understood that sensitiv
+28:22 
+
+28:22 sensitivity,
+28:23 
+
+28:23 he used it as he often does for impact
+28:29 
+
+28:29 to gain the attention of his readers.
+28:32 
+
+28:32 But the point Paul is making here is
+28:35 
+
+28:35 that after being released from slavery
+28:38 
+
+28:38 to the master to sin, it doesn't mean
+28:41 
+
+28:41 that a believer has no obligations to
+28:44 
+
+28:44 his new master, the master of
+28:46 
+
+28:46 righteousness,
+28:48 
+
+28:48 God.
+28:50 
+
+28:50 And I'm afraid that it's often
+28:52 
+
+28:52 mistakenly thought among many
+28:56 
+
+28:56 evangelical Christians that the type of
+28:59 
+
+28:59 freedom and liberty that they gain in
+29:02 
+
+29:02 salvation is the freedom and liberty
+29:05 
+
+29:05 from obedience to God
+29:09 
+
+29:09 or from any obligation to him
+29:10 
+
+29:10 whatsoever.
+29:13 
+
+29:13 Paul makes it clear our new found
+29:17 
+
+29:17 freedom is only
+29:20 
+
+29:20 freedom from our obligation to sin
+29:22 
+
+29:22 because we had allowed our evil
+29:25 
+
+29:25 inclinations to be our master.
+29:30 
+
+29:30 But I also want to point out in verse 19
+29:32 
+
+29:32 how he speaks about how in the past
+29:36 
+
+29:36 those to whom he's writing his letter
+29:39 
+
+29:39 used to use their bodies for impurity
+29:43 
+
+29:43 and for lawlessness
+29:46 
+
+29:46 which says Paul only led to more
+29:49 
+
+29:49 lawlessness.
+29:51 
+
+29:51 What does Paul mean by lawlessness?
+29:55 
+
+29:55 I mean, is he implying
+29:58 
+
+29:58 that they were criminals?
+30:01 
+
+30:01 See, when the Bible speaks of
+30:03 
+
+30:03 lawlessness,
+30:05 
+
+30:05 it's speaking of only one thing, divine
+30:08 
+
+30:08 laws.
+30:10 
+
+30:10 Lawb breakaking in the Bible means to
+30:13 
+
+30:13 break God's divine laws, not laws made
+30:17 
+
+30:17 by human governments.
+30:19 
+
+30:19 In fact, Yeshua was so aware of this
+30:22 
+
+30:22 reality and this understanding among
+30:24 
+
+30:24 Jews that he made it a point to teach
+30:28 
+
+30:28 that worshippers of God were indeed to
+30:31 
+
+30:31 obey their human governments.
+30:35 
+
+30:35 However, in other statements, it is also
+30:37 
+
+30:37 made clear that this only applied to
+30:39 
+
+30:39 government laws that were in moral
+30:41 
+
+30:41 agreement with God's laws.
+30:45 
+
+30:45 Thus, if the human government deified
+30:48 
+
+30:48 their leader. Worshippers of God of
+30:51 
+
+30:51 course were not being instructed to as
+30:54 
+
+30:54 good citizens commit idolatry and
+30:57 
+
+30:57 worship that government leader.
+31:01 
+
+31:01 And it was the same concerning all
+31:03 
+
+31:03 matters of morality. However, when it
+31:05 
+
+31:05 comes to nonmoral matters like
+31:08 
+
+31:08 conscription into the military, taxes,
+31:12 
+
+31:12 contract law, and the like, well, then
+31:15 
+
+31:15 indeed, God's worshippers are to abide
+31:19 
+
+31:19 by their local governmental laws. Thus,
+31:23 
+
+31:23 a very good and appropriate substitute
+31:27 
+
+31:27 for the term lawlessness as used in the
+31:30 
+
+31:30 holy scripture that reveals how it was
+31:31 
+
+31:31 meant in Paul's day would be tolessness.
+31:38 
+
+31:38 Torahlessness.
+31:41 
+
+31:41 In fact, Torahlessness
+31:44 
+
+31:44 carries with it a far more accurate
+31:46 
+
+31:46 sense of what Paul means than
+31:48 
+
+31:48 lawlessness, which sounds to our modern
+31:50 
+
+31:50 ears like the actions of a criminal.
+31:55 
+
+31:55 Now, Paul ends this section
+31:58 
+
+31:58 of his letter to the Romans, chapter 6,
+32:01 
+
+32:01 by stating his final conclusion,
+32:05 
+
+32:05 which is actually in Jewish culture
+32:08 
+
+32:08 called a hakic ruling.
+32:12 
+
+32:12 And after debating his straw man now for
+32:15 
+
+32:15 several chapters,
+32:17 
+
+32:17 verse 23 brings this particular flow of
+32:20 
+
+32:20 thought to a close with a religious
+32:23 
+
+32:23 instruction
+32:24 
+
+32:24 that all who worship Yeshua as Lord and
+32:28 
+
+32:28 Savior are to follow. A ruling that is
+32:31 
+
+32:31 the very basis of Christianity.
+32:34 
+
+32:34 says, "For what earns from sin, what one
+32:38 
+
+32:38 earns from sin is death, but eternal
+32:40 
+
+32:40 life is what one receives as a free gift
+32:42 
+
+32:42 from God in union with the Messiah,
+32:44 
+
+32:44 Yeshua, our Lord." That is his ruling.
+32:49 
+
+32:49 Now, let's move on to chapter 7. Romans
+32:52 
+
+32:52 chapter 7.
+32:57 
+
+32:57 That'll be page 1409 in the Complete
+32:59 
+
+32:59 Jewish Bible.
+33:01 
+
+33:01 Surely you know, brothers, for I am
+33:03 
+
+33:03 speaking to those who understand Torah,
+33:06 
+
+33:06 that the Torah has authority over a
+33:08 
+
+33:08 person only so long as he lives. For
+33:11 
+
+33:11 example, a married woman is bound by
+33:13 
+
+33:13 Torah to her husband while he is alive.
+33:15 
+
+33:15 But if the husband dies, she's released
+33:17 
+
+33:17 from the part of the Torah that deals
+33:18 
+
+33:18 with husbands. Therefore, while the
+33:20 
+
+33:20 husband is alive, she will be called an
+33:22 
+
+33:22 adulteress if she marries another man.
+33:25 
+
+33:25 But if the husband dies, she is free
+33:27 
+
+33:27 from that part of the Torah, so that if
+33:28 
+
+33:28 she marries another man, she's not an
+33:31 
+
+33:31 adulteress.
+33:33 
+
+33:33 Thus, my brothers, you have been made
+33:35 
+
+33:35 dead with regard to the Torah through
+33:37 
+
+33:37 the Messiah's body, so that you may
+33:39 
+
+33:39 belong to someone else, namely the one
+33:42 
+
+33:42 who has been raised from the dead in
+33:44 
+
+33:44 order for us to bear fruit for God. For
+33:46 
+
+33:46 when we were living according to our old
+33:48 
+
+33:48 nature, the passions connected with sins
+33:51 
+
+33:51 worked through the Torah in our various
+33:53 
+
+33:53 parts with the result that we bore fruit
+33:56 
+
+33:56 for death. But now we've been released
+33:58 
+
+33:58 from this aspect of the Torah because we
+34:00 
+
+34:00 have died to that which has had us in
+34:02 
+
+34:02 its clutches. So that we are serving in
+34:05 
+
+34:05 the new way provided by the spirit, not
+34:08 
+
+34:08 in the old way of outward outwardly
+34:11 
+
+34:11 following the letter of the law.
+34:14 
+
+34:14 Therefore, what are we to say? That the
+34:16 
+
+34:16 Torah is sinful. Heaven forbid. Rather,
+34:20 
+
+34:20 the function of the Torah was that
+34:22 
+
+34:22 without it, I would not have known what
+34:23 
+
+34:23 sin is. For example, I would not have
+34:26 
+
+34:26 become conscious of what greed is if the
+34:29 
+
+34:29 Torah had not said, "Thou shalt not
+34:31 
+
+34:31 covet." But sin, seizing the opportunity
+34:35 
+
+34:35 afforded by the commandment, worked in
+34:36 
+
+34:36 me all kinds of evil desires. For apart
+34:39 
+
+34:39 from Torah, sin is dead. I was once
+34:42 
+
+34:42 alive outside the framework of Torah.
+34:45 
+
+34:45 But when the commandment really
+34:47 
+
+34:47 encountered me, sin sprang to life and I
+34:50 
+
+34:50 died.
+34:51 
+
+34:51 The commandment that was intended to
+34:53 
+
+34:53 bring me life was found to be bringing
+34:55 
+
+34:55 me death. For sin, seizing the
+34:58 
+
+34:58 opportunity afforded by the commandment
+34:60 
+
+34:60 deceived me. And through the
+35:02 
+
+35:02 commandment, sin killed me. So the Torah
+35:05 
+
+35:05 is holy. That is, the commandment is
+35:08 
+
+35:08 holy, just, and good.
+35:12 
+
+35:12 Then did something good become for me
+35:15 
+
+35:15 the source of death?
+35:17 
+
+35:17 Heaven forbid.
+35:19 
+
+35:19 Rather, it was sin working death in me
+35:22 
+
+35:22 through something good, so that sin
+35:24 
+
+35:24 might be clearly exposed as sin, so that
+35:27 
+
+35:27 sin through the commandment might come
+35:29 
+
+35:29 to be experienced as sinful beyond
+35:31 
+
+35:31 measure. For we know that the Torah is
+35:35 
+
+35:35 of the spirit. But as for me, I'm bound
+35:37 
+
+35:37 to the old nature, sold as to sin as a
+35:40 
+
+35:40 slave. I don't understand my own
+35:43 
+
+35:43 behavior.
+35:44 
+
+35:44 I don't do what I want to do. Instead, I
+35:48 
+
+35:48 do the very thing I hate.
+35:51 
+
+35:51 But now, it's no longer the real me
+35:54 
+
+35:54 doing it, but sin housed inside of me.
+35:56 
+
+35:56 For I know that there is nothing good
+35:59 
+
+35:59 housed inside of me. That is my inside
+36:01 
+
+36:01 my old nature. I can want what's good,
+36:04 
+
+36:04 but I can't do it.
+36:08 
+
+36:08 For I don't do the good I want. Instead,
+36:10 
+
+36:10 the evil that I don't want is what I do.
+36:15 
+
+36:15 For I don't for if I am doing what the
+36:18 
+
+36:18 real me doesn't want, it's no longer the
+36:20 
+
+36:20 real me me doing it, but the sin housed
+36:23 
+
+36:23 inside of me. So, I find it to be the
+36:25 
+
+36:25 rule, a kind of perverse Torah that
+36:28 
+
+36:28 although I want to do what is good,
+36:29 
+
+36:29 evil's right there with me. For in my
+36:32 
+
+36:32 inner self, I completely agree with
+36:35 
+
+36:35 God's Torah. But in my various parts, I
+36:39 
+
+36:39 see a different Torah. One that battles
+36:42 
+
+36:42 with the Torah in my mind and makes me a
+36:45 
+
+36:45 prisoner of sins Torah which is
+36:47 
+
+36:47 operating in my various parts. Oh, what
+36:49 
+
+36:49 a miserable creature I am.
+36:53 
+
+36:53 Who's going to rescue me from this body
+36:55 
+
+36:55 bound for death?
+36:58 
+
+36:58 Thanks be to God, he will. through
+37:01 
+
+37:01 Yeshua the Messiah our Lord.
+37:08 
+
+37:08 You know, this chapter, if it had a
+37:09 
+
+37:09 title,
+37:11 
+
+37:11 should probably be true liberty is
+37:16 
+
+37:16 freedom from the condemnation of the
+37:18 
+
+37:18 law.
+37:21 
+
+37:21 Now, I spent quite a bit of time at the
+37:25 
+
+37:25 beginning of our lesson today explaining
+37:26 
+
+37:26 that the key to understanding the New
+37:29 
+
+37:29 Testament and especially Paul is to spot
+37:34 
+
+37:34 his Jewish idioms and expressions.
+37:38 
+
+37:38 The opening verses
+37:40 
+
+37:40 of Romans 7 afford just such an
+37:43 
+
+37:43 opportunity.
+37:46 
+
+37:46 Paul offers this odd opening to chapter
+37:50 
+
+37:50 7, saying that, "Well, his brothers
+37:54 
+
+37:54 ought to already know most of what he's
+37:57 
+
+37:57 about to tell them."
+37:59 
+
+37:59 See, Paul's brothers are the Jewish
+38:02 
+
+38:02 believers of Rome because he says that
+38:05 
+
+38:05 he is speaking in regard to those who
+38:08 
+
+38:08 know and understand Torah. Well, at
+38:10 
+
+38:10 least that's what the Complete Jewish
+38:11 
+
+38:11 Bible says.
+38:14 
+
+38:14 Most English versions don't use the word
+38:16 
+
+38:16 Torah. It'll either say law or the law.
+38:22 
+
+38:22 So in those versions, Paul is speaking
+38:25 
+
+38:25 of those who already ought to know law.
+38:29 
+
+38:29 Now, we discussed in an earlier lesson
+38:31 
+
+38:31 that by adding the definite article
+38:33 
+
+38:33 'the' before the word law, we turn it
+38:37 
+
+38:37 into the law. The law in Jewish thought
+38:42 
+
+38:42 means the law of Moses.
+38:46 
+
+38:46 The problem is that in this verse the
+38:49 
+
+38:49 definite article is not actually there.
+38:55 
+
+38:55 Bible translators have added the word
+38:58 
+
+38:58 'the'
+39:00 
+
+39:00 in order to make it appear that Paul is
+39:03 
+
+39:03 speaking of the law of Moses. But the
+39:06 
+
+39:06 Greek New Testament manuscripts
+39:09 
+
+39:09 don't have it that way.
+39:12 
+
+39:12 Now, I've already explained that the
+39:14 
+
+39:14 Greek word for law is nomos and that
+39:17 
+
+39:17 Paul uses the term nomos to refer to
+39:19 
+
+39:19 several different kinds of law, not only
+39:22 
+
+39:22 the law of Moses. So, our challenge then
+39:25 
+
+39:25 is to identify which kind of law he's
+39:28 
+
+39:28 speaking about at any given time. Since
+39:31 
+
+39:31 Roman since in Romans the term law is
+39:35 
+
+39:35 used constantly
+39:38 
+
+39:38 and the general consensus of Bible
+39:40 
+
+39:40 translators is that Paul is indeed
+39:44 
+
+39:44 speaking about the law of Moses in
+39:47 
+
+39:47 verses 1 through3 when he uses the
+39:49 
+
+39:49 analogy of a woman being married to her
+39:52 
+
+39:52 husband but then the husband dies. So
+39:55 
+
+39:55 according to the law of Moses she's free
+39:57 
+
+39:57 to be married to another man.
+39:60 
+
+39:60 And this freedom is because since the
+40:01 
+
+40:01 husband died, he's no longer under law.
+40:05 
+
+40:05 So now the widow was set free.
+40:08 
+
+40:08 Virtually every Bible commentary I could
+40:12 
+
+40:12 find agreed that what Paul was quoting
+40:16 
+
+40:16 was a commandment from the Torah,
+40:19 
+
+40:19 the law of Moses about the circumstances
+40:22 
+
+40:22 under which a widow could remarry.
+40:25 
+
+40:25 And all these Bible commentators are
+40:27 
+
+40:27 wrong.
+40:29 
+
+40:29 They're all wrong.
+40:32 
+
+40:32 How do I know they're wrong? There is no
+40:35 
+
+40:35 Torah law that deals with a widow being
+40:38 
+
+40:38 able to remarry. In fact, it's
+40:40 
+
+40:40 forbidden.
+40:44 
+
+40:44 The closest thing there is in the law of
+40:48 
+
+40:48 Moses to a widow
+40:51 
+
+40:51 legitimately
+40:52 
+
+40:52 remarrying after a husband's death is
+40:54 
+
+40:54 the law of lever at marriage
+40:57 
+
+40:57 whereby a man dies but his wife has
+40:60 
+
+40:60 produced him no sons.
+41:03 
+
+41:03 The man's brother is required to marry
+41:05 
+
+41:05 the widow and then produce a male child
+41:09 
+
+41:09 with her for an heir.
+41:11 
+
+41:11 The reason is so the deceased husband's
+41:15 
+
+41:15 bloodlines will continue because the son
+41:18 
+
+41:18 produced by the widow and the brother
+41:19 
+
+41:19 are considered as belonging to the
+41:22 
+
+41:22 deceased husband.
+41:24 
+
+41:24 Now clearly this is not at all what Paul
+41:28 
+
+41:28 has in mind and the law of Moses has no
+41:31 
+
+41:31 other laws
+41:33 
+
+41:33 in this regard to a widow remarrying
+41:38 
+
+41:38 rather in verses 1 through3 Paul is
+41:42 
+
+41:42 citing a general law of Jewish society
+41:47 
+
+41:47 that when a Jewish woman is widowed she
+41:50 
+
+41:50 may remarry and it's not considered
+41:52 
+
+41:52 adultery. The important issue for us,
+41:55 
+
+41:55 however, is where this law comes from.
+41:58 
+
+41:58 Clearly, it does not come from the law
+42:00 
+
+42:00 of Moses. It does not come from the
+42:02 
+
+42:02 Torah.
+42:04 
+
+42:04 Rather, it comes from tradition.
+42:07 
+
+42:07 It comes from Jewish law.
+42:09 
+
+42:09 Paul is not referring to scripture here.
+42:13 
+
+42:13 He's referring to Holah.
+42:17 
+
+42:17 Because in the Mishna, we read this. A
+42:21 
+
+42:21 woman is acquired in marriage in three
+42:23 
+
+42:23 ways. And she acquires her freedom in
+42:26 
+
+42:26 two. She acquires her freedom by divorce
+42:29 
+
+42:29 or by her husband's death. As for
+42:32 
+
+42:32 divorce, it is well, since it is
+42:35 
+
+42:35 written, then he shall write her a bill
+42:37 
+
+42:37 of divorcement. But whence do we know
+42:39 
+
+42:39 that she is freed from by her husband's
+42:41 
+
+42:41 death? It is logic.
+42:45 
+
+42:45 He the husband bound her. Hence he frees
+42:48 
+
+42:48 her. Thus, death is compared to divorce.
+42:51 
+
+42:51 Just as divorce completely frees her, so
+42:53 
+
+42:53 does death completely free her.
+42:57 
+
+42:57 This is Jewish law. This is not the
+42:59 
+
+42:59 Torah of Moses.
+43:03 
+
+43:03 The Torah carries the death penalty
+43:07 
+
+43:07 for a woman who remarries because it is
+43:09 
+
+43:09 viewed as adultery.
+43:12 
+
+43:12 So a ruling of Hollica, a tradition was
+43:16 
+
+43:16 created within Judaism that says that a
+43:19 
+
+43:19 widow who remarries is not guilty of
+43:21 
+
+43:21 adultery. Therefore, we know that in
+43:25 
+
+43:25 Romans 7 1-3, we have an example
+43:29 
+
+43:29 of when Paul uses the term nomos to mean
+43:33 
+
+43:33 law in the sense of holah, in the sense
+43:36 
+
+43:36 of Jewish law. You you following me on
+43:39 
+
+43:39 this? Sure hope so. Sure. quiet
+43:46 
+
+43:46 and clearly Paul gives much authority to
+43:50 
+
+43:50 this ruling of the rabbis and he accepts
+43:52 
+
+43:52 it as legitimate.
+43:56 
+
+43:56 However, I don't think Paul has a clear
+43:60 
+
+44:00 conscious line of demarcation
+44:04 
+
+44:04 between the law of Moses and Jewish law.
+44:08 
+
+44:08 Most of the time he seems to see Jewish
+44:12 
+
+44:12 law as just but an ext expanded
+44:14 
+
+44:14 interpretation of the law of Moses. So
+44:18 
+
+44:18 it's nearly one and the same to him.
+44:22 
+
+44:22 This is because that's exactly how
+44:24 
+
+44:24 Jewish society viewed it.
+44:28 
+
+44:28 When he speaks of the law of Moses from
+44:30 
+
+44:30 a historical technical sense, that's one
+44:33 
+
+44:33 thing. But when he speaks about law from
+44:37 
+
+44:37 a Jewish social cultural sense, the law
+44:42 
+
+44:42 of Moses and Jewish law are so closely
+44:45 
+
+44:45 interrelated that most times he sees
+44:47 
+
+44:47 them as unified.
+44:51 
+
+44:51 So when in verse one he says that his
+44:53 
+
+44:53 brothers already understand law, he
+44:57 
+
+44:57 means they understand Jewish law, holah,
+45:00 
+
+45:00 the Jewish law code of Jewish culture.
+45:05 
+
+45:05 It doesn't mean that they've been
+45:07 
+
+45:07 formerly trained in the law of Moses
+45:10 
+
+45:10 like the priests were.
+45:12 
+
+45:12 We must remember that in the Jewish
+45:14 
+
+45:14 diaspora especially, the only real
+45:18 
+
+45:18 contact that Jews had with their
+45:21 
+
+45:21 religious authorities took place in the
+45:23 
+
+45:23 synagogue
+45:25 
+
+45:25 where the Pharisees ruled. And the
+45:28 
+
+45:28 Pharisees were the authors and enforcers
+45:31 
+
+45:31 not of the law of Moses, but of Hollica.
+45:36 
+
+45:36 It was Holah that ruled Judaism in the
+45:40 
+
+45:40 synagogue, not the law of Moses.
+45:45 
+
+45:45 Now, I hope this is beginning to hit
+45:47 
+
+45:47 home with you.
+45:49 
+
+45:49 as I realize you have been learning
+45:51 
+
+45:51 almost an entire new vocabulary and I'm
+45:55 
+
+45:55 sure it's been quite a challenge
+45:57 
+
+45:57 quite a challenge
+45:60 
+
+45:60 but it starts to get even more complex
+46:03 
+
+46:03 with verse four
+46:05 
+
+46:05 Paul using the illustration and analogy
+46:09 
+
+46:09 that he built in verses 1 through3 about
+46:11 
+
+46:11 the widow remarrying says that believers
+46:14 
+
+46:14 in Yeshua have been made dead to the
+46:17 
+
+46:17 Torah dead to the law. But here Paul
+46:20 
+
+46:20 switches and he means the law of Moses
+46:24 
+
+46:24 and not Jewish law. How do I know that?
+46:27 
+
+46:27 Because the definite article 'the' is
+46:31 
+
+46:31 present there in the Greek in verse
+46:33 
+
+46:33 four. So Paul is saying the law
+46:39 
+
+46:39 which indicates the law of Moses. Now
+46:41 
+
+46:41 remember, he's not trying to apply
+46:46 
+
+46:46 the rule of Holica
+46:49 
+
+46:49 of verses 1 through3 to verse 4. He's
+46:51 
+
+46:51 just using as an illustration
+46:54 
+
+46:54 of how to think about a believer dying
+46:59 
+
+46:59 to the law.
+47:02 
+
+47:02 And in the case of the widow, it was who
+47:06 
+
+47:06 died? Her husband.
+47:09 
+
+47:09 So using that illustration in the case
+47:11 
+
+47:11 of verse 4,
+47:14 
+
+47:14 it's the believer in Yeshua that died to
+47:18 
+
+47:18 the law of Moses. See, here's the thing.
+47:22 
+
+47:22 Regardless of what this means,
+47:26 
+
+47:26 the important point is who died?
+47:31 
+
+47:31 The believer or the law?
+47:35 
+
+47:35 It was the believer who died. The law
+47:38 
+
+47:38 didn't die.
+47:42 
+
+47:42 However, because Christians have had it
+47:44 
+
+47:44 drilled into our heads for 19 centuries
+47:49 
+
+47:49 that the law has died, we unconsciously
+47:53 
+
+47:53 read that into this passage.
+47:57 
+
+47:57 But it says
+47:59 
+
+47:59 the believer died. Nothing about the law
+48:03 
+
+48:03 dying. Look at it carefully. Look at it.
+48:06 
+
+48:06 Who or what died? Man, this is
+48:08 
+
+48:08 important.
+48:10 
+
+48:10 Did the person die or did the law die?
+48:12 
+
+48:12 Is there any implication that the law
+48:15 
+
+48:15 died?
+48:17 
+
+48:17 No. None.
+48:21 
+
+48:21 So, what can it mean then for a believer
+48:24 
+
+48:24 to die to the law? Well, what in the
+48:28 
+
+48:28 world is Paul getting at here? I mean,
+48:31 
+
+48:31 we can take his assertion to mean
+48:34 
+
+48:34 basically one of two things.
+48:36 
+
+48:36 First, believers no longer have any
+48:38 
+
+48:38 obligation to follow the law of Moses.
+48:40 
+
+48:40 And therefore, for us, any violation of
+48:44 
+
+48:44 the law of Moses is simply not sin for
+48:47 
+
+48:47 us. Or two,
+48:51 
+
+48:51 believers no longer are affected by some
+48:54 
+
+48:54 particular aspect
+48:56 
+
+48:56 of the law of Moses. The institutional
+48:59 
+
+48:59 church says option one's correct. We
+49:02 
+
+49:02 have no obligation to follow God's laws
+49:05 
+
+49:05 as found in the law of Moses. And if we
+49:07 
+
+49:07 do something that the law of Moses
+49:09 
+
+49:09 prohibits, it is not sin for believers.
+49:14 
+
+49:14 Problem is,
+49:16 
+
+49:16 not only does Christ in Matthew 5 say
+49:19 
+
+49:19 the opposite,
+49:21 
+
+49:21 so does the Apostle John
+49:24 
+
+49:24 in 1 John 3:4. He says, "Everyone who
+49:27 
+
+49:27 keeps sinning is violating Torah."
+49:31 
+
+49:31 Indeed, sin is violation of the Torah.
+49:38 
+
+49:38 Now, option two is obviously the correct
+49:41 
+
+49:41 one. In fact, it's the fairly obvious
+49:45 
+
+49:45 choice. There's there is some aspect of
+49:48 
+
+49:48 the Torah law that believers are no
+49:50 
+
+49:50 longer under. And Paul has been speaking
+49:53 
+
+49:53 of that aspect all throughout Romans.
+49:57 
+
+49:57 See, the focus of his letter, think
+49:59 
+
+49:59 about this again. What's been the focus
+50:02 
+
+50:02 of his letter? The focus of his letter
+50:04 
+
+50:04 has been God's wrath for sinners. And
+50:07 
+
+50:07 how do we avoid it? You want to avoid
+50:10 
+
+50:10 it? I want to avoid it.
+50:15 
+
+50:15 The issue has been the condemnation,
+50:19 
+
+50:19 the death penalty that comes from our
+50:23 
+
+50:23 sinning. That's been the whole issue.
+50:27 
+
+50:27 And Paul has said that the Torah, the
+50:29 
+
+50:29 law of Moses, details God's law so that
+50:33 
+
+50:33 what is sin and what is not, it becomes
+50:36 
+
+50:36 crystal clear to us.
+50:39 
+
+50:39 But it also details the penalties for
+50:42 
+
+50:42 sin.
+50:44 
+
+50:44 The next chapter of Romans, yeah, this
+50:48 
+
+50:48 gets really interesting, is Romans
+50:50 
+
+50:50 chapter 8. And Romans chapter 8 begins
+50:54 
+
+50:54 with these words.
+50:57 
+
+50:57 Therefore,
+50:59 
+
+50:59 there is no longer any condemnation
+51:03 
+
+51:03 awaiting those who are in union with
+51:05 
+
+51:05 Messiah Yeshua.
+51:08 
+
+51:08 There it is. Paul has just summed up
+51:13 
+
+51:13 things that at the end of chapter that
+51:16 
+
+51:16 come at the end of chapter six with for
+51:18 
+
+51:18 what one earns from sin is death.
+51:21 
+
+51:21 But eternal life is what one receives as
+51:24 
+
+51:24 a free gift from God in union with the
+51:26 
+
+51:26 Messiah Yeshua, our Lord. He sums up
+51:28 
+
+51:28 then chapter 7 of Romans
+51:31 
+
+51:31 with the first verse of chapter 8.
+51:33 
+
+51:33 Therefore, there's no longer
+51:35 
+
+51:35 condemnation
+51:37 
+
+51:37 awaiting those who are in union with the
+51:39 
+
+51:39 Messiah Yeshua. See, the aspect of the
+51:42 
+
+51:42 Torah that believers are dead to is the
+51:46 
+
+51:46 condemnation
+51:48 
+
+51:48 that comes from disobeying its many
+51:50 
+
+51:50 laws. We're not dead to the Torah
+51:52 
+
+51:52 itself.
+51:55 
+
+51:55 Salvation has not freed us from
+51:57 
+
+51:57 obedience to the law. Rather, salvation
+52:00 
+
+52:00 has freed us from the death penalty that
+52:03 
+
+52:03 the law requires for our disobedience to
+52:07 
+
+52:07 the law.
+52:10 
+
+52:10 Where have we heard this before?
+52:13 
+
+52:13 Matthew 5 17-19.
+52:18 
+
+52:18 familiar to this body.
+52:21 
+
+52:21 Don't think that I've come to abolish
+52:24 
+
+52:24 the Torah or the prophets. I have not
+52:26 
+
+52:26 come to abolish, but to complete. Yes,
+52:29 
+
+52:29 indeed. I tell you that until heaven and
+52:31 
+
+52:31 earth passes away, not so much as a
+52:33 
+
+52:33 uterous stroke is going to pass from the
+52:35 
+
+52:35 Torah. Not until everything that must
+52:38 
+
+52:38 happen has happened. So who uh whoever
+52:40 
+
+52:40 disobys
+52:42 
+
+52:42 the least of these commandments and
+52:45 
+
+52:45 teaches others to do so is going to be
+52:46 
+
+52:46 called least in the kingdom of heaven.
+52:48 
+
+52:48 But whoever obeys them and teaches them
+52:52 
+
+52:52 will be called great in the kingdom of
+52:55 
+
+52:55 heaven.
+52:57 
+
+52:57 So according to Christ and according to
+52:59 
+
+52:59 Paul, the law of Moses remains in effect
+53:02 
+
+53:02 for believers. But through God's grace,
+53:06 
+
+53:06 we are saved from the condemnation of
+53:09 
+
+53:09 what happens when we break any of those
+53:11 
+
+53:11 laws, when we sin.
+53:15 
+
+53:15 So since that's the case,
+53:17 
+
+53:17 then what happens to believers who
+53:20 
+
+53:20 refuse to obey the law of Moses?
+53:25 
+
+53:25 Christ says
+53:27 
+
+53:27 that whether we obey or don't, we're
+53:30 
+
+53:30 still members of the kingdom of heaven.
+53:33 
+
+53:33 that is we remain saved. Although other
+53:35 
+
+53:35 passages that Paul makes declare that
+53:38 
+
+53:38 that's true only to a point.
+53:42 
+
+53:42 However, the kingdom of heaven
+53:44 
+
+53:44 is a real kingdom.
+53:47 
+
+53:47 It's going to have a real king
+53:49 
+
+53:49 Yeshua. It's going to have real rules
+53:52 
+
+53:52 and laws and it will have real citizens
+53:56 
+
+53:56 whose status will be arranged in a real
+53:59 
+
+53:59 hierarchy.
+54:00 
+
+54:00 church often refers to this heavenly
+54:03 
+
+54:03 hierarchy as jewels placed in our
+54:05 
+
+54:05 crowns.
+54:08 
+
+54:08 Yeshua says that those believers who
+54:11 
+
+54:11 strive
+54:13 
+
+54:13 to obey the law of Moses will be given
+54:15 
+
+54:15 the greatest status in the kingdom of
+54:18 
+
+54:18 heaven. Those believers who say they see
+54:21 
+
+54:21 no need to obey the law of Moses will be
+54:24 
+
+54:24 given the least status in the kingdom of
+54:27 
+
+54:27 heaven.
+54:28 
+
+54:28 So if your goal
+54:31 
+
+54:31 is to make it into the God's kingdom by
+54:33 
+
+54:33 the skin of your teeth,
+54:37 
+
+54:37 not a very wise goal in my opinion,
+54:41 
+
+54:41 then simply determine that the law is
+54:43 
+
+54:43 not for you.
+54:46 
+
+54:46 But if your goal is to please God on
+54:48 
+
+54:48 this earth and to obey his law to the
+54:50 
+
+54:50 fullest extent of your ability in your
+54:52 
+
+54:52 circumstances, which I think is a very
+54:54 
+
+54:54 good goal,
+54:56 
+
+54:56 then a far greater experience and status
+55:00 
+
+55:00 in the kingdom of God awaits you. Now, I
+55:03 
+
+55:03 have utterly no idea of the tangible
+55:07 
+
+55:07 differences between these two statuses,
+55:10 
+
+55:10 which I did, but I did once hear a
+55:13 
+
+55:13 person describe it this way.
+55:16 
+
+55:16 If when you go to heaven and you get
+55:18 
+
+55:18 into the line where they're handing out
+55:19 
+
+55:19 transportation,
+55:21 
+
+55:21 which would you rather have, a Mercedes
+55:23 
+
+55:23 or a skateboard?
+55:29 
+
+55:29 I think we'll continue Romans chapter 7
+55:31 
+
+55:31 next time.
+55:34 
+
+55:34 For more teachings of real Bible study
+55:36 
+
+55:36 and to rediscover God's word with Tom
+55:39 
+
+55:39 Bradford, visit Torah Class today on the
+55:42 
+
+55:42 web, streaming TV, or download the Torah
+55:45 
+
+55:45 class mobile app.
