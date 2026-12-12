@@ -1,0 +1,929 @@
+{
+  "id": "romans-11",
+  "title": "羅馬書第十一課｜先有信心，行為為證",
+  "englishTitle": "Faith Comes First…Works Prove It · Romans 4:9–25",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-11.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 4:9–25",
+  "sourcePrefix": "romans-11/",
+  "translationFile": "source/romans-11/Romans-11-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "亞伯拉罕為何被算為義？",
+      "englishTitle": "Why was Abraham counted righteous?",
+      "blocks": [
+        {
+          "id": "r11-1-1",
+          "type": "paragraph",
+          "text": "上星期我們開始讀羅馬書第四章時看到，保羅其實是在作一篇米德拉什（Midrash，מדרש），也就是對創世記十五章6節作一番解釋性的探討，藉此支持他的主張，福音拯救猶太人和外邦人的條件完全相同。創世記這段經文講的是神因亞伯拉罕的信靠而算他為義。"
+        },
+        {
+          "id": "r11-1-2",
+          "type": "paragraph",
+          "text": "還有另一個角度能幫助我們看出保羅的思路要往哪裡去。我們先稍微繞個路，談一件事。這件事雖是我們信仰的根基，卻未必容易掌握。我們就從這裡說起吧。"
+        },
+        {
+          "id": "r11-1-3",
+          "type": "paragraph",
+          "text": "到目前為止，保羅一直主張，父會使人為義，會因人信靠耶穌（Yeshua）是主、是彌賽亞而稱人為義。可是他其實還沒有用聖經證明確是如此。明白嗎？我說的是舊約聖經，因為當時還沒有新約可以引用。"
+        },
+        {
+          "id": "r11-1-4",
+          "type": "paragraph",
+          "text": "保羅論證的核心是，人，無論猶太人還是外邦人，唯有一直信靠耶穌走上十字架所成就的事，才能被稱為義。我們自己遵行摩西律法的行為和作為，不能使我們稱義。最要緊的是，他說這對外邦人和猶太人都適用。"
+        },
+        {
+          "id": "r11-1-5",
+          "type": "paragraph",
+          "text": "這樣的論證會使他跟住在羅馬（Rome）的猶太人起正面衝突，信主的、不信主的都一樣。更有甚者，表面看來，尤其在不懂這些細微差別的外邦人眼中，他跟耶穌的兄弟雅各（James）也正面衝突了。雅各可是早期教會最高的領袖。"
+        },
+        {
+          "id": "r11-1-6",
+          "type": "paragraph",
+          "text": "雅各以耶路撒冷（Jerusalem）為總部，從那裡帶領聖地（Holy Land）信主的猶太人。保羅則走遍亞細亞（Asia），帶領散居各地（Diaspora）信主的猶太人和信主的外邦人。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "中英文小標為編排所加。時間依字幕，末段標至最後一行起點。經文按課堂朗讀翻譯。正文保留講者的第一人稱、神學觀點和歷史判斷，未另作史實核證。耶穌的希伯來名為 Yeshua（ישוע）。"
+      ],
+      "timestamp": "00:02–02:43",
+      "en": "As we saw to begin Romans chapter 4 last week, Paul is essentially offering a midrash. That's kind of an interpreted discussion of Genesis 15 6 to bolster his case that the gospel saves both Jews and Gentiles under exactly the same terms. This Genesis passage tells the story of Abraham being reckoned by God to be righteous on account of his trust. But there is yet another aspect that helps us to understand where Paul was going with his line of thought. So let's take a little bit of a detour to discuss something that although fundamental to our faith is not necessarily easy to grasp. And we'll begin it this way. While so far Paul has asserted that the father will righteous people, he will justify people on account of trust in Yeshua as Lord and Messiah. He really has not proved this to be the case according to scripture. All right? meaning Old Testament scripture since there was no New Testament to refer to. The core of Paul's argument is that people, Jews and Gentiles, can only be righteous by a an abiding trust in Yeshua's deed of going to the cross and not by our own works and deeds of following the law of Moses. But most importantly, he says, this applies to both Gentiles and Jews. Now, this line of argument would have put him at loggerheads with the Jews living in Rome, whether they were believing or non-believing Jews, even more on the surface, and especially to Gentiles who didn't understand such nuances. It put him in a head-on collision with James, brother of Yeshua, who was the supreme leader of the early church. James operated from his headquarters in Jerusalem. And from there he led the believing Jews of the Holy Land while Paul worked throughout Asia leading the believing Jews of the diaspora as well as the believing Gentiles."
+    },
+    {
+      "id": "2",
+      "title": "雅各書為何令路德不安？",
+      "englishTitle": "What troubled Luther about James?",
+      "blocks": [
+        {
+          "id": "r11-2-1",
+          "type": "paragraph",
+          "text": "在新約那卷以雅各為名的書裡，他寫到信徒的行為，所用的篇幅跟寫到信靠彌賽亞一樣多。馬丁・路德（Martin Luther）注意到了這一點。他非常不贊同雅各的話，甚至想把雅各書從新約正典中刪去，因為在路德看來，福音裡根本沒有行為的地位。"
+        },
+        {
+          "id": "r11-2-2",
+          "type": "paragraph",
+          "text": "所以他認為雅各書跟保羅的著作相矛盾，自然也跟路德自己那套靠信心、唯獨靠信心得救的教義相矛盾。路德採取這立場，部分原因是他基本上是反猶太的，雅各書的猶太色彩太濃了些，不合他的胃口。"
+        },
+        {
+          "id": "r11-2-3",
+          "type": "paragraph",
+          "text": "我們稍微花點時間看看雅各說了什麼，特別惹惱了路德。在他看來，這跟我們一直在讀的保羅在羅馬書裡所說的完全背道而馳，也就跟路德的恩典教義背道而馳。"
+        },
+        {
+          "id": "r11-2-4",
+          "type": "paragraph",
+          "text": "這也讓我們看清一個一直困擾基督徒和彌賽亞信徒的難題。等一下就會看到，從保羅的時代起就有這個問題了。信靠與行為各有什麼作用？怎樣才能取得恰當的平衡？"
+        },
+        {
+          "id": "r11-2-5",
+          "type": "paragraph",
+          "text": "我讀給你們聽的時候，請留意，雅各簡直像在直接回應保羅在羅馬書第四章論亞伯拉罕的米德拉什。雅各也引用創世記十五章6節，並且提出自己的理由，解釋神為何算亞伯拉罕為義。"
+        },
+        {
+          "id": "r11-2-6",
+          "type": "paragraph",
+          "text": "想跟著看的，可以翻到聖經後面的雅各書第二章。我們要看14到26節。我讀給你們聽。雅各書第二章14到26節，是這麼說的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "02:43–05:22",
+      "en": "Now, in the New Testament book that's named after him, James focused his writings as much on the works of a believer as he did on trust in Messiah. Martin Luther noticed this. and he was so disapproving of what James had to say that he wanted the book of James removed from the New Testament cannon because Luther found no place in the gospel for the role of deeds. Therefore, he saw the book of James as contradictory to Paul's writings and therefore as also contradictory to Luther's own doctrine of faith and faith alone as the means to salvation. Part of Luther's stance stemmed from the fact that he was basically anti-Semitic and thus the book of James was a little bit too Jewish for his liking. Now, we're going to spend just a short time looking at what James said that particularly upset Luther because it to to him it ran completely counter to what we've been reading that Paul had to say in the book of Romans. And therefore also it ran counter to Luther's doctrine of grace. But it also highlights for us the conundrum that has always existed within the Christian and Messianic faith even from Paul's day as we're going to see about finding this proper balance between the roles of trust versus works. Now, as I read this to you, notice it's almost as though James is responding directly to Paul's midrash about Abraham in Romans chapter 4. As James also refers to Genesis 15:6, and he supplies his own reasoning for God reckoning Abraham as righteous. If you want to go there, you can go to James chapter 2 towards the back of your Bible. Verses, we're going to look at verses 14- 26. I'll read them to you. Verses 14- 26. James chapter 2. Here's what it says."
+    },
+    {
+      "id": "3",
+      "title": "雅各書二章14至26節｜信心與行動",
+      "englishTitle": "James 2:14–26 · Faith and actions",
+      "blocks": [
+        {
+          "id": "r11-3-1",
+          "type": "quote",
+          "text": "我的弟兄們，一個人自稱有信心，卻沒有行動來證明，有什麼用呢？這樣的信心能救他嗎？"
+        },
+        {
+          "id": "r11-3-2",
+          "type": "quote",
+          "text": "假如有弟兄或姊妹缺衣少食，有人對他說：「平安（Shalom，שלום）！要穿得暖，身體要好啊！」卻不給他所需要的東西，有什麼用呢？同樣，信心若孤零零的，沒有行動相伴，就是死的。"
+        },
+        {
+          "id": "r11-3-3",
+          "type": "quote",
+          "text": "也許有人會說：「你有信心，我有行動。」好啊，你不用行動，把你那信心顯給我看吧！我就用我的行動把我的信心顯給你看。"
+        },
+        {
+          "id": "r11-3-4",
+          "type": "quote",
+          "text": "你信神只有一位。好得很！鬼魔也信，光是想到就嚇得發抖。唉，糊塗人哪！你想看證據，知道這種信心離了行動就結不出果子來嗎？"
+        },
+        {
+          "id": "r11-3-5",
+          "type": "quote",
+          "text": "我們的父亞伯拉罕（Avraham Avinu，אברהם אבינו）把兒子以撒（Yitsak）獻在祭壇上的時候，豈不正是因行動被宣告為義嗎？你看，他的信心和行動一同運作，信心藉著行動才得以完全。"
+        },
+        {
+          "id": "r11-3-6",
+          "type": "quote",
+          "text": "這就應驗了《塔納赫》（Tanakh，תנ״ך），也就是舊約裡的那段話：「亞伯拉罕信神，這就記在他的帳上，算作義。」他甚至被稱為神的朋友。你們看，人被宣告為義是因著行動，並非單憑信心。"
+        },
+        {
+          "id": "r11-3-7",
+          "type": "quote",
+          "text": "照樣，妓女喇合（Raav）接待使者，又送他們從另一條路出去，難道不也是因行動被宣告為義嗎？的確，身體沒有靈是死的，信心沒有行動也是死的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕的「Abraham Aanu」依緊接的解釋「Abraham, our father」作 Avraham Avinu。稍後重引時字幕作「sons, Isaac」，依前一次朗讀及人名譯作「兒子以撒」。"
+      ],
+      "timestamp": "05:22–07:33",
+      "en": "Now, what good is it, my brothers, if someone claims to have faith but has no actions to prove it? Is such a faith able to save him? Suppose a brother or sister who is without clothes and daily food and somebody says to him shalom keep warm and healthy and without giving him what he needs what good does it do. Thus faith by itself unaccompanied by actions is dead. But someone will say well you have uh you have faith I have actions. Well, show me this faith of yours without the actions, and I'll show you my faith by my actions. You believe God is one. Good for you. The demons believe it, too. The thought makes them shudder with fear. Oh, but foolish fellow. Do you want to be shown that such faith apart from actions is barren? Wasn't Abraham Aanu, Abraham, our father, declared righteous because of actions when he offered up his son Yitsak on the altar. You see that his faith worked with his actions by the actions. The faith was made complete and the passage of the Tanakh the Old Testament was fulfilled which says Abraham had faith in God and it was credited to his account as righteousness. He was even called God's friend. You see that a person is declared righteous because of actions and not just because of faith alone. Likewise, was it Raav, the prostitute, also declared righteous because of actions? When she welcomed the messengers and sent them out by another route. Indeed, just as the body without a spirit is dead, so too, faith without actions is dead."
+    },
+    {
+      "id": "4",
+      "title": "保羅與雅各各自在回答什麼問題？",
+      "englishTitle": "What questions were Paul and James answering?",
+      "blocks": [
+        {
+          "id": "r11-4-1",
+          "type": "paragraph",
+          "text": "保羅在羅馬書三章24節說："
+        },
+        {
+          "id": "r11-4-2",
+          "type": "quote",
+          "text": "藉著神的恩典，所有人都白白得著在祂面前被視為義人的身分。這是藉著彌賽亞耶穌所成就的救贖，祂把我們從罪的奴役中贖了出來。"
+        },
+        {
+          "id": "r11-4-3",
+          "type": "paragraph",
+          "text": "可是我們卻讀到雅各說："
+        },
+        {
+          "id": "r11-4-4",
+          "type": "quote",
+          "text": "我的弟兄們，一個人自稱有信心，卻沒有行動來證明，有什麼用呢？這樣的信心能救他嗎？信心若孤零零的，沒有行動相伴，就是死的。"
+        },
+        {
+          "id": "r11-4-5",
+          "type": "paragraph",
+          "text": "你看，光看字面，這兩段話聽起來好像互相衝突。路德就是這樣看的。其實保羅和雅各之間沒有根本的矛盾。他們說的是同一枚硬幣的兩面。說到底，兩人從不同的角度探討同一件事，就是基督的福音要求信心與行為之間有怎樣的平衡。"
+        },
+        {
+          "id": "r11-4-6",
+          "type": "paragraph",
+          "text": "保羅對誰說話？羅馬人。考慮到他的對象和他要證明的事，他更強調人起初怎樣得著義。雅各的對象是聖地的猶太人，考慮到他的對象和他要證明的事，他更強調人怎樣持守已經得著的義。"
+        },
+        {
+          "id": "r11-4-7",
+          "type": "paragraph",
+          "text": "我再說一遍。保羅面對的是散居各地信主的猶太人和外邦人。雅各面對的幾乎全是住在聖地、信主的猶太人。兩種文化差異很大，宗教上所關心的問題也同樣不同。"
+        },
+        {
+          "id": "r11-4-8",
+          "type": "paragraph",
+          "text": "尤其令人費解的是，雅各說亞伯拉罕因行為稱義，還舉他把兒子以撒放在祭壇上為例。什麼？保羅卻說亞伯拉罕因信靠稱義！"
+        },
+        {
+          "id": "r11-4-9",
+          "type": "paragraph",
+          "text": "我個人認為，這多半牽涉用詞的意思，也牽涉一個事實。律法和福音原是有機的一體，很難拆開來當作兩件事分別討論。就算拆開了，要判斷哪一樣更重要就更難了。是信心，是雅各所說的那種信心嗎？還是行為和行動，也就是實實在在、具體地遵行摩西律法的各項規條？"
+        },
+        {
+          "id": "r11-4-10",
+          "type": "paragraph",
+          "text": "你看，保羅談的是支撐摩西律法的精神，以及律法所追求的目標。所以，義是藉著神的恩典得來的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "07:33–10:54",
+      "en": "So, while Paul says in Romans 3:24, \"By God's grace, without earning it, all are granted the status of being considered righteous before him through the act redeeming us from our enslavement to sin that was accomplished by the Messiah Yeshua.\" But we find James say, \"Well, what good is it, my brothers, if someone claims to have faith but has no actions to prove it?\" Is such a faith able to save him? Faith by itself unaccompanied by actions is dead. See on face value it sounds as though these two statements are at odds with one another. Luther found them that way. But in reality there is no fundamental contradiction between Paul and James. Rather what they're doing is they're expressing two sides of the same coin. Essentially they are approaching the same matter the balance of faith and works as expected by the gospel of Christ from different angles. Paul due to who he was addressing the Romans and what he was trying to prove well he puts more emphasis on how one initially attains righteousness. While James, due to who he was addressing, he was addressing the Holy Land Jews and what he was trying to prove, he puts more emphasis on how one maintains the righteousness that they've received. Let me repeat it. Paul is dealing with believing diaspora Jews and Gentiles. James is dealing with almost exclusively believing Jews in the Holy Land. These are very different cultures with equally different religious concerns. Now, what is especially challenging, however, is that James says Abraham was righteous on account of his deeds. Says putting his son Isaac on the altar as example. What? While Paul says Abraham was righteous on account of his trust, it's my opinion that we are dealing mostly with semantics and the fact that the organic unity between the law and the gospel can be quite difficult to pull apart and then discuss each as separate things. But when we do, it's even more difficult than to try to determine which is more important than the other. The faith, the faith of that James is speaking of or deeds and actions in terms of physical tangible obedience to the various regulations of the law of Moses. Paul, you see, is speaking of the spirit that undergurs the law of Moses and the goal that the law strives for. Thus, the righteousness is attained by God's grace."
+    },
+    {
+      "id": "5",
+      "title": "兩個極端與按行為施行的審判",
+      "englishTitle": "Two extremes and judgment according to deeds",
+      "blocks": [
+        {
+          "id": "r11-5-1",
+          "type": "paragraph",
+          "text": "律法和信靠之間似乎有段距離，基督教甚至把它變成一道無法跨越的鴻溝。有件事把這一點顯得格外清楚。保羅和雅各的時代過了半個世紀，猶太人繼續沿著原來的路走，認定遵行律法最重要，外邦基督徒則認定信靠最重要。"
+        },
+        {
+          "id": "r11-5-2",
+          "type": "paragraph",
+          "text": "爭論越來越兩極化，結果猶太人認定，得著義、持守義，全靠遵行律法。外邦基督徒則認定，得著義、持守義，全靠信靠。這真是兩邊都把嬰兒連洗澡水一起倒掉的典型例子。"
+        },
+        {
+          "id": "r11-5-3",
+          "type": "paragraph",
+          "text": "這兩種結論都沒有反映聖經真正的真理，反映出來的倒是人訂的教義、偏見、文化差異和政治考量。"
+        },
+        {
+          "id": "r11-5-4",
+          "type": "paragraph",
+          "text": "其實保羅說，神雖然按著我們的信靠稱我們為義，律法依然健在，仍有功用。不用說，正確地履行律法的規定，也就是那些行為和作為，在信徒的生活中依然極其重要。回到羅馬書二章5、6節，我們聽過這樣的話："
+        },
+        {
+          "id": "r11-5-5",
+          "type": "quote",
+          "text": "你憑著自己的頑固，憑著那顆不肯悔改的心，正為自己積蓄忿怒，等到忿怒的日子，神公義的審判就要顯明。因為祂要照各人的行為報應各人。"
+        },
+        {
+          "id": "r11-5-6",
+          "type": "paragraph",
+          "text": "照他的行為！沒有說照他信靠的程度。"
+        },
+        {
+          "id": "r11-5-7",
+          "type": "paragraph",
+          "text": "反過來，雅各說，神若真的已經稱你為義，你的信心一定會從你的行為流露出來。你的行為若反映不出你自稱有的信心，那麼在信心這件事上，你只是在自欺。雅各書第二章從21節開始："
+        },
+        {
+          "id": "r11-5-8",
+          "type": "quote",
+          "text": "我們的父亞伯拉罕把兒子以撒獻在祭壇上的時候，豈不正是因行動被宣告為義嗎？你看，他的信心和行動一同運作，信心藉著行動才得以完全。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "10:54–13:50",
+      "en": "See, this seeming distance between the law and trust, if not the uncrossable gulf, that Christianity's made it. It's highlighted by the fact that a half century after Paul's and James's era, the Jews continued on this route of deeming obedience to the law as preeeminent. While gentile Christians decided trust was preeminent, the debate became so polarizing that Jews determined that righteousness was attained and maintained solely by obedience to the law. While gentile Christians determined that righteousness was attained and maintained solely from trust. A classic case of both sides throwing the baby out with the bathwater. Neither of these determinations mirrors actual script scriptural truth, but rather they express man-made doctrines, prejudices, cultural differences, and political considerations. In reality, Paul says that while God righteous us according to our trust, the law remains alive and well. And that it goes without saying that properly doing the provisions of the laws, deeds, and works remains paramount in the life of a believer. Back in Romans chapter 2:es 5 and 6, we heard this. But by your stubbornness, by your unrepentant heart, you are storing up anger for yourself on the day of anger when God's righteous judgment will be reveal revealed. For he will pay back each one according to his deeds. According to his deeds, not according to his measure of trust. Conversely, James says that if you indeed have actually been righteous by God, then your faith will surely show up in your deeds. If your deeds don't reflect the faith you claim you have, then you're simply deceiving yourself about your faith. Wasn't starts in in verse 21, chapter 2 of James. Wasn't Abraham Aanu, Abraham, our father, declared righteous because of actions when he offered up his sons, Isaac, on the altar. You see that his faith worked with his actions. By the actions, the faith was made complete."
+    },
+    {
+      "id": "6",
+      "title": "先有信靠，才有行為",
+      "englishTitle": "Trust comes first",
+      "blocks": [
+        {
+          "id": "r11-6-1",
+          "type": "paragraph",
+          "text": "現在我們把注意力轉回羅馬書第四章的保羅。在4、5節，保羅說得再清楚不過了。神接納犯罪的人，無論猶太人還是外邦人，都不要求他們先行善，或先遵行律法的誡命，來證明自己信靠祂。"
+        },
+        {
+          "id": "r11-6-2",
+          "type": "paragraph",
+          "text": "讓我換個說法。人起初蒙神稱義、蒙神拯救，靠的並不是信靠再加上行為。可是，一個人一旦信靠神，神不計他或她過去的行為，稱這人為義，救了這人，理所當然的結果就是要藉著順服祂來表達那份信靠，具體表現在律法所界定的作為和行為上。"
+        },
+        {
+          "id": "r11-6-3",
+          "type": "paragraph",
+          "text": "這就是我們一直從雅各和保羅兩人那裡聽到的。也許可以說得更簡潔些，我們需要按律法的精神去行那些事。"
+        },
+        {
+          "id": "r11-6-4",
+          "type": "paragraph",
+          "text": "先有信靠，才有行為。這個次序絕不能顛倒。身為信徒，我們也不能只要信靠或只要行為。這一點雅各和保羅完全同意。只是切入的角度不同，表達起來就有點不一樣。"
+        },
+        {
+          "id": "r11-6-5",
+          "type": "paragraph",
+          "text": "你們知道嗎？保羅那個時代的猶太人絕不會認為，人若不先忠心地行律法所要求的事，就有可能得著義。知道這一點，就有助於我們了解保羅寫信給羅馬人時所面對的問題。"
+        },
+        {
+          "id": "r11-6-6",
+          "type": "paragraph",
+          "text": "他所面對的猶太社會，無論在散居地還是在聖地，都不認為摩西律法跟傳統，也就是哈拉卡（Halakhah，הלכה），有什麼重大區別。所以連「律法」這個詞用起來都充滿歧義，得仔細解釋。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕「Hollica」依上下文辨作 Halakhah。"
+      ],
+      "timestamp": "13:50–16:33",
+      "en": "So now back to focusing on Paul in Romans chapter 4. In verses four and five, Paul makes it abundantly clear that God accepts those who sin, Jews and Gentiles, without requiring them first to prove their trust in him, either through deeds of kindness or through or through doing the commandments of the law. Let me say it this way. It is not through trust plus deeds that one is initially righteous by God that one is saved by God. However, it certainly is that once one puts their trust in God and God righteouses them, saves them despite his or her deeds, then the expected result is to express that trust by means of being obedient to him through our works and deeds as defined by the law. That's what we've been hearing from both James and Paul. Or perhaps more succinctly, we need to do those works and deeds as defined by the spirit of the law. First trust, then deeds. This order can never be reversed. nor can we only have trust or deeds as a believer. And in this, James and Paul are in full agreement. They just express it a little differently because they come at it from two different angles. You know, it helps us to understand what Paul was dealing with in his letter to the Romans when we learn that the Jews of his day absolutely would not have seen obtaining righteousness as a possibility without first faithfully doing the works of the law. He was also dealing with a Jewish society both in the diaspora and in the holy land who did not distinguish any significant difference between the law of Moses and tradition Hollica. So even using the term the law was full of ambiguity. It required some careful explanation."
+    },
+    {
+      "id": "7",
+      "title": "信心與忠信有何不同？",
+      "englishTitle": "Faith and faithfulness",
+      "blocks": [
+        {
+          "id": "r11-7-1",
+          "type": "paragraph",
+          "text": "保羅論證的一個重點，是他認為自己的猶太同胞誤解了創世記十五章6節。他看他們解釋這節經文，犯了個大錯。這就是為什麼整篇論述都是針對這個題目、這一節經文所作的米德拉什。"
+        },
+        {
+          "id": "r11-7-2",
+          "type": "paragraph",
+          "text": "經文說亞伯拉罕信神，神就算這為他的義。保羅說，這裡講的是亞伯拉罕的信心（faith），不是他的忠信（faithfulness）。接下來我要說的，你們可要豎起耳朵聽。信心和忠信有什麼分別？"
+        },
+        {
+          "id": "r11-7-3",
+          "type": "paragraph",
+          "text": "在現代西方，這兩個詞的意思特別容易混淆，原因就在我們平常怎麼用這些詞。今天，faith 可以指某一種宗教。「嘿，你信的是哪一教？」甚至可以指一套思想。「你信奉什麼？」也可以指合理的預期，指對某件事的盼望，甚至只是希望某件事發生的願望。"
+        },
+        {
+          "id": "r11-7-4",
+          "type": "paragraph",
+          "text": "Faithfulness 則指對一個人，通常是配偶，或對一個組織的忠誠，可以指真誠的心意，也可以指實際的表現。"
+        },
+        {
+          "id": "r11-7-5",
+          "type": "paragraph",
+          "text": "可是照聖經來說，照聖經來說啊，信心指的是一個人的信靠和確信，即使沒有任何摸得著的證據支持，他仍然相信。這就是聖經所說的信心。它說的是一種心態，通常牽涉人的屬靈光景。在聖經裡，信心與信靠（trust）關係密切，幾乎是同義詞。"
+        },
+        {
+          "id": "r11-7-6",
+          "type": "paragraph",
+          "text": "另一方面，聖經所說的忠信，指的是人對約的忠誠。對約的忠誠！就猶太人而言，就是忠於神與亞伯拉罕和摩西所立的約。"
+        },
+        {
+          "id": "r11-7-7",
+          "type": "paragraph",
+          "text": "換句話說，忠信遠超過一種心態、一個盼望或一番好意。忠信就是實際履行盟約的條款。聖經所說的忠信表現在具體行動上，藉著作為和行為實踐出來。順帶一提，聖經對忠信的這個定義，對神、對人都適用。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "16:33–19:53",
+      "en": "One of the main thrusts of Paul's argument is that what he sees as is is is what he sees as a misinterpretation of Genesis 15:6 by his fellow Jews. He sees them making a big mistake in how they interpret Genesis 15:6. That's why this whole thing is a midrash on that subject, on that verse. That is when it is said that Abraham believed God and God reckoned it as his righteousness. Paul says that this is speaking of Abraham's faith and not of his faithfulness. Get your ears good and sharp what I'm going to tell you. What's the difference between faith and faithfulness? The issue between the meaning of faith and faithfulness has become especially murky in the modern west because of the way we commonly use those words. In our day, faith can mean a particular religion. Hey, what faith do you belong to? Can even refer to an ideology. What do you have faith in? It can mean a reasonable expectation. It can mean a hope for something. It can mean even a wish for something. Faithfulness means loyalty to a person, usually a marriage partner or an organization involving either sincere intentions or an actuality. But biblically, biblically speaking, faith is a term that speaks of a person's trust and confident belief even without any tangible proof to back it up. That's biblical faith. It speaks of a mindset that usually involves a spiritual condition. Faith and trust in the Bible are so closely tied together there that they're virtually synonymous. On the other hand, biblical faithfulness speaks of a person's loyalty to a covenant. Loyalty to a covenant. In the case of the Jews, it was loyalty to to the divine covenants of Abraham and Moses. Put another way, faithfulness is far more than a mindset, hope, or intention. Faithfulness is the actual performance of the terms of a covenant agreement. Faithfulness biblically is expressed in physical actions. Faithfulness is accomplished through works and deeds. Biblically, by the way, that definition of faithfulness applies to both God and man."
+    },
+    {
+      "id": "8",
+      "title": "信心和忠信怎樣一同運作？",
+      "englishTitle": "How faith and faithfulness work together",
+      "blocks": [
+        {
+          "id": "r11-8-1",
+          "type": "paragraph",
+          "text": "把這個理解用在雅各和保羅的問題上，保羅談福音，較多從信心著眼，雅各談福音，較多從忠信著眼。保羅著眼的全是心態，雅各著眼的全是行動。可是在實際生活中，真信徒的信心與忠信應當合而為一，一同運作。"
+        },
+        {
+          "id": "r11-8-2",
+          "type": "paragraph",
+          "text": "信徒裡面若真有使人得救的信心，一定會藉著我們的忠信顯明出來。信徒身體力行的忠信，就是我們真有得救信心所不可少、看得見的證據。"
+        },
+        {
+          "id": "r11-8-3",
+          "type": "paragraph",
+          "text": "就福音而言，信靠，也就是信心，和律法，在理論上可以分開，好讓我們逐一討論。實際上，兩者交織得如此緊密，總是一起發揮作用，成為一個有多個層面的整體。"
+        },
+        {
+          "id": "r11-8-4",
+          "type": "paragraph",
+          "text": "我們試著討論神格（Godhead），談父、子、聖靈時，也遇到同樣的難題。理論上可以分開來逐一討論，實際上卻融為一體，是一個有多個層面的整體。我們聽見的是，神是獨一的。"
+        },
+        {
+          "id": "r11-8-5",
+          "type": "paragraph",
+          "text": "我知道這個觀念想起來有點費勁。我之所以花這麼多時間講，是因為要了解我們信仰的本質，了解怎樣加入這個信仰群體、又怎樣維持成員的身分，這是根本。"
+        },
+        {
+          "id": "r11-8-6",
+          "type": "paragraph",
+          "text": "我用一個多年前用過的例子來說明，希望有點幫助。先說在前頭，這比方不完全精確，不過我想已經夠接近，能把這觀念傳達出來。"
+        },
+        {
+          "id": "r11-8-7",
+          "type": "paragraph",
+          "text": "貝琪（Becky）是我的妻子，也是母親，還是祖母。她是許多人的朋友，也是神的兒女。這些身分她全都有。"
+        },
+        {
+          "id": "r11-8-8",
+          "type": "paragraph",
+          "text": "你看，我可以分開來談貝琪種種不同的角色和層面。作我妻子的貝琪、作母親的貝琪、作祖母的貝琪、作朋友的貝琪、作神兒女的貝琪。我甚至可以特別強調其中一個，給它比其他角色更大的分量。她也能視情況進入某個角色，再退出來。"
+        },
+        {
+          "id": "r11-8-9",
+          "type": "paragraph",
+          "text": "但這只在理論上說得通，因為我不可能真的把貝琪拆成好幾部分，說這部分是妻子，那部分是母親，諸如此類。為什麼？因為貝琪就只有一個。神是獨一的。神說得很清楚，祂是獨一的，人也有相似之處。人是照祂的形像造的，我們就是這樣造的。人也有相似之處。"
+        },
+        {
+          "id": "r11-8-10",
+          "type": "paragraph",
+          "text": "雅各和保羅讓我們看到，在福音裡，律法和信靠，律法和信靠，也是這樣運作的。兩者是一體的，對吧？希望這對你們有點幫助。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "19:53–24:00",
+      "en": "So in applying this understanding to our issue of James versus Paul, Paul is approaching the gospel more in terms of faith. James is approaching the gospel more in terms of faithfulness. Paul's approach is all about mindset. James approach is all about actions. And yet in living reality, the faith and faithfulness of a true believer are to operate together as one. The actual existence of a true saving faith in a believer will always be evident through our faithfulness. And the active faithfulness of a believer is the necessary tangible proof of our true saving faith as it pertains to the gospel trust or faith and law. Now they can be separated in theory in order that we can discuss each of them but in reality they are so tightly interwoven that they they they they work together. They operate together as one complex entity. It's the same challenge that we face with trying to discuss the godhead. The father, the son, the holy spirit. Now they can be separated in theory in order that we can discuss each of them but in reality they are so fused together as one complex entity. God is a God is one we are told. Now I know this concept can be a little bit difficult to think about but I spent so much time with it because it's fundamental to the understanding of the core nature of our faith and how we gain and how we maintain membership in our faith. So I'll use an example that I used many years ago to illustrate it. I hope it helps a little bit. I'll say upfront, it's not a precise illustration, but I think it's close enough to help communicate the concept. Becky is my wife, but she is also mother. In addition, she's grandmother. Further, she's a friend to many, and she is a child of God. She's all those things. I see. I can speak of the separate and the various roles and elements of Becky. My wife, Becky, my the mother, Becky the grandmother, Becky the friend, Becky the child of God. I can even emphasize one of them over the others or give more weight to one over the others. And she can climb into and out of those roles as circumstance dictates. But that is only theoretical because at the same time I can't physically separate Becky into those several parts and identify one part of her as a wife, another part of her as a mother and and so on and so forth. Why is that? Because Becky is a Becky's one. God is a God is one. God makes it clear he's one and that humans are similar. They're made we're made in his image. Humans are similar. And James and Paul show us that within the gospel, law and trust, law and trust operate that same way. They are one, right? And I hope that helps you a little bit."
+    },
+    {
+      "id": "9",
+      "title": "羅馬書四章9至25節｜亞伯拉罕的信靠",
+      "englishTitle": "Romans 4:9–25 · Abraham’s trust",
+      "blocks": [
+        {
+          "id": "r11-9-1",
+          "type": "paragraph",
+          "text": "現在繼續讀羅馬書第四章。請翻開聖經，羅馬書第四章。我們從第9節開始。羅馬書四章9節。用《猶太人全本聖經》（Complete Jewish Bible）的，在1406頁。我們從第9節讀到章末。"
+        },
+        {
+          "id": "r11-9-2",
+          "type": "quote",
+          "text": "那麼，這福只給受割禮的人，還是也給未受割禮的人呢？因為我們說，亞伯拉罕的信靠記在他的帳上，算作義。可是在記入他帳上的時候，他是什麼情形？受了割禮，還是沒受割禮？當時他還沒受割禮，並非已經受了割禮。"
+        },
+        {
+          "id": "r11-9-3",
+          "type": "quote",
+          "text": "事實上，他領受割禮作為記號，作為印證，證明他還沒有受割禮時，就已經憑著那時的信靠被算為義。這樣，他就能作所有未受割禮卻信靠、因而也被算為義之人的父。"
+        },
+        {
+          "id": "r11-9-4",
+          "type": "quote",
+          "text": "同時，他也作一切受割禮之人的父，這些人不僅行過割禮（milah，מילה），還跟隨我們的父亞伯拉罕未受割禮時信靠的腳蹤走。"
+        },
+        {
+          "id": "r11-9-5",
+          "type": "quote",
+          "text": "因為神應許亞伯拉罕和他的後裔，說他要承受世界，這應許並非藉著律法主義（legalism）而來，乃是藉著信靠所產生的義而來。假如靠律法主義就能成為繼承人，信靠就毫無意義，應許也一文不值了。因為律法帶來的是刑罰。哪裡沒有律法，哪裡就沒有違犯。"
+        },
+        {
+          "id": "r11-9-6",
+          "type": "quote",
+          "text": "應許之所以以信靠為根據，是要讓它成為神白白賜下的禮物，成為所有後裔都能倚靠的應許。不僅是那些生活在妥拉（Torah，תורה）規範下的人，也包括那些有亞伯拉罕那種信靠的人。亞伯拉罕，我們的父，是我們所有人的父。"
+        },
+        {
+          "id": "r11-9-7",
+          "type": "quote",
+          "text": "這與《塔納赫》，也就是舊約所說的相符：「我已立你作多國的父。」在神眼中，亞伯拉罕是我們的父，因為他信靠神，相信祂使死人得生命，呼喚原本不存在的事物，使它們存在。"
+        },
+        {
+          "id": "r11-9-8",
+          "type": "quote",
+          "text": "他早已沒有指望，卻仍懷著盼望信靠，確信自己真的會成為多國的父，正如他所聽見的：「你的後裔將有這麼多。」"
+        },
+        {
+          "id": "r11-9-9",
+          "type": "quote",
+          "text": "他想到自己的身體，年近百歲，已經跟死了一樣，又想到撒拉（Sarah）的子宮也已死了，他的信靠卻沒有動搖。他沒有因不信而否定神的應許。恰恰相反，他把榮耀歸給神的時候，藉著信靠得了力量。因為他深信，神所應許的，祂也有能力成就。所以這就記在他的帳上，算作義。"
+        },
+        {
+          "id": "r11-9-10",
+          "type": "quote",
+          "text": "可是，「記在他的帳上」這幾個字並不單為他寫，也是為我們寫的。這也必記在我們的帳上，因為我們信靠那使我們的主耶穌從死人中復活的那一位。耶穌因我們的過犯被交出去受死，又為使我們稱義而復活。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "24:00–27:48",
+      "en": "Let's continue on now with a Romans chapter 4. Open your Bibles to Romans chapter 4. We're going to start at verse 9. Romans chapter 4:9. If you have a complete Jewish Bible, it's page 1406. We're going to start at verse 9. Go to the end. Now, is this blessing for the circumcised only, or is it also for the uncircumcised? For we say that Abraham's trust was credited to his account as righteousness. But what state was he in when it was credited? Circumcision or uncircumcision? Not in circumcision, but an uncircumcision. In fact, he received circumcision as a sign, as a seal of the righteousness he had been credited with on the ground of the trust he had while he was still uncircumcised. And this happened so that he could be the father of every uncircumcised person who trusts and thus has righteous credited to him. And at the same time be the father of every circumcised person who not only has had a milah circumcision ceremony but also follows in the footsteps of the trust which Abraham Aanu had when he was still uncircumcised. For the promise to Abraham and his seed that he would inherit the world did not come through legalism, but through the righteousness that trusts produce that trust produces. For if the heirs are produced by legalism, then trust's pointless. The promise is worthless. For what law brings is punishment. But where there's no law, there's no violation. Now the reason the promise is based on trusting is so that it may come as God's free gift. A promise promise that can be relied on by all the seed not only those who live within the framework of the Torah but also those with the kind of trust Abraham had. Abraham Aanu Abraham our father for all of us. This accords with the Tanakh, the Old Testament, where it says, \"I have appointed you to be a father to many nations. Abraham is our father in God's sight because he trusted God as the one who gives life to the dead, and he calls non-existent things into existence.\" For he was past hope. Yet in hope, he trusted that he would indeed become a father to many nations, in keeping with what he had been told. So many will your seed be. His trust did not waver when he considered his own body, which was as good as dead, since he was about 100 years old, or when he considered that Sarah's womb was dead, too. He did not by lack of trust decide against God's promises. On the contrary, by trust, he was given power as he gave glory to God. For he was fully convinced that what God had promised he could also accomplish. That is why it was credited to his account as righteousness. But the words it was credited to his account were not written for him only. They were written for us who will certainly have our account credited to because we have trusted in him who raised Yeshua our Lord from the dead. Yeshua who was delivered over to death because of our offenses raised to life in order to make us righteous."
+    },
+    {
+      "id": "10",
+      "title": "割禮印證了什麼？",
+      "englishTitle": "What did circumcision confirm?",
+      "blocks": [
+        {
+          "id": "r11-10-1",
+          "type": "paragraph",
+          "text": "好一席神學大餐！從第11節開始，保羅又用「受割禮的」指猶太人，用「未受割禮的」指外邦人。這是因為當時男性的割禮儀式在猶太教中占有至高的地位，就好比一個人向自己國家的國旗和國家宣誓效忠。"
+        },
+        {
+          "id": "r11-10-2",
+          "type": "paragraph",
+          "text": "所以保羅說，受割禮一方面是順服亞伯拉罕之約和摩西之約，另一方面，到了他那個時代，割禮實際上更多成了向以色列（Israel）這個國家、向以色列的國教猶太教效忠的象徵。"
+        },
+        {
+          "id": "r11-10-3",
+          "type": "paragraph",
+          "text": "然而起初，亞伯拉罕受割禮，原意是用外在的記號證實他內心信靠神，奉神為他天上的王。所以，一個人信靠神卻沒受割禮，保羅這裡說的是外邦人，缺了這項外在的印證，並不會撤銷神因他的信靠而賜給他的義。"
+        },
+        {
+          "id": "r11-10-4",
+          "type": "paragraph",
+          "text": "他說，證據就在這裡。我們的父亞伯拉罕早在受割禮之前二十九年，就已經被算為義了。所以亞伯拉罕理所當然是信靠神而未受割禮之人的父，也是信靠神而受了割禮之人的父。"
+        },
+        {
+          "id": "r11-10-5",
+          "type": "paragraph",
+          "text": "各位，這正是我們這個事工取名「亞伯拉罕的後裔」（Seed of Abraham）的原因。這個名字並不是說我們的會眾只有亞伯拉罕肉身的後裔猶太人，或只有亞伯拉罕屬靈的後裔外邦人。"
+        },
+        {
+          "id": "r11-10-6",
+          "type": "paragraph",
+          "text": "我們承認，外邦人藉著神的兒子耶穌信靠以色列的神，亞伯拉罕就同樣是他們的父，正如他是猶太人的父一樣。分別在於，神還賦予猶太人一項權利，可以把亞伯拉罕看作自己在地上以色列享有公民身分的根源。外邦信徒沒有這樣的國民權利，我們的權利完全屬於靈性的範疇。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "「二十九年」照英文字幕「29 years」保留。這是課堂所說的年數，並非本段經文直接列出的數字。"
+      ],
+      "timestamp": "27:48–30:55",
+      "en": "Well, there is a theology feast for you. Beginning with verse 11, Paul is again using the term circumcised to identify Jews, uncircumcised to identify Gentiles. This is because of the preeminent place that the ritual of male circumcision held in Judaism at that time. It was akin to a person citing the pledge of allegiance to their particular flag and nation. Thus, Paul is saying that while having a circumcision is on the one hand obedience to both the Abrahamic and Mosaic covenants, on the other hand, what it really has come to signify in his present day is more a symbol of national allegiance to Israel. and the national religion of Israel which is Judaism. However, originally Abraham's circumcision was intended as an outward sign and an authentication of his inner trust in God as his heavenly king. Therefore, if a person has trust in God but does not have a circumcision, Paul speaking of Gentiles, the lack of this outward authentication does not revoke their righteousness given to him by God because of his trust. And the proof of this is he says that father Abraham was reckoned with righteousness 29 years before he was ever circumcised. Therefore, Abraham is legitimately the father of the uncircumcised who trust God as well as the circumcised who trust God. Ladies and gentlemen, this reality is why this ministry is called Seed of Abraham. It is not to say that we are a congregation consisted consisting only of Jews that are Abraham's physical seed or only of Gentiles that are Abraham's spiritual seed. It is an acknowledgment that Abraham is as much the father of Gentiles who have trust in the God of Israel through his son Yeshua as he is the Jews father. The difference is that Jews have a God-given right to also see Abraham as their source of citizenship to earthly Israel. While gentile believers do not have any such national rights, our rights are entirely spiritual in nature."
+    },
+    {
+      "id": "11",
+      "title": "承受世界的應許",
+      "englishTitle": "The promise to inherit the world",
+      "blocks": [
+        {
+          "id": "r11-11-1",
+          "type": "paragraph",
+          "text": "到了第13節，保羅繼續用無懈可擊的推理支持他的結論。他說，聖經記著亞伯拉罕要承受世界。可這份產業並不藉律法主義而來，也就是說，並不靠亞伯拉罕遵守律例而來，乃是藉他信靠神而被算給他的義而來。"
+        },
+        {
+          "id": "r11-11-2",
+          "type": "paragraph",
+          "text": "這很合邏輯，因為亞伯拉罕在世時還沒有那律法，要再過六個世紀才有。保羅更進一步說，如果是遵行律法產生使人得救的義，那就不能同時又說使人得救的義是信靠產生的。"
+        },
+        {
+          "id": "r11-11-3",
+          "type": "paragraph",
+          "text": "如果亞伯拉罕承受世界的應許，非靠遵行律法才能實現，那就根本算不上應許了。那樣一來，亞伯拉罕和他的後代就得靠做工去賺取它。"
+        },
+        {
+          "id": "r11-11-4",
+          "type": "paragraph",
+          "text": "所以你看，保羅在挑戰第二聖殿時期猶太教的一項基本原則。跟保羅時代猶太教對亞伯拉罕之約的定義相比，他其實是在重新界定這個約。好大的工程！他說，約中所應許的產業不靠行律法得來，乃是藉著信靠而來的義得來。"
+        },
+        {
+          "id": "r11-11-5",
+          "type": "paragraph",
+          "text": "現在要把話說清楚。保羅沒有說，神所立的約以及這約所建立的神人關係，從此就不必維繫了。他說，要維繫這一切，根本上需要以使人得救的義為基礎，而這只有藉著信靠才可能實現。"
+        },
+        {
+          "id": "r11-11-6",
+          "type": "paragraph",
+          "text": "所以，信徒應當行律法，但行律法要有功效，必須建立在先信靠神的基礎上。換句話說，先有信心，然後才有忠信。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "30:55–33:29",
+      "en": "Paul continues with impeccable logical reasoning for his conclusion in verse 13 by saying that scripture states Abraham would inherit the world. But this inheritance would not come through legalism. that is through Abraham's obedience to to laws, but rather through the righteousness that is reckoned to him because of the trust he has in God. That is logical because the law did not exist in Abraham's time and it wouldn't exist for another six centuries. But even more says Paul, if it's obedience to the law that produces a saving righteousness, then it can't also be that a saving righteousness is produced by trusting. If it was only by obedience to the law that the promise to Abraham to inherit the world comes about, then this isn't any promise at all. But rather, it would have required Abraham and his descendants to work for it. So Paul is challenging, you see, a fundamental principle of second temple Judaism. In fact, he is essentially redefining Abraham's covenant in relation to how Judaism defined it in Paul's era. Big task. He is saying that the inheritance promised in the covenant does not come by doing the law but rather through the righteousness that comes by trust. Now let's be clear Paul is not saying that maintenance of the divine covenant and the relationship between God and man that it produces is no longer needed. He is saying that the maintenance fundamentally requires a foundation of saving righteousness and the only way that can happen is through trust. Therefore, while believers should do the law, it's only effectual if doing the law is done on the basis of first having trust in God. put another way. Faith first, faithfulness second."
+    },
+    {
+      "id": "12",
+      "title": "第15節帶來的難題｜刑罰還是忿怒？",
+      "englishTitle": "Verse 15 · Punishment or wrath?",
+      "blocks": [
+        {
+          "id": "r11-12-1",
+          "type": "paragraph",
+          "text": "第15節。你看看，第15節好像朝我們投來一記大聯盟級的曲球，叫人措手不及。其實，許多聖經學者也有點摸不著頭緒，這句話怎麼會出現在這裡？是要給保羅剛說的話下個結論，或作個總結嗎？還是幾百年前某個抄寫員出了錯，這句落單的話就這麼掉進這段經文裡了？眾說紛紜。"
+        },
+        {
+          "id": "r11-12-2",
+          "type": "paragraph",
+          "text": "不過，首先我要說，《猶太人全本聖經》把這裡譯成「因為律法帶來的是刑罰」（punishment），譯得不好。它給我們錯誤的印象，也使我們看不出原本要我們看出的關聯。照希臘文直譯，更準確、也跟幾乎所有其他英文譯本一致的讀法是："
+        },
+        {
+          "id": "r11-12-3",
+          "type": "quote",
+          "text": "因為律法帶來的是忿怒。"
+        },
+        {
+          "id": "r11-12-4",
+          "type": "paragraph",
+          "text": "忿怒（wrath）！用「忿怒」這個詞很重要，因為保羅在提醒讀者，猶太人和外邦人都必須信靠才能蒙賜為義，還有另一個重要原因。所有人都得面對神的忿怒，無論是遵行律法的人，還是沒有律法的人，也就是外邦人。"
+        },
+        {
+          "id": "r11-12-5",
+          "type": "paragraph",
+          "text": "不過，保羅在這一段直接對猶太人說話，所以他站在他們的角度來談。從這個角度來看，事情自然就牽涉律法。"
+        },
+        {
+          "id": "r11-12-6",
+          "type": "paragraph",
+          "text": "猶太教怎麼想呢？猶太教認為律法產生義。保羅說，事實卻與此相反，律法產生的是忿怒，並非義，因為我們藉著律法才知道什麼是罪。在保羅看來，這就是律法的目的。我們違背律法，就犯了罪。由於我們裡面作惡的傾向極其發達，全人類都難逃欣然犯罪的命運。"
+        },
+        {
+          "id": "r11-12-7",
+          "type": "paragraph",
+          "text": "那麼，有神的律例和誡命，有妥拉，有律法，卻違背的人，跟那些不知道祂的律例和誡命、卻有自然律又違背自然律的人相比，責任豈不更大得多嗎？你看，這是保羅前兩章已經確立的一個前提。"
+        },
+        {
+          "id": "r11-12-8",
+          "type": "paragraph",
+          "text": "所以，律法所做不到的，恰恰是唯有信靠才能做到的。信靠能帶來使人得救的義。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "「忿怒」的希臘文為 ὀργή（orgē）。前面朗讀保留 punishment，這裡按講者的比較譯出 wrath。"
+      ],
+      "timestamp": "33:29–36:40",
+      "en": "Verse 15. Now, take a look at that verse 15 seems to throw us a major league curveball. In fact, many Bible scholars feel a little bit bewildered why this statement's even here. Is it meant to be a conclusion or a summation of what Paul's just said? Is it a straggler that somehow just fell into this passage centuries ago by means of a copist error? Opinions vary. But first, let me say that the complete Jewish Bible translation where it says for the for what the law brings is punishment is not a good one. It gives us a wrong idea and it doesn't allow us to make an intended connection. It is much more literal according to the Greek and correct and it agrees with just about all other English versions to have it read for what the law brings is wrath. Wrath. Using the word wrath is important because what Paul is doing is reminding his readers readers of the other major reason that both Jews and Gentiles must have trust in order to be given righteousness. It is that all humans are liable to God's wrath. whether they are humans who follow the law or humans who don't have the law, Gentiles. But since Paul is in this section directly addressing Jews, then he is speaking from their point of view and that view by its nature is a view involving the law. Paul says that despite what Judaism thinks and Judaism thinks that the law produces righteousness, in fact what the law produces he says is not righteousness but wrath because by the law we learn what sin is. That's the purpose of it in Paul's view. And when we break the law, we sin. And because of our highly developed evil inclinations, it's the fate of all mankind to embrace sinning. And how much more responsible then are people who have God's laws and commandments, the Torah, the law, but violate them. than people who do not know his laws and commands but do have the natural law and violate it. See that was a earlier premise a couple chapters ago that Paul established. Thus, what the law cannot do is precisely what trust alone can do. It can provide a saving righteousness."
+    },
+    {
+      "id": "13",
+      "title": "故意不懂律法就能免罪嗎？",
+      "englishTitle": "Can ignorance excuse sin?",
+      "blocks": [
+        {
+          "id": "r11-13-1",
+          "type": "paragraph",
+          "text": "可惜，第15節又是一處常被人完全斷章取義的經文。有人說，對基督徒而言，這表示律法已經死了，消失了。更離譜的說法是，保羅在勸基督徒最好離律法遠一點，因為「哪裡沒有律法，哪裡就沒有違犯」。也就是說，我們只要刻意避開律法，就能避免犯罪。這豈不妙極了？"
+        },
+        {
+          "id": "r11-13-2",
+          "type": "paragraph",
+          "text": "這麼說來，美國（America）法學界有句話叫「不知法不能作為免責的理由」，到了新約，保羅倒說，不懂摩西律法不僅是為我們的罪開脫的好理由，完全可以接受，他還勸我們要努力做到對律法一無所知！在我看來，這麼想簡直近乎褻瀆神。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "36:40–37:46",
+      "en": "Now, sadly, this verse 15 is another one that is regularly used way out of context to say that for Christians, this means the law is dead and gone or even more off the mark that Paul is saying that the best thing for Christians to do is to stay away from the law because where there is no law, there's no violation. That is if we just deliberately shun the law, we can avoid sinning. Isn't that cool? So where in America jur prudence we have the saying that ignorance of the law is no excuse in the new testament we have Paul saying that ignorance of the law of Moses is not only a good and acceptable way to excuse our sins. He advises that we should strive to know nothing about the law. I mean to me that's near to blasphemy to think that way."
+    },
+    {
+      "id": "14",
+      "title": "亞伯拉罕是我們眾人的父",
+      "englishTitle": "Abraham is the father of us all",
+      "blocks": [
+        {
+          "id": "r11-14-1",
+          "type": "paragraph",
+          "text": "到了第16節，保羅確實總結了本章到目前為止所說的話。最後他說了一句會激怒大多數猶太人的話。照保羅的解釋，亞伯拉罕單單信靠就得著義，這正是神應許他要作萬國之父的原因。所以，亞伯拉罕是我們眾人的父，意思就是所有信徒，猶太人和外邦人。"
+        },
+        {
+          "id": "r11-14-2",
+          "type": "paragraph",
+          "text": "猶太人一聽，保羅居然把他們最敬重的猶太先祖送人了！還把亞伯拉罕送給了他們的仇敵，送給了外邦人！"
+        },
+        {
+          "id": "r11-14-3",
+          "type": "paragraph",
+          "text": "其實，保羅所做的是重新界定誰算亞伯拉罕的後裔。他說，凡信耶穌的，無論猶太人、外邦人，都在其中。第17節，為了支持這一點，保羅甚至引用創世記十七章5節來證明他的主張。他說："
+        },
+        {
+          "id": "r11-14-4",
+          "type": "quote",
+          "text": "你的名不再叫亞伯蘭（Abram，崇高的父），你的名要叫亞伯拉罕（Abraham，眾人之父），因為我已經立你作多國的父。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "英文字幕作 Aram、Araham，依創世記十七章5節所指的人名譯為亞伯蘭與亞伯拉罕。"
+      ],
+      "timestamp": "37:46–39:14",
+      "en": "Well, in verse 16, Paul indeed does sum up what he has said thus far in this chapter, and it ends with Paul making a statement that would have enraged most Jews. It is that Paul's explanation of Abraham receiving his righteousness by trust alone is why God made the promise to him that he would be the father of all nations. Therefore, Abraham is the father for all of us, meaning all believers, Jew and Gentile. Now, to the Jews hearing this, Paul just gave away their most revered Jewish patriarch. And he gave Abraham away to their enemies, to the Gentiles. However, what Paul really did was to redefine what the seed of Abraham consists of. Paul says it consists of all believers in Yeshua, Jew and Gentile. In verse 17 and back this up, Paul even quotes Genesis 17:5 to pro to uh prove his case there. He says, \"Your name will no longer be Aram, exalted father, but your name will be Araham, father of many, because I have made you the father of many nations.\""
+    },
+    {
+      "id": "15",
+      "title": "外邦人需要改信猶太教嗎？",
+      "englishTitle": "Must Gentiles convert to Judaism?",
+      "blocks": [
+        {
+          "id": "r11-15-1",
+          "type": "paragraph",
+          "text": "有意思的是，過了一段時間，猶太人也接受了這個觀念，選擇亞伯拉罕的神作自己神的外邦人，也成了亞伯拉罕的後裔。不過，接受歸接受，還附帶一個條件。"
+        },
+        {
+          "id": "r11-15-2",
+          "type": "paragraph",
+          "text": "邁蒙尼德（Maimonides），又稱蘭巴姆（Rambam，רמב״ם），是猶太教歷來最偉大的賢哲之一，生活在主後十三世紀。關於外邦人，他這樣說："
+        },
+        {
+          "id": "r11-15-3",
+          "type": "quote",
+          "text": "你問我，你禱告的時候可不可以說……"
+        },
+        {
+          "id": "r11-15-4",
+          "type": "paragraph",
+          "text": "他是在對一個外邦人說話。"
+        },
+        {
+          "id": "r11-15-5",
+          "type": "quote",
+          "text": "「我們列祖的神」，以及「祢曾為我們列祖行神蹟」。可以，你可以像每一個生來就是猶太人的人一樣，獻上祝福和禱告。"
+        },
+        {
+          "id": "r11-15-6",
+          "type": "quote",
+          "text": "這是因為我們的父亞伯拉罕揭示了真正的信仰和神的獨一性。他棄絕偶像崇拜，把許多兒女帶到神聖臨在（Shekhinah，שכינה）的翅膀底下。"
+        },
+        {
+          "id": "r11-15-7",
+          "type": "quote",
+          "text": "從那時起，凡接受猶太教，照妥拉的規定承認聖名獨一的人，都算在我們的父亞伯拉罕的門徒當中。願他平安。"
+        },
+        {
+          "id": "r11-15-8",
+          "type": "quote",
+          "text": "所以，我們的父亞伯拉罕是那些遵行他道路的虔誠後代之父，也是他門徒的父，並且是一切歸信猶太教之人的父。"
+        },
+        {
+          "id": "r11-15-9",
+          "type": "paragraph",
+          "text": "所以，從這個觀點來看，我剛才說的那個附帶條件，就是外邦信徒要獲准把自己視為亞伯拉罕的後裔，得先正式改信猶太教。"
+        },
+        {
+          "id": "r11-15-10",
+          "type": "paragraph",
+          "text": "可惜，今天在希伯來根源運動（Hebrew Roots）和彌賽亞運動（Messianic movements）裡，蘭巴姆的某些想法依然很盛行。我要用最堅決的口氣說，這種想法完全錯了。"
+        },
+        {
+          "id": "r11-15-11",
+          "type": "paragraph",
+          "text": "保羅說得很清楚，我們外邦人成為亞伯拉罕的後裔，是因為我們信靠神，是藉著信靠神的兒子耶穌而信靠神。這完全不涉及改宗。信耶穌的猶太人也一樣，不必改宗，不必放棄自己的猶太身分。只要信靠。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕作 Manades，依同句別稱 Rambam 辨作 Maimonides。shikina 依語境作 Shekhinah。引文按課堂轉述翻譯。"
+      ],
+      "timestamp": "39:14–41:53",
+      "en": "Now, interestingly, over time, Jews made peace with this idea of Gentiles who choose the God of Abraham as their God is also becoming seed of Abraham. However, his peace had a caveat. Manades, also known as the Rambam, Judaism, one of the greatest Jewish sages of all time, lived in the 13th century AD. And he said this as concerns Gentiles. You ask me if you are permitted to say in the prayers, he's talking to a gentile, God of our fathers, and you worked miracles for our fathers. Yes, you may say your blessing in prayer in the same way as every born Jew. This is because Abraham Abanu, Abraham, our father, revealed the true faith and the unity of God, he rejected idol worship and brought many children under the wings of the shikina. Ever since then, whoever adopts Judaism and confesses the unity of the divine name as prescribed in the Torah Torah is counted among the disciples of Abraham Aanu, Abraham, our father, peace unto him. Thus, thus Abraham Aanu is the father of his pious posterity who keep his ways. and he is the father of his disciples and of all proelites who adopt Judaism. So from perspective that caveat I was telling you about for a gentile believer being allowed to see himself or herself as a seed of Abraham was official conversion to Judaism. Unfortunately, we see some of Ram's thinking alive and well within the Hebrew roots and messianic movements. And I want to say as firmly as I can that this is entirely wrong-minded. Paul makes it clear that Gentiles become a seed of Abraham because of our trust in God. through our trust in God's son Yeshua. And this involves no conversion whatsoever. But the same is true for Jews who believe in Yeshua. No conversion, no renouncing their Jewishness is required. Just trust."
+    },
+    {
+      "id": "16",
+      "title": "教會給亞伯拉罕什麼位置？",
+      "englishTitle": "What place does the church give Abraham?",
+      "blocks": [
+        {
+          "id": "r11-16-1",
+          "type": "paragraph",
+          "text": "我想花點時間強調先前說過的一件事。保羅明明白白地說，亞伯拉罕既是猶太人的父，也是外邦基督徒的父。請你們想一想。基督教在我們的信仰裡給了亞伯拉罕什麼角色？幾乎沒有。他大多只是兒童主日學故事的主角。"
+        },
+        {
+          "id": "r11-16-2",
+          "type": "paragraph",
+          "text": "可是，如果亞伯拉罕真像保羅所說的，是所有信靠神之人的父，而且保羅花了相當多的筆墨談亞伯拉罕，如果保羅說得對，從屬靈的意義來說，亞伯拉罕是猶太人和外邦人共同的父，那麼教會怎能把亞伯拉罕劃歸猶太教，卻把他排除在基督教之外呢？"
+        },
+        {
+          "id": "r11-16-3",
+          "type": "paragraph",
+          "text": "教會怎能說亞伯拉罕只適用於舊約，跟新約幾乎毫無關係？教會又怎能說亞伯拉罕之約已經廢掉，由所謂在基督裡的新約取代了？就在這裡，保羅解釋說，藉著耶穌信靠神的外邦信徒，正在應驗那最古老的約，就是亞伯拉罕之約。"
+        },
+        {
+          "id": "r11-16-4",
+          "type": "paragraph",
+          "text": "有人說舊約對信徒已經過時，或者說古時所立的約，亞伯拉罕之約和摩西之約，都已經死了、消失了、釘在十字架上了。你想讓別人看出這些說法謬誤在哪裡，只要請他們去讀羅馬書第三、第四章。照保羅自己的話，外邦人直接跟誰連上了關係？又被稱為什麼？亞伯拉罕的後裔！"
+        },
+        {
+          "id": "r11-16-5",
+          "type": "paragraph",
+          "text": "還要指出，外邦人沒有取代猶太人。我們只是被加進來了。到了羅馬書第十一章，保羅會更詳盡地解釋外邦人怎樣被加進來。我們頭一次聽見「接枝進來」（grafted in）這個說法，就是在那裡。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "41:53–44:28",
+      "en": "Now I want to take a moment to emphas emphasize something I said earlier. Paul explicitly makes Abraham the father of gentile Christians as well as Jews. I want you to think upon that for a minute. What role has Christianity given Abraham in our faith? Practically none. He is mostly the subject of Sunday school stories for children. But if Abraham is the father of all who trust in God as Paul says he is, and Paul has spent considerable pen and ink on this subject of Abraham, and if Paul is right that since Abraham is the common father of Jews and Gentiles in a spiritual sense, then how can the church assign Abraham to Judaism but not to Christianity? ity. How can the church make Abraham as applicable only to the Old Testament and largely irrelevant to the New Testament? How can the church say that the covenant of Abraham has been abolished and replaced by the so-called new covenant in Christ? For right here, Paul explains that gentile believers who trust in God through Yeshua are fulfilling the most ancient of covenants, the the Abrahamic covenant. I mean, if you want to demonstrate to others the fallacy of saying that the Old Testament is obsolete for believers or that the covenants of old Abrahams and Moses are dead and gone and nailed to the cross, just refer them to Romans chapters 3 and 4 when by Paul's own words, Gentiles are directly attached to and called what? Seed of Abraham. and point out how Gentiles don't replace Jews. Rather, we're just added to the mix. Paul will explain this addition of Gentiles added to the mix more thoroughly in Romans chapter 11. This is where we first hear this term grafted in."
+    },
+    {
+      "id": "17",
+      "title": "使死人得生命、創造萬有的神",
+      "englishTitle": "The God who gives life and creates",
+      "blocks": [
+        {
+          "id": "r11-17-1",
+          "type": "paragraph",
+          "text": "第17節後半，保羅特別指出神的兩項主要屬性。祂使死人得生命，祂也是萬物的創造者。重點是，亞伯拉罕起初對神所知甚少，卻很快就認出神本性中這兩個基本而重要的特點。"
+        },
+        {
+          "id": "r11-17-2",
+          "type": "paragraph",
+          "text": "我要趁這個機會強調，我們只有兩個途徑可以認識神，就是祂的名和祂的屬性。因此，任何宗教，比如伊斯蘭教，若聲稱猶太教和基督教所信的神就是他們的神，這個說法很容易反駁。因為穆斯林所信的神跟亞伯拉罕的神，名字不同，屬性也不同。"
+        },
+        {
+          "id": "r11-17-3",
+          "type": "paragraph",
+          "text": "一個信徒即使是出於某種用錯地方的憐憫心，容許穆斯林聲稱我們大家敬拜的都是同一位神，也是錯的。我們敬拜的並不是同一位神。"
+        },
+        {
+          "id": "r11-17-4",
+          "type": "paragraph",
+          "text": "你們知道嗎？我們若讓他這樣想，他還有什麼動力去尋求真神？他覺得自己已經對了，基督徒又說：「哦，對呀，你完全對了，沒問題。」那他還有什麼動力去尋求真神呢？你看，我們這樣做，就是在把那個人定罪、送進地獄的事上有了分。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "44:28–46:15",
+      "en": "Well, in the last part of verse 17, Paulite Paul Paul highlights two of God's primary attributes. He gives life to the dead and he is the creator of all things. And the point is that while Abraham had little familiarity with God at first, he quickly recognized these two important although basic aspects of God's nature. And I'm going to use this opportunity to emphasize we can only know God in two ways. His name and his attributes. Thus, if any religion such as Islam claims that the Judeo-Christian God is the same as their God, that is easily refutable because the Muslim God has a different name and he has different attributes than the God of Abraham. It is wrong for a believer, even if out of some misplaced sense of compassion, to ever allow a Muslim to claim that we all worship the same God. We do not. And you know something, if we allow him to think that way, what incentive is there for him to seek the true God? If he thinks he's already got it right and the Christian is saying, \"Oh yeah, you got it right. No problem.\" What's his incentive to ever seek the true God? See, we become complicit when we do that in condemning that person to hell."
+    },
+    {
+      "id": "18",
+      "title": "在無可指望的時候仍有盼望",
+      "englishTitle": "Hope when hope was gone",
+      "blocks": [
+        {
+          "id": "r11-18-1",
+          "type": "paragraph",
+          "text": "保羅在這裡提醒讀者，亞伯拉罕終於蒙賜一個兒子時，年紀已經很大了。從實際的角度看，他要作多國的父，總得有個兒子。亞伯拉罕若沒有兒子，他一死，血脈就斷了，神的應許也無法應驗。"
+        },
+        {
+          "id": "r11-18-2",
+          "type": "paragraph",
+          "text": "亞伯拉罕十分清楚自己年紀太大，快一百歲了，已經不能生兒育女。他妻子撒拉的年紀也太大，不能生育了。那麼，神的應許還有什麼希望能實現呢？保羅形容亞伯拉罕跟死了差不多。死人可生不出後代來。"
+        },
+        {
+          "id": "r11-18-3",
+          "type": "paragraph",
+          "text": "然而，亞伯拉罕很清楚自己的處境有多麼不可能，卻沒有放棄盼望。他信靠神，相信即使兩人的生殖機能都死了，神總有辦法讓亞伯拉罕和撒拉生兒育女。經文告訴我們，他就是因這份信靠被算為義。"
+        },
+        {
+          "id": "r11-18-4",
+          "type": "paragraph",
+          "text": "我認為，亞伯拉罕相信自己和撒拉雖已過了生育年齡，自己仍會有後代，把這稱為一項行為、一件工作，完全說得過去。事實上，這樣說才合邏輯。"
+        },
+        {
+          "id": "r11-18-5",
+          "type": "paragraph",
+          "text": "儘管他的用意錯了，他把撒拉的婢女帶來，跟她同房，相信自己會從不能生育變成能生育，這當然是把信心付諸行動。可惜，這個行動錯了，因為他的信心不純，或者因為他對神的了解有點偏差。"
+        },
+        {
+          "id": "r11-18-6",
+          "type": "paragraph",
+          "text": "可是，我們聽保羅說亞伯拉罕從來沒有失去信靠，這不表示他沒有過疑惑的時刻。意思是，他沒有陷入一種根深蒂固、長久不變的不信狀態，等於否認了起初使他得著義的那份信靠。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "46:15–48:37",
+      "en": "Here Paul reminds his readers Abraham was very old when he was finally given a son. Now a son was necessary from a practical viewpoint if he was going to be a father to many nations. If Abraham had no sons then his line would have ended with his death and God's promise could not have been fulfilled. Abraham fully understood that he was too old almost 100 years old to father children. But his wife Sarah was also too old to bear children. So, what hope was there that God's promise could possibly be fulfilled? Paul describes Abraham as as good as dead. Dead men don't produce offspring. Yet, Abraham, so very aware of his impossible situation, didn't give up hope. He trusted that God would somehow give Abraham and Sarah children despite their dead reproductive systems. This trust, we're told, is why he was credited with righteousness. I think it's entirely fair. In fact, it's only logical to call Abraham's belief that he would produce offspring regardless of his and Sarah's being past childbearing age a deed a work. Even though the intention was misplaced that he took Sarah's handmaidaden and slept with her believing that his infertility would become fertility is of course putting faith to action. Sadly, that action was wrong because his faith wasn't pure or because his understanding of God was a little bit off the mark. But when we hear from Paul that Abraham never lacked trust, see that doesn't mean he didn't have moments of doubt. Rather, it means he did not enter into a deep-seated and permanent mode of distrust. Essentially renouncing the trust that initially initially brought him righteousness."
+    },
+    {
+      "id": "19",
+      "title": "一時疑惑與長久不信",
+      "englishTitle": "Moments of doubt and lasting distrust",
+      "blocks": [
+        {
+          "id": "r11-19-1",
+          "type": "paragraph",
+          "text": "所有信徒都得留意這一點。我們的信靠，我們的信心，並不完美，也不穩定。唉，我多盼望它又完美又穩定！我們會有疑惑的時刻，過後還能恢復。可是，當我們陷入那種持續不變的狀態，打從心底真的再也不信靠了，那時我們就有極大的危險。"
+        },
+        {
+          "id": "r11-19-2",
+          "type": "paragraph",
+          "text": "再說亞伯拉罕。後來事實顯明，神以超自然的方式恢復了亞伯拉罕的生育能力，證據就是夏甲（Hagar）因亞伯拉罕而懷孕。神使死的得生命！接著神也恢復了撒拉已死的子宮。亞伯拉罕心裡有這樣堅定的信念，就跟撒拉同房，撒拉也因亞伯拉罕而懷孕。結果生下了那真正的應許之子以撒。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "48:37–49:49",
+      "en": "See, this is something that all believers need to pay attention to. Our trust, our faith is not perfect and it is not steady. Oh, I wish it was. We will have our moments of doubt from which we can recover. It is falling into that permanent mode whereby we deeply sincerely no longer trust. That's when we're in grave danger. Now, as for Abraham, later after it turned out that God supernaturally restored Abraham's fertility as evidenced and Hagar becoming pregnant by Abraham, God giving life from the dead. God also restored Sarah's dead womb. And with that belief firmly in his mind, Abraham slept with Sarah and she became pregnant by Abraham. And the result was the true son of promise Isaac."
+    },
+    {
+      "id": "20",
+      "title": "記在他帳上的話也為我們寫下",
+      "englishTitle": "Written for us as well",
+      "blocks": [
+        {
+          "id": "r11-20-1",
+          "type": "paragraph",
+          "text": "舉了亞伯拉罕的例子以後，保羅現在在第23節解釋，神因何稱亞伯拉罕為義，這件事的意義並不限於他一個人。這並非只為某一位特別的先祖發生一次就算了的事。把這件事記錄下來，把人怎樣得著義寫下來，是要讓每個人都知道。"
+        },
+        {
+          "id": "r11-20-2",
+          "type": "paragraph",
+          "text": "我主張，我們在舊約裡讀到的亞伯拉罕的故事，就是福音最早見諸文字的形式。事實上，我認為保羅整套神學都建立在他的一個確信上，就是舊約的許多卷書處處都直接談到福音這件事。說到底，除了舊約，他還有什麼可以引用的呢？"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "49:49–50:53",
+      "en": "Well, having given us the example of Abraham, in verse 23, Paul now explains that the reason for God righteousing Abraham was not meant only for him. This was not a one-off event meant only for a special patriarch. Rather, the recording of this event and the written accounting for how righteousness is obtained is meant to inform everyone about it. I maintain that the story of Abraham as we find in the Old Testament is the earliest recorded form of the gospel. In fact, I think that Paul's entire theology is based around his conviction that the Old Testament throughout its many books speaks directly to the matter of the gospel. After all, what else did he have to refer to than the Old Testament?"
+    },
+    {
+      "id": "21",
+      "title": "使耶穌復活的父與耶穌完全的忠信",
+      "englishTitle": "The Father who raised Yeshua and Yeshua’s perfect faithfulness",
+      "blocks": [
+        {
+          "id": "r11-21-1",
+          "type": "paragraph",
+          "text": "最後，第四章末了這幾句話，再給我一分鐘就好。第四章末了這幾句話，保羅把耶穌和亞伯拉罕連起來，作了一番比較。"
+        },
+        {
+          "id": "r11-21-2",
+          "type": "paragraph",
+          "text": "請留意保羅怎麼措辭，特別是因為這裡的用意是把耶穌和亞伯拉罕作比較。我們要信靠，請聽清楚，我們要信靠那使耶穌從死人中復活的那一位。正如亞伯拉罕所信靠的，也是這同一位有能力使死人復活的神。"
+        },
+        {
+          "id": "r11-21-3",
+          "type": "paragraph",
+          "text": "也就是說，保羅在指明我們應當信靠父。耶穌是靠父的大能復活的。耶穌沒有叫自己復活。人得以為義、被稱為義，也是靠父的大能。"
+        },
+        {
+          "id": "r11-21-4",
+          "type": "paragraph",
+          "text": "不過，也要信靠耶穌那完全的忠信。我們剛才學到了什麼？忠信就是行動和行為。耶穌的行為百分之百沒有罪。正因為耶穌的忠信完全無缺，祂才能為我們贖罪，而這又是我們蒙祂的父稱義的先決條件。我們就是這樣成為亞伯拉罕的後裔的。"
+        },
+        {
+          "id": "r11-21-5",
+          "type": "paragraph",
+          "text": "下星期我們開始讀羅馬書第五章。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "50:53–52:41",
+      "en": "Finally, in the last few words of chapter 4, just give me one more minute of your time. In the last few words of chapter 4, Paul connects and compares Yeshua to Abraham. Now, notice how Paul turns the phrase, especially since the point is to compare Yeshua to Abraham, such that we are to trust, please hear me, we are to trust in the one who raised Yeshua from the dead. Just as Abraham trusted in the same one who has the power to raise from the dead. That is Paul is indicating we should trust the father. It is by the father's power that Yeshua was raised. Yeshua did not raise himself. It is by the father's power that people are righteous, are justified. However, also trust in Yeshua's perfect faithfulness. What did we find out? Faithfulness was actions and deeds because Yeshua's deeds were 100% without sin. It's on account of Yeshua's perfect faithfulness that he can be our atonement for sin, which is the pre prerequisite for our being righteous by his father. It's how we become seed of Abraham. And we'll begin Romans chapter 5 next week."
+    },
+    {
+      "id": "22",
+      "title": "片尾資訊",
+      "englishTitle": "Closing announcement",
+      "blocks": [
+        {
+          "id": "r11-22-1",
+          "type": "paragraph",
+          "text": "想收看更多扎實研讀聖經的教學，跟湯姆・布拉德福德（Tom Bradford）一同重新發現神的話，今天就上網或透過串流電視收看 Torah Class，也可以下載 Torah Class 行動應用程式。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "52:41–52:52",
+      "en": ">> For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Torah class today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ]
+}
