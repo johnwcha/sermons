@@ -1,0 +1,824 @@
+{
+  "id": "romans-07",
+  "title": "羅馬書第七課｜一次得救，永遠得救？保羅拆穿這種虛假的安全感",
+  "englishTitle": "Once Saved, Always Saved? Paul Tears Down This False Security · Romans 2:12–17",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-07.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 2:12–17",
+  "sourcePrefix": "romans-07/",
+  "translationFile": "source/romans-07/Romans-07-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "今天請大家開動腦筋",
+      "englishTitle": "Put your thinking caps on",
+      "blocks": [
+        {
+          "id": "r07-1-1",
+          "type": "paragraph",
+          "text": "今天我要請大家好好開動腦筋。這堂課很有挑戰性。《羅馬書》裡那些常讓人一帶而過的地方，今天我們要拿出十足的幹勁來對付它們。"
+        },
+        {
+          "id": "r07-1-2",
+          "type": "paragraph",
+          "text": "在《羅馬書》第二章的論述中，律法（law）——用《猶太人全本聖經》（Complete Jewish Bible，CJB）偏愛的說法，就是妥拉（Torah）——對外邦信徒和猶太信徒各起甚麼作用，佔了很顯著的位置。你要想讀懂保羅，最好先弄清楚他說「律法」是甚麼意思，因為他在書信裡用了這個字好幾百次。"
+        },
+        {
+          "id": "r07-1-3",
+          "type": "paragraph",
+          "text": "我們要慢慢來，因為律法這個問題對猶太教和基督教的影響極其深遠。我們也要花些時間，解釋、探討基督教裡一些常見的用語。這些詞往往沒人下定義。我們說過就算了。你們研讀妥拉、對妥拉有所認識，還有，我希望你們也跟我們一起讀過《使徒行傳》，現在可要大有收穫了。"
+        },
+        {
+          "id": "r07-1-4",
+          "type": "paragraph",
+          "text": "保羅用的術語讓這個問題更複雜了。偏偏還有一重困難，保羅非得用希臘文來傳達他的希伯來思想不可。對我們這些二十一世紀說英語的人來說，還得再經過一層翻譯，從希臘文譯成英文。希伯來思想轉成希臘文，接著希臘思想再轉成英文。"
+        },
+        {
+          "id": "r07-1-5",
+          "type": "paragraph",
+          "text": "所以，研讀聖經的人，第一步要承認翻譯會帶來難題，而且我們試著理解聖經時，這些難題確實會影響我們。正是我們否認這些問題，才產生了不良的教義。"
+        },
+        {
+          "id": "r07-1-6",
+          "type": "paragraph",
+          "text": "第二步，要明白你用不著拿個博士學位，才能看懂我們探討的問題，找出一個說得通的解答。聖經既不是學者和神學家寫出來的，也不是為他們寫的。聖經是給普通人聽、給普通人讀、給普通人明白的。只因為語言、文化的距離，加上隔了兩千來年的歷史，我們今天比較吃虧。所以我們得多費一點力氣，才能走到神要我們去的地方。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "00:02–03:13",
+      "en": "So, I'm going to ask you to put those thinking caps on today. It's going to be challenging. The things that often get glossed over in the book of Romans, we're going to attack with gusto today. In Romans chapter 2, the role of the law, or as the complete Jewish Bible prefers to say, the Torah for both Gentile and Jewish believers takes a prominent place in the narrative. If you're going to understand Paul at all, you better understand what he means when he says law because he uses that word hundreds of times in his epistles. Now, we're going to take this slow and easy because the issue of the law has immense implications for Judeo-Christianity. We're also going to spend some time explaining and examining common terms that we find within Christianity, but those terms are often not defined. We just say them and walk right by them. This is where your study and knowledge of the Torah and hopefully your study of the book of Acts with us is going to pay off handsomely. The issue is made all the more complex because of the terminology that Paul employs. And unfortunately, we have the added problem of Paul necessarily using Greek to transmit his Hebrew thoughts. And for 21st century English speakers, yet another challenge is that we go through yet another layer of translation from Greek to English. Hebrew thought converted to Greek, then Greek thought converted to English. So step number one for Bible students is to recognize that there are challenges due to translation issues and they matter when we attempt to understand holy scripture. It is when we deny these issues that poor doctrine is created. Step number two is realizing that it doesn't take a PhD to understand the issues that we explore and to find an understandable solution. The Bible wasn't created by or for academics and theologians. It was created for average people to hear, to read, to understand. It's just that the distance of language and culture and a couple of thousand years of history puts us today at a disadvantage. So we have to work a little harder to get to where God's in God intends for us to go."
+    },
+    {
+      "id": "2",
+      "title": "為甚麼第七章會叫人抓狂？",
+      "englishTitle": "Why chapter seven can be maddening",
+      "blocks": [
+        {
+          "id": "r07-2-1",
+          "type": "paragraph",
+          "text": "第一世紀的猶太人即使未必同意保羅的結論，甚至未必贊同他的神學，仍比較能明白保羅說這些話的背景。可是，不懂猶太教的外邦人，除非有人仔細引導他們熟悉聖經時代的猶太文化，弄清楚哈拉卡（Halakhah），也就是猶太律法，跟聖經各有甚麼作用，否則準會迷失方向，完全摸不著頭腦。"
+        },
+        {
+          "id": "r07-2-2",
+          "type": "paragraph",
+          "text": "這一點要是弄錯了，幾個星期後我們讀到《羅馬書》第七章，談律法這件事時，聽起來就會介於兩者之間，一頭是叫人抓狂的自相矛盾，另一頭是第一世紀某種滿口心理學腔調的宗教胡話。"
+        },
+        {
+          "id": "r07-2-3",
+          "type": "paragraph",
+          "text": "大多數宗派怎麼解決這個問題呢？從保羅的話裡斷章取義地挑幾句，抓住這幾句作依據，至於他另外那些聽起來意思恰恰相反的話，就乾脆不理。今天我們要開始處理其中一些問題。我盼望你們也跟我一樣，覺得有意思，大開眼界。不過你們可得專心。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "原稿的 holah、Holoca、Hollica 等拼法按上下文譯為哈拉卡（הֲלָכָה，Halakhah）。中英文小標為編排所加，時間取自字幕起點。"
+      ],
+      "timestamp": "03:13–04:41",
+      "en": "So, while Jews of the first century could better understand the context that Paul is getting at, even if they don't necessarily agree with his conclusions or even his theology, Gentiles who don't understand Judaism are hopelessly lost in space unless they have been carefully familiarized with Jewish culture of the biblical era and the role full of holah, Jewish law versus the Bible. And if we don't get this right, when we get there some weeks from now, it'll make Romans chapter 7, the discussion on that this matter of the law seem somewhere between maddening contradiction and some sort of first century religious psycho babble. Most denominations solve this problem by picking a few phrases of Paul's out of context, then relying on them while just ignoring his other phrases that seem to say exactly the opposite. And we're going to begin to tackle some of this today. I hope it is as interesting and eyeopening to you as it is to me. But you're going to need to focus"
+    },
+    {
+      "id": "3",
+      "title": "遵行律法與人在天國裡的地位",
+      "englishTitle": "Doing the law and standing in the kingdom",
+      "blocks": [
+        {
+          "id": "r07-3-1",
+          "type": "paragraph",
+          "text": "今天有一點要留意，保羅怎樣界定「遵行律法」（doing the law）和「律法的工作」（work of the law）究竟是甚麼？"
+        },
+        {
+          "id": "r07-3-2",
+          "type": "paragraph",
+          "text": "耶穌（Yeshua）在《馬太福音》5:17 說祂沒有廢掉律法，接著又在《馬太福音》第十九章說，一個人在神國裡的地位，要看他遵行律法到甚麼程度。那麼，遵行律法究竟是怎麼回事，尤其在現代，對每個信徒來說，這都該是頭等重要的事。《馬太福音》五章……十九節。"
+        },
+        {
+          "id": "r07-3-3",
+          "type": "quote",
+          "text": "所以，無論誰違背這些誡命中最小的一條，又教別人這樣做，他在天國裡要稱為最小的。無論誰遵行這些誡命，又這樣教導人，他在天國裡要稱為大的。"
+        },
+        {
+          "id": "r07-3-4",
+          "type": "paragraph",
+          "text": "所以，你一成為天國的一員，就會在一個有高低次序的體系裡有個位置。由神來定，輪不到我，也輪不到哪位拉比或哪位牧師。從最小到最大，你排在哪裡，完全取決於你遵行摩西律法有多熱心，或有多不熱心。"
+        },
+        {
+          "id": "r07-3-5",
+          "type": "paragraph",
+          "text": "然而，說來弔詭，能不能成為天國的一員，卻不取決於遵行律法。這完全在於信靠神，相信耶穌是我們的彌賽亞、我們的主。毫無疑問，保羅對遵行律法所下的定義，頗叫人吃驚，尤其是他當時那些猶太聽眾。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "原稿先說 Matthew 19，接著記作 Matthew 5:1 19。所引內容對應太 5:19。下文經文依課堂朗讀翻譯。"
+      ],
+      "timestamp": "04:41–06:43",
+      "en": "Now, one of the things to look for today is how Paul defines what doing the law and work of the law actually is. And since Yeshua says in Matthew 5:17 that he didn't abolish the law, then he says in Matthew 19 that to that that to the measure that one obeys the law, one's status within the kingdom of God is going to be determined. Then what doing the law amounts to, especially in modern times, well, that ought to be of supreme importance to every believer. Matthew 5:1 19. So whoever disobys the least of these commandments and teaches others to do so will be called the least in the kingdom of heaven. But whoever obeys them and so teaches them will be called great in the kingdom of heaven. So once you become a member of the kingdom of heaven, you will be fitted somewhere within a hierarchy as determined by God, not by me, not by a rabbi, and not by some pastor. You will be fitted from the least to the greatest fully dependent upon how zealously or not you obey the law of Moses. However, becoming a member of the kingdom of heaven is not ironically dependent on obeying the law. It is entirely a matter of trusting God and having faith in Yeshua as our Messiah and our Lord. And no doubt Paul's definition of doing the law comes as something of a sus of a surprise especially to his Jewish hearers of his day."
+    },
+    {
+      "id": "4",
+      "title": "朗讀《羅馬書》二章十二至二十九節",
+      "englishTitle": "Reading Romans 2:12–29",
+      "blocks": [
+        {
+          "id": "r07-4-1",
+          "type": "paragraph",
+          "text": "現在請翻開聖經，找到《羅馬書》。我們繼續讀這封重要的信。現代基督教好比一座天平，這封信已經成了它賴以平衡的支點。該不該這樣，那就見仁見智了。"
+        },
+        {
+          "id": "r07-4-2",
+          "type": "paragraph",
+          "text": "我們要從《羅馬書》第二章第十二節讀到章末。你手上若是《猶太人全本聖經》，就從第 1403 頁開始。《羅馬書》第二章，從第十二節起。"
+        },
+        {
+          "id": "r07-4-3",
+          "type": "quote",
+          "text": "凡在妥拉的範圍以外犯了罪的，也要在妥拉的範圍以外死亡。凡在妥拉的範圍以內犯了罪的，都要按妥拉受審判。神看為義的，並非單單聽妥拉的人。照妥拉所說的去做的人，才要在神眼前稱義。"
+        },
+        {
+          "id": "r07-4-4",
+          "type": "quote",
+          "text": "因為沒有妥拉的外邦人，每逢自然而然做出妥拉所要求的事，他們雖沒有妥拉，自己對自己就是妥拉。他們的生活顯出，妥拉所規定的行為已寫在他們心裡。他們的良心也一同作證，因為他們心裡彼此衝突的意念，有時控告他們，有時又為他們辯護。到了那一天，神要審判人內心最深處的祕密。照我所宣講的福音，祂要藉著彌賽亞耶穌行這事。"
+        },
+        {
+          "id": "r07-4-5",
+          "type": "quote",
+          "text": "可是，你若自稱猶太人，倚靠妥拉，以神誇口，知道祂的旨意，又因受過妥拉的教導，能認可甚麼是對的，還深信自己是瞎子的嚮導、黑暗中的光，是靈裡懵懂之人的導師、小孩子的老師，因為在妥拉裡，你有了知識和真理的具體表現，那麼，你這教導別人的，難道不教導自己嗎？"
+        },
+        {
+          "id": "r07-4-6",
+          "type": "quote",
+          "text": "你傳講「不可偷盜」，自己偷不偷呢？你說「不可姦淫」，自己犯不犯姦淫呢？你厭惡偶像，自己做不做拜偶像的事呢？你這麼以妥拉為榮，自己卻違背妥拉，叫神蒙羞嗎？正如《塔納赫》（Tanakh）所說，「神的名在外邦人中受褻瀆，正是因為你們。」"
+        },
+        {
+          "id": "r07-4-7",
+          "type": "quote",
+          "text": "你若照妥拉所說的去做，割禮確實有價值。可是，你若違犯妥拉，你受了割禮也就成了沒受割禮。因此，一個沒受割禮的人若遵守妥拉公義的要求，他雖沒受割禮，豈不也要算作受過割禮嗎？的確，那身體沒受割禮卻遵行妥拉的人，要定你的罪。你行過割禮的儀式，手裡又有寫下來的妥拉，卻違犯了它。"
+        },
+        {
+          "id": "r07-4-8",
+          "type": "quote",
+          "text": "因為真正的猶太人，並非僅僅外表是猶太人。真正的割禮，也不只在外表、在肉身。恰恰相反，內心是猶太人的，才是真正的猶太人。真正的割禮在於心，是屬靈的，不在於字面。這樣，他所得的稱讚就來自神，不是來自別人。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "檔名的主題範圍為羅 2:12–17，課堂朗讀延伸至章末。原稿 brea circumcision 的 brea 聽寫不明，按後文譯為割禮儀式。"
+      ],
+      "timestamp": "06:43–10:28",
+      "en": "So open your Bibles now to the book of Romans as we continue with this important letter that has become the fulcrum upon which modern Christianity balances. Whether it ought to or not is a matter of opinion. So, we're going to read Romans chapter 2 from verse 12 to the end. If you have a complete Jewish Bible, we're going to start on page 1403. Romans chapter 2, starting at verse 12. All who have sinned outside the framework of Torah will die outside the framework of Torah. All who have sinned within the framework of Torah will be judged by Torah. It is not merely the hearers of Torah whom God considers righteous. It is the doers of what Torah says who will be made righteous in God's sight. For whenever Gentiles who have no Torah do naturally what the Torah requires, then these, even though they don't have Torah, for themselves are Torah, for their lives show that the conduct the Torah dictates is written in their hearts. Their consciences also bear witness to this for their conflicting thoughts. Sometimes accuse them, sometimes defend them on a day when God passes judgment on people's inmost secrets. According to the good news as I proclaim it, he does this through the Messiah Yeshua. But if you call yourself a Jew and you rest on Torah and you boast about God and you know his will and you give your approval to what is right because you have been instructed from the Torah and you have persuaded yourself that you are a guide to the blind, a light in the darkness, an instructor for the spiritually unaware, a teacher of children. Since in the Torah you have the embodiment of knowledge and truth, then you who teach others, don't you teach yourself? Preaching, thou shalt not steal, do you steal? Saying, thou shalt not commit adultery, do you commit adultery? Detesting idols, do you commit idolatrous acts? You who take such pride in Torah? Do you by disobeying the Torah dishonor God? as it says in in the Tanakh. For it's because of you that God's name is blasphemed by the by the Gentiles, for circumcision is indeed of value if you do what Torah says. But if you're a transgressor of Torah, your circumcision has become uncircumcision. Therefore, if an uncircumcised man keeps the righteous requirements of the Torah, won't his uncircumcision be counted as circumcision? Indeed, the man who is physically uncircumcised, but he obeys the Torah, will stand as a judgment on you who've had a brea circumcision ceremony, and you have the Torah written out, but you violate it. For the real Jew is not merely Jewish outwardly, true circumcision is not only external and physical. On the contrary, the real Jew is one inwardly. True circumcision is of the heart. It's spiritual, not literal. So that his praise comes not from other people but from God."
+    },
+    {
+      "id": "5",
+      "title": "沒有律法，還是在妥拉範圍以外？",
+      "englishTitle": "Without law or outside the framework of Torah?",
+      "blocks": [
+        {
+          "id": "r07-5-1",
+          "type": "paragraph",
+          "text": "聖經先別合起來。我們剛聽過第十二節。請看第十二節，特別是手上有《猶太人全本聖經》的各位。看著第十二節，現在我要用《英王欽定本》（King James Version，KJV）念給你們聽。《羅馬書》2:12。"
+        },
+        {
+          "id": "r07-5-2",
+          "type": "quote",
+          "text": "凡沒有律法而犯了罪的，也必沒有律法而滅亡。凡在律法之下犯了罪的，也必按律法受審判。"
+        },
+        {
+          "id": "r07-5-3",
+          "type": "paragraph",
+          "text": "這就是《英王欽定本》。聽起來熟悉一點吧？裡頭沒有「妥拉」這個字。留意《猶太人全本聖經》怎樣選用「妥拉」這個字，而《猶太人全本》……呃，我是說《英王欽定本》，還有幾乎所有其他英文譯本，用的都是 law。"
+        },
+        {
+          "id": "r07-5-4",
+          "type": "paragraph",
+          "text": "不管你的聖經寫的是 without law（沒有律法），還是 outside the framework of Torah（在妥拉的範圍以外），這兩個片語其實都在嘗試翻譯一個希臘字，aomos……a-nomos。"
+        },
+        {
+          "id": "r07-5-5",
+          "type": "paragraph",
+          "text": "Nomos 的意思是法律，也可以指人們一向遵守的習俗。A-nomos 就是沒有律法、非律法、不知道律法，諸如此類。Nomos 和 anomos 在希臘文裡都是常用字，大體上，幾乎在任何語境裡，甚麼法律都能用得上。"
+        },
+        {
+          "id": "r07-5-6",
+          "type": "paragraph",
+          "text": "所以，對羅馬的外邦人來說，得靠談話的上下文才能弄清楚這個詞指甚麼。可是對猶太人來說，law 的意思範圍小得多，無論怎麼用，總指向他們的宗教律法。他們認為這些律法以某種方式來自以色列的神。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "妥拉為 תּוֹרָה（Torah）。原稿先作 aomos，後拆讀 a nomos。νόμος（nomos）是名詞，ἄνομος（anomos）是形容詞，羅 2:12 的「沒有律法」用副詞 ἀνόμως（anomōs）。"
+      ],
+      "timestamp": "10:28–12:46",
+      "en": "Keep your Bibles open. We just heard verse 12. Take a look at verse 12, particularly if you have a complete Jewish Bible. But look at verse 12. But now I want to read it to you in the King James version. Romans 2:12. For as many as have sinned without law shall also perish without law, and as many as have sinned in the law shall be judged by the law. That's the King James version. A little more familiar to you. It didn't have the word Torah in there. Notice how the complete Jewish Bible chooses to insert the word Torah or the complete Jewish uh rather the King James version. Virtually all other English versions use the term law. Whether your Bible reads without law or outside the framework of Torah, both of these phrases are actually attempted translations of the Greek word aomos. A nomos. Now, nomos means law or it means a custom that's regularly obeyed. A nomos means without law, not law, an ignorance of the law, something along those lines. Nomos and anomos are common words in Greek and they apply to any law in most any context in general. Therefore, for Roman Gentiles, it was up to the context of the conversation to flesh out how that term was meant. Now to Jews however the term law had a much smaller range of meanings but in every case it pointed towards their religious laws that are seen as having come in one way or another from the God of Israel."
+    },
+    {
+      "id": "6",
+      "title": "英文的 law 和猶太人所說的 the law",
+      "englishTitle": "What does “the law” mean?",
+      "blocks": [
+        {
+          "id": "r07-6-1",
+          "type": "paragraph",
+          "text": "再說，我們現代人理解英文 law 這個詞，也有好幾種可能。不過在聖經裡，幾乎每次碰到 law，我們都應當作宗教用語來理解。"
+        },
+        {
+          "id": "r07-6-2",
+          "type": "paragraph",
+          "text": "在外邦世界，撇開宗教，law 的用法就不同了。比方說，人們常把警察或郡警長叫作 the law。或者我們說某人 breaking the law，意思是這個人違反了社會上某條法規，可能是民事的，也可能是刑事的。這時我們從法律的角度去想。或者我們說 the law，指的是透過各種政府機構來執行的一整套規則。"
+        },
+        {
+          "id": "r07-6-3",
+          "type": "paragraph",
+          "text": "所以讀《羅馬書》，務必要記住，保羅這個希伯來人，是從希伯來文化、希伯來宗教的角度來想事情，並沒有從羅馬外邦文化的角度來想。尤其當他說有人「沒有律法而犯罪」，這就清楚地幫助我們看出，保羅說的 law 取的是希伯來宗教上的意思。"
+        },
+        {
+          "id": "r07-6-4",
+          "type": "paragraph",
+          "text": "所以，與其譯作 without law，譯作 without the law（沒有那套律法）更好，因為保羅講的是猶太文化裡規範猶太人一切行為的那套規則。在書信裡，保羅通常稱它為 the law。"
+        },
+        {
+          "id": "r07-6-5",
+          "type": "paragraph",
+          "text": "不過……我早說了今天得開動腦筋吧！不過，照保羅使用 the law 的方式，在希伯來文化裡也常是這樣，the law 既不是個精確的詞，也不是專門術語。它是個很籠統的詞。"
+        },
+        {
+          "id": "r07-6-6",
+          "type": "paragraph",
+          "text": "早得多的時候，在舊約時代，the law 嚴格說來就是摩西律法，就是在西奈山（Mount Sinai）領受的妥拉。只有這個意思。可是到了保羅的時代，已經隔了很久，猶太人當中最有影響力、最普遍的宗教機構已經是會堂，聖殿反倒居次。那時 the law 的含義擴大了。一般來說，它更多是指猶太律法，也就是哈拉卡。這裡頭摻合了人定的傳統、對摩西律法的解釋，再加上通常所謂的口傳律法（oral law）。"
+        },
+        {
+          "id": "r07-6-7",
+          "type": "paragraph",
+          "text": "口傳律法跟傳統有點不同。猶太學者中有個說法，摩西在西奈山上領受的，並沒有全都寫在摩西律法裡。神還給了摩西別的律法，他們稱為口傳律法。可是出於種種原因，摩西選擇不把它們寫下來，而是代代口耳相傳，口傳律法。可它們仍有價值，仍然有效。對猶太人來說，其所受的默示和權威都與成文妥拉相同。"
+        },
+        {
+          "id": "r07-6-8",
+          "type": "paragraph",
+          "text": "所以，對猶太人來說，the law 指的是他們生活所依循的這一大批裁決。從修辭上說……應該說，從理論上說，它們實在已經有了共同的根基，立足於神在西奈山上賜給摩西的東西。因為哈拉卡自稱能正確解釋神在西奈山上賜給摩西的東西，無論那個解釋有多麼異想天開。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "英文多次寫作 Mount Si，依摩西領受妥拉的語境譯為西奈山。"
+      ],
+      "timestamp": "12:46–17:29",
+      "en": "Even more, how we moderns take the term law in English has a number of variables in the Bible. However, we should take nearly every instance of the word law as being a religious term. In non-religious usage in the gentile world, the term law is used differently. For instance, quite often the police or the sheriff is called the law or we say that someone is breaking the law and we mean that there is some societal statue statute civil or criminal that a perpetrator is violating. And so we think of it in a legal sense or we can speak of the law as an entire system of rules enforced through various governmental institutions. Thus, it's important that we remember that in the book of Romans, the Hebrew Paul is thinking in Hebrew cultural and Hebrew religious terms, not in Roman gentile cultural terms. So especially when he speaks of someone sinning without the law clearly this helps us understand that Paul means law in the Hebrew religious sense of it. Therefore, without law should better be better translated as without the law because Paul is speaking of the system of rules that govern all Jewish behavior within Jewish culture. And in his letters, Paul usually calls this the law. However, told you you'd need those thinking caps on today. However, as Paul uses the term the law, and often within Hebrew culture as well, the law is not a precise or a technical term. It's a very general term. In much earlier times, Old Testament times, the law strictly meant the law of Moses, the Torah as received at Mount Si. That's all it meant. But in Paul's day, long way removed from that, when the synagogue, not the temple, was the most influential and prevalent religious institution of the Jews, the term the law, had taken on a a more broad meaning. And in general, it more meant Jewish law, Holoca, which was a blend of man-made traditions plus interpretations of the law of Moses, plus what is often called oral law. Oral law is a little different from tradition in that it is said among academic Jews that what was written down in the law of Moses is not all that Moses received up on Mount Si. There were other laws that they call oral laws that God gave to Moses. But for various reasons, Moses chose not to write them down. Rather, they were handed down word of mouth orally oral law. Yet they remained valuable and valid and for Jews equal an inspiration and authority as the written Torah. So for a Jew, the term the law pointed towards this large body of rulings that they lived by that rhetorically the rather rhetoric theoretically really had become its common foundation based upon what God gave to Moses on Mount Si. And this is because Hollica purports to be the proper interpretation of what God gave to Moses on Mount Si, no matter how fanciful that interpretation might be."
+    },
+    {
+      "id": "7",
+      "title": "拿「三位一體」作個比方",
+      "englishTitle": "The Trinity as an illustration",
+      "blocks": [
+        {
+          "id": "r07-7-1",
+          "type": "paragraph",
+          "text": "這也許已經弄得你頭昏腦脹了，可實際上，基督教今天運作的方式幾乎一模一樣，幾百年來一直如此。比方說，基督徒常講三位一體（Trinity）。問起他們這件事，他們就說，「噢，聖經裡有啊。」我要告訴你一件新鮮事，沒有。"
+        },
+        {
+          "id": "r07-7-2",
+          "type": "paragraph",
+          "text": "「三位一體」這個詞在聖經裡一次也沒出現過，舊約新約都沒有。其實，「三位一體」是人給羅馬教會一項人定的教義所起的名字，這項教義似乎是在公元三世紀左右出現的。教會這項三位一體的教義，主要源自早期一些教會權威人士對《馬太福音》28:19 這段經文的解釋。《馬太福音》28:19。"
+        },
+        {
+          "id": "r07-7-3",
+          "type": "quote",
+          "text": "所以，你們要去，使萬國的人作 talmidim，作門徒，把他們浸入父、子、聖靈的實際裡。"
+        },
+        {
+          "id": "r07-7-4",
+          "type": "paragraph",
+          "text": "三位一體的教義就是這麼來的。「三位一體」這個詞在聖經裡從未出現過。"
+        },
+        {
+          "id": "r07-7-5",
+          "type": "paragraph",
+          "text": "你大概想得到，也許你還不知道，基督教內根本沒有一套人人都接受的三位一體教義。畢竟，這是人定的教義，並非聖經裡直接寫下來的一段話。幾乎每個有點規模的宗派都有自己的版本。有些宗派根本不相信「三神合一」這套神學。"
+        },
+        {
+          "id": "r07-7-6",
+          "type": "paragraph",
+          "text": "可重點在於，那些說它成立的人會說，「噢，聖經裡有啊。」實際上，三位一體的教義只不過是某些教會權威人士對一段經文所作的一種特定解釋。可是，在基督徒平常的言談和思想裡，聖經和三位一體的教義基本上是一回事，分量相同，權威也一樣。"
+        },
+        {
+          "id": "r07-7-7",
+          "type": "paragraph",
+          "text": "猶太教使用 the law 這個詞時，情形就是這樣。據說構成律法的內容，有一部分的確是一字一句直接取自聖經，取自摩西律法、妥拉。可到了保羅的時代，猶太社會所規定、所遵行的，大多是人定的傳統，也就是哈拉卡，說摩西律法是甚麼意思，或讓他們相信事情就是那樣。"
+        },
+        {
+          "id": "r07-7-8",
+          "type": "paragraph",
+          "text": "總之，重點是，在新約時代，像《羅馬書》2:12 這裡，the law 往往有相當寬泛、籠統的意思。用這個詞，並無意從學術上或技術上，把摩西律法跟後來發展起來的種種人定的猶太傳統區分開來，尤其是從被擄到巴比倫（Babylon）以來發展的傳統。大家認為這一切同樣有效，性質相同，最重要的是，具有同等的神聖權威。我再說，基督教會對教義和聖經的處理也非常相似。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "原稿 talmadem 按「門徒」譯作 תַּלְמִידִים（talmidim）。「三神合一」照錄原稿 three gods and one 的措辭，這一段是課堂類比。"
+      ],
+      "timestamp": "17:29–21:21",
+      "en": "Now, while this might have your head spinning, in effect, it is almost exactly how Christianity works today and has for centuries. For instance, Christians often speak of the Trinity. And when asked about this say, \"Well, it's in the Bible.\" I have news for you. It's not. The word Trinity never appears in the Bible, Old Testament or New Testament. Rather, the word trinity is is actually the name given to a man-made Roman church doctrine that seems to have come about around the 3rd century AD. This church doctrine of the trinity arose mainly as an interpretation by some early church authorities concerning this particular passage in Matthew 28:19. Matthew 28:19. Therefore, go and make people from all nations into talmadem into disciples, immersing them into the reality of the father and the son and the holy spirit. That's where the doctrine of the trinity came from. The word trinity never appears in the bible. Now, as you might imagine, maybe you don't know this, there is no such thing as a single universally accepted doctrine of the Trinity within Christianity. Since indeed, it's a man-made doctrine. It's not a direct passage from Holy Scripture. Nearly every denomination of any size has its own version of it. And some denominations don't believe in the three gods and one theology at all. But the point is that those who do say that it's valid say, \"Oh, it's in the Bible.\" In reality, however, the doctrine of the Trinity is only an particular interpretation of a Bible passage made by certain church authorities. But in common Christian speech and thinking, holy scripture and the doctrine of the trinity are essentially the same things carrying the same weight and same authority. That's how it worked in Judaism when the term the law was used. Some of what was said to comprise the law was indeed taken word for word directly from holy scripture, the law of Moses, the Torah. But most of the time by Paul's day, what was ordained and followed by Jewish society was what man-made tradition Hollica said that the law of Moses meant or it led them to believe was the case. In any case, the point is that often in the New Testament era, like here in Romans 2:12, the term the law had a rather broad general sense to it that didn't intend to make any scholarly or technical differentiation between the law of Moses and all the various man-made Jewish traditions that had developed, especially since the Babylonian exile. It was all considered as equally valid and of the same substance and most importantly of the same level of divine authority. Again, it works very similarly in the Christian church as regards doctrines and scripture."
+    },
+    {
+      "id": "8",
+      "title": "律法、身分與神的忿怒",
+      "englishTitle": "The law, identity and God’s wrath",
+      "blocks": [
+        {
+          "id": "r07-8-1",
+          "type": "paragraph",
+          "text": "說回《羅馬書》第二章這裡的用法。我們得設法掌握一點，對猶太人來說，律法遠超過一套要遵守的宗教裁決。它描述了一整套生活方式，也把這套生活方式灌輸給人。界定猶太人身分的就是律法。把猶太人跟外邦人分開的，就是遵行律法。"
+        },
+        {
+          "id": "r07-8-2",
+          "type": "paragraph",
+          "text": "所以，在猶太人看來，一個過日子沒有這套律法的人，就表示他不是猶太人，是外邦人。哪有猶太人生活中沒有這套律法的？真有這樣的人，人家就不會把他當猶太人了。"
+        },
+        {
+          "id": "r07-8-3",
+          "type": "paragraph",
+          "text": "有意思的是，保羅說，一個從小在沒有這套律法的環境下長大的人，也就是外邦人，跟一個在凡事圍繞律法運轉的社會裡長大的猶太人，同樣可能得罪神而滅亡。這裡說的是廣義的律法，超過摩西律法的範圍。即便如此，這個猶太人若不遵行那套律法，還是會得罪神。"
+        },
+        {
+          "id": "r07-8-4",
+          "type": "paragraph",
+          "text": "所以保羅明明白白地說，光憑你是猶太人，不能免受神的忿怒。用基督徒的行話來說，光是作猶太人，救不了你。尤其當你違背律法的時候，那可是你緊抓不放、主要靠它把你和外邦人區別開來，甚至叫你高過外邦人的東西啊！"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "21:21–23:19",
+      "en": "Well, as used here in Romans chapter 2, what we must try to grasp is that the law was more than a set of religious rulings for Jews to follow. It described and it instilled an entire way of life. The law is what defined Jewish identity. Following the law was what separated Jews from Gentiles. So to a Jew, a person who lived without the law indicated a non-Jew, a Gentile. There was no such thing as a Jew who lived without the law or that person wouldn't be considered a Jew. Interestingly, Paul says that a person who was raised without the law, a gentile, was as liable to offend God and perish as the Jewish person who was raised in a society that revolved around the law. Now the law in its broad sense more than only the law of Moses but nonetheless this Jew could offend God by not obeying that law. So what Paul is plainly saying is that simply being a Jew does not immunize you from God's wrath. in Christian ease. Simply being a Jew doesn't save you. And especially so if you break the law that is the main thing that you cling to as to what separates you, even elevates you from Gentiles."
+    },
+    {
+      "id": "9",
+      "title": "人在哪裡聽律法？",
+      "englishTitle": "Where did people hear the law?",
+      "blocks": [
+        {
+          "id": "r07-9-1",
+          "type": "paragraph",
+          "text": "接著在第十三節，保羅說了一句當時的猶太人聽了真會不好受的話。他說，作個聽律法的人，並不能叫這個聽的人，這個聽律法的猶太人，在神面前成為義人。哎呀，這可要惹惱他們了！有義的，倒是那些遵行律法的猶太人。"
+        },
+        {
+          "id": "r07-9-2",
+          "type": "paragraph",
+          "text": "這裡有幾點要留意。你看，他說的是「聽」的人，沒說「讀」律法的人。保羅的時代，人上哪兒聽律法呢？答案也許讓你意外。不是上聖殿，是上會堂。就在會堂裡。傳統靠口頭教導，因為當時還沒有寫下來。"
+        },
+        {
+          "id": "r07-9-3",
+          "type": "paragraph",
+          "text": "至於聖經，早已譯成希臘文，普通散居各地的猶太人比以往任何時候都容易接觸到。可是大多數猶太人手裡還是沒有一本聖經。那可貴了。所以猶太人幾乎無一例外，都是聽律法、聽傳統、聽聖經的人。可他們是在會堂裡聽法利賽人親口講，並非在聖殿裡聽祭司講。"
+        },
+        {
+          "id": "r07-9-4",
+          "type": "paragraph",
+          "text": "問題是，在保羅的時代，猶太社會普遍相信，作猶太人就自動在神面前為義。當時一個猶太人經歷甚麼「得救」，都是指人身從困境裡獲救。比方說，脫離羅馬（Rome）的佔領和壓迫。"
+        },
+        {
+          "id": "r07-9-5",
+          "type": "paragraph",
+          "text": "基督教所理解、保羅所傳講的那種救恩，指的是屬靈層面的事。也就是說，我們得救，意思是主把永生賜給我們的靈魂。正因為這樣，保羅才要向羅馬城這些猶太人解釋，單憑猶太人的身分，保不了他們免受神的忿怒。這個想法會使猶太社群裡大多數人極為不安，連一些猶太信徒也包括在內。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "23:19–26:14",
+      "en": "Then in verse 13, Paul says something that would really have bothered the Jews of his day. He says that being one who hears the law doesn't make the hearer, a Jewish hearer, righteous before God. Oh, that would have upset them. Rather, it is those Jews who do the law who are righteous. Now, here are a couple of things to notice. Notice how it is not those who read the law, but rather those who hear. Where did one hear the law in Paul's day? You might be surprised at the answer. It wasn't at the temple. It was in the synagogue. in the synagogue and traditions were taught orally because they hadn't been written down yet. And holy scripture, since it had long ago been translated into Greek, was more accessible to the average daspora Jew than it had ever been. But still, most Jews didn't possess a Bible. That was expensive. So indeed nearly universally Jews were hearers of the law of traditions and scripture. But they heard it in the synagogue from the mouths of Pharisees not at the temple from the priests. The only thing is that in Paul's day, the Jewish societal belief was that being Jewish automatically made you righteous before God. Any kind of salvation experience for a Jew in his day had to do with being physically saved from a bad circumstance. for instance, from being occupied and oppressed by Rome. The kind of salvation that Christianity envisions and that Paul preaches is meant in the spiritual sense. That is, we are saved in the sense of our souls being given eternal life by the Lord. This is the reason that Paul is explaining to these Jews of the city of Rome that merely being Jewish does not keep them safe from God's wrath. And this thought would have severely agitated most of the Jewish community, including some of the Jewish believers."
+    },
+    {
+      "id": "10",
+      "title": "「行律法的必稱義」帶來的難題",
+      "englishTitle": "The doers of the law shall be justified",
+      "blocks": [
+        {
+          "id": "r07-10-1",
+          "type": "paragraph",
+          "text": "所以，保羅說，神判定為義的是遵行律法的人。令人意外的是，這一群……應該說，這話也適用於沒有這套律法的那群人，外邦人。《羅馬書》2:14。"
+        },
+        {
+          "id": "r07-10-2",
+          "type": "quote",
+          "text": "因為沒有律法的外邦人，若順著本性行出律法裡所規定的事，他們雖然沒有律法，自己對自己就是律法。"
+        },
+        {
+          "id": "r07-10-3",
+          "type": "paragraph",
+          "text": "不用說，第十三、十四節看來很難理解，也會叫猶太社群惱火到極點。可是下面這一點，卻在基督徒當中引起極大的不安。看《英王欽定本》最清楚。第十三節，欽定本這樣寫。"
+        },
+        {
+          "id": "r07-10-4",
+          "type": "quote",
+          "text": "因為在神面前為義的（just），不是聽律法的人，行律法的人必稱義（shall be justified）。"
+        },
+        {
+          "id": "r07-10-5",
+          "type": "paragraph",
+          "text": "哎呀！你聽見了嗎？行律法的人必稱義！"
+        },
+        {
+          "id": "r07-10-6",
+          "type": "paragraph",
+          "text": "我們停一下，先給一個詞下定義。用基督教的話來說，justified（稱義）就是因信基督而在神面前成為義。從路德（Luther）開始，現代基督教強調，既然稱義（justification）單單靠信心，行為（works），換句話說，實際動手做甚麼事，就不可能在其中起作用。"
+        },
+        {
+          "id": "r07-10-7",
+          "type": "paragraph",
+          "text": "那在這裡怎麼講得通呢？保羅明明說，必稱義的是行律法的人。各位，這可真是個大難題。因為我們若停在這裡，不再往下讀，你得明白，保羅剛才的話照字面說，就是一個人若行律法，那就成了他在神面前稱義的根據。"
+        },
+        {
+          "id": "r07-10-8",
+          "type": "paragraph",
+          "text": "那麼保羅的意思是，人可以靠行律法稱義，也可以靠信基督稱義嗎？得救果真有甲、乙兩個選項嗎？還是像有些人下的結論，猶太人靠行律法稱義，外邦人靠信基督稱義？那麼基督果然跟猶太人沒關係，祂只為外邦人而來？我說過這是個棘手的難題吧！"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "26:14–29:29",
+      "en": "So says Paul, it is the doers of the law who are judged righteous by God. And surprisingly, this group rather this applies to the group that does not have the law as well, Gentiles. Romans 2:14, \"For when the Gentiles, which have not the law, do by nature the things contained in the law, these then not having the law, are a law unto themselves.\" Needless to say, verses 13 and 14 seemed very difficult to understand and would have upset the Jewish community to no end. But now here's something that causes great consternation within the Christian community. It is best seen in the King James version. In verse 13, we read this in the King James. For not the hearers of the law are just before God, but the doers of the law shall be justified. Oh my. Did you hear that? The doers of the law shall be justified. Let's pause to define a term. In Christian parliament, the word justified means to be made righteous before God through faith in Christ. Modern Christianity dating back to Luther emphasized that since justification is through faith alone then it is impossible that works in other words physically doing something can be involved. So how does that operate here? where clearly Paul says it's the doers of the law who shall be justified. Now folks, this is one big sticky wicket. Because if we stop right here and go no further, understand that Paul just literally said that if one does the law, that will be their justification before God. So, does Paul mean that one can either be justified by doing the law or justified by faith in Christ? That there indeed is an option A and an option B for salvation? Or has some of as some have decided, Jews are justified by doing the law. Gentiles are justified by faith in Christ. So indeed, Christ is not for the Jews. He's only for Gentiles. Told you it was a sticky wicket."
+    },
+    {
+      "id": "11",
+      "title": "just、justified 和 righteous",
+      "englishTitle": "Just, justified and righteous",
+      "blocks": [
+        {
+          "id": "r07-11-1",
+          "type": "paragraph",
+          "text": "你看，這節經文的問題，一部分出在從希臘文譯成英文，還有基督教釋經家執意要把 justification（稱義）這個詞放進來，而我看這裡未必要用它。說到底，righteous（義的）和 justification（稱義）這兩個英文字都出自同一個希臘字，他們卻想讓兩個字表示兩件不同的事，好得出他們事先定好的神學結論。"
+        },
+        {
+          "id": "r07-11-2",
+          "type": "paragraph",
+          "text": "現在讓我陪你們走出這個實實在在的困境。第十三節用的希臘字，實情是這樣。這一節說，單單聽律法的人在神面前不算為義（just），只有行律法的人必稱義（justified）。這兩個字的字根完全相同，形式略有不同。在我們讀的這段經文裡，兩次用的意思其實都是 righteous（義的），不是 justified（稱義）。"
+        },
+        {
+          "id": "r07-11-3",
+          "type": "paragraph",
+          "text": "還記得我們先前有一堂《羅馬書》的課談過，希臘文裡「義」通常用的字根是 dikai-。第十三節這裡，不論說聽律法的人不被神算為義，還是說那些因行律法而稱義的人，用的都是這個字根。也就是說，英文譯者習慣選用 just 和 justified，沒有用更標準、更正確的 righteous。"
+        },
+        {
+          "id": "r07-11-4",
+          "type": "paragraph",
+          "text": "你看，聖經註釋家為了想辦法從這個難題裡脫身，真是費盡心思，在文字上大耍花樣。一方面，我們基督徒宣告，只有信耶穌才能稱義。另一方面，保羅卻直截了當地說，你們才讀過，行律法的人必稱義。各位，這可是《羅馬書》啊！這不是舊約。所有英文譯本裡都看得到，所以這當然不是個差錯。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "原稿的 parliament 按語境理解為 parlance。do、dicky you、dick 等疑為希臘語聽寫失真，譯文統一以共同詞幹 dikai- 表示。羅 2:13 兩處分別為形容詞 δίκαιοι（dikaioi）和動詞 δικαιωθήσονται（dikaiōthēsontai）。詞義判斷照課堂說法保留。"
+      ],
+      "timestamp": "29:29–32:16",
+      "en": "See, part of the problem with this verse comes with the translation from the Greek to the English and a determination by Christian commentators to insert the word justification where I don't think it necessarily belongs. Essentially, they try to make two English words, righteous and justification, that both come from the same Greek word to mean two different things in order to wind up with a theological result that they have predetermined. Now let me help you through this very real dilemma. The reality is that the Greek words used in verse 13. For when this verse says that merely hearers of the law will not be just before God, but only the doers of the law shall be justified. They are the exact same root word in slightly different forms and both time they are used in our passage they actually mean righteous not justified. Now recall from an earlier lesson in Romans that the standard root word for righteousness in Greek is do. And when it is used here in verse 13, dicky you is applied to both the hearer of the law not being deemed by God as just and to those who are justified by doing the law. That is English translators customarily choose to use the words just and justified instead of using the more standard correct word righteous. See, this is the result of lots of literary gymnastics by Bible commentators to try and figure out how to wiggle out of this problem that on the one hand, Christians proclaim we can only be justified by faith in Jesus. But on the other hand, we have Paul saying bluntly, you just read it that the doers of the law shall be justified. Folks, this is Romans. This is not the Old Testament. And we find this in all English versions. So, it's certainly not an error."
+    },
+    {
+      "id": "12",
+      "title": "桑德斯把「義」當動詞用",
+      "englishTitle": "Sanders turns “righteous” into a verb",
+      "blocks": [
+        {
+          "id": "r07-12-1",
+          "type": "paragraph",
+          "text": "E. P. 桑德斯（E. P. Sanders）處理這道難題的辦法極有創意。他說，首先要換掉 justified 這個字。在教會裡用這個字，它是個基督教特有的術語，意思是因基督的緣故而成為義。我們得把 justified 換成 righteoused。聽見了嗎？換成 righteoused。"
+        },
+        {
+          "id": "r07-12-2",
+          "type": "paragraph",
+          "text": "我知道，聽起來很怪。桑德斯在 righteous 這個名詞末尾加上 -ed，把它變成動詞 righteoused。英文詞彙裡其實沒有這個字。可是，第十三節用的希臘字無非是 dikai- 的不同形式，它明明就是「義」的意思，隨便翻哪本希臘文字典都會這麼告訴你。那麼，用我們剛造出的英文字 righteoused，對我們理解經文就有幫助得多，也合適得多，何必只為了賦予它一種鮮明的基督教意味，就硬把 justified 塞進來呢？"
+        },
+        {
+          "id": "r07-12-3",
+          "type": "paragraph",
+          "text": "你看，造出 righteoused 這個字來用，妙就妙在它既不特別帶著基督教的背景，也不特別帶著猶太教的背景。用了這個字，我們就懂得保羅真正想傳達的意思。要叫一個人真正成為義，唯有神親自在那人身上施行祂神聖的作為，才能成就這件事。"
+        },
+        {
+          "id": "r07-12-4",
+          "type": "paragraph",
+          "text": "神從天上伸下手來，把那個人「義」了。你得救的時候，神從天上伸下手來，嘿，轉眼就把你「義」了！祂做的就是這件事。祂把你「義」了。神憑著祂獨有的大能，憑著祂自己主權的決定，把一個原本不義的人變成了如今在祂眼中為義的人。祂把他「義」了。祂把她「義」了。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕反覆寫作 righteous。依課堂明說的加 -ed，將造字呈作 righteoused，中文仿作「把人義了」。原稿稱 righteous 為名詞，照譯保留，通常英語用法為形容詞。"
+      ],
+      "timestamp": "32:16–34:51",
+      "en": "Now, EP Sanders dealt with this con conundrum in a wonderfully creative way. He says that we first need to replace the word justified which is a uniquely Christian term when used within the church and that it means to be made righteous on account of Christ. We need to replace that word justified with the word righteous. You hear that? With the word righteous. Now I know that sounds strange. Sanders is adding an ed to the end of the noun righteous to make it into the verb righteous, a word that doesn't actually exist in the English vocabulary. But since the Greek words used in verse 13 are just variations of dick which clearly means righteous any Greek lexicon will tell you that then it's much more helpful and appropriate to our understanding to use our newly minted English word righteous than sticking the word justified in here. just because we want to give it a distinctively Christian connotation. You see, the beauty of inventing and using the word righteous is that it doesn't carry a particularly Christian or particularly Jewish context with it. By using the word righteous, then we understand the true meaning of what Paul's trying to communicate, which is to say that a person is made truly righteous only by God himself taking a divine action upon that person to bring it about. God reaches down from heaven and he righteous that person when you were saved. God reached down from heaven and he presto righteous you. That's what he did. He righteous you. God through his own unique power through his own sovereign decision changed a person who was not righteous into a person who's now righteous in his sight. He righteous him. He righteous her."
+    },
+    {
+      "id": "13",
+      "title": "保羅說「行律法」是甚麼意思？",
+      "englishTitle": "What does Paul mean by doing the law?",
+      "blocks": [
+        {
+          "id": "r07-13-1",
+          "type": "paragraph",
+          "text": "可是現在還有另一道難題要處理。那麼，一個人果真可以靠行律法成為義，也可以靠信那位猶太人的彌賽亞成為義嗎？要解開這個結，就得明白照保羅的說法，「行律法」這句話是甚麼意思。"
+        },
+        {
+          "id": "r07-13-2",
+          "type": "paragraph",
+          "text": "保羅在第二章第九、第十節說，"
+        },
+        {
+          "id": "r07-13-3",
+          "type": "quote",
+          "text": "是的，祂必把苦難和痛苦報應給每一個作惡的人，先是猶太人，然後是外邦人。可是，榮耀、尊貴和 shalom，平安，要歸給每一個不斷行善的人，先是猶太人，也歸給外邦人。因為神不偏待人。"
+        },
+        {
+          "id": "r07-13-4",
+          "type": "paragraph",
+          "text": "那麼，作惡的人得到甚麼回報？苦難。行善得到甚麼回報？榮耀、尊貴和平安。經文就是這麼說的。這樣我們就發現，行善的人所得的結果，跟行律法的人一樣。"
+        },
+        {
+          "id": "r07-13-5",
+          "type": "paragraph",
+          "text": "所以保羅才能說，行善卻沒有這套律法的外邦人，跟擁有這套律法又遵行它的猶太人一樣。外邦人和猶太人，實質上雙方都在行律法。因為對保羅來說，行律法就是出於信心而順服神。我再說一遍，照保羅的說法，行律法就是出於信心而順服神。"
+        },
+        {
+          "id": "r07-13-6",
+          "type": "paragraph",
+          "text": "這對我們有甚麼意義呢？請你們把全部注意力集中在這一點上。你若領會了，許多問題就有答案了。保羅的意思是，一個人若盼望神稱他為義，把他「義」了，他必須達到的標準，就完整地體現在律法，就是摩西律法、妥拉裡。"
+        },
+        {
+          "id": "r07-13-7",
+          "type": "paragraph",
+          "text": "我這樣說，並不是說律法本身能使我們成為義。我的意思是，保羅的用意不在……呃，保羅的用意不在說明一個人怎樣才蒙神稱義，怎樣才能成為義。他只是要說明稱義的標準究竟是甚麼。律法把這個標準列了出來，讓我們看見在神眼中甚麼是善、是對的，甚麼不是。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "Shalom（שָׁלוֹם）即平安。口述報讀第 9、10 節，引文末句「神不偏待人」延至第 11 節。"
+      ],
+      "timestamp": "34:51–38:17",
+      "en": "But now we have the other dilemma to deal with. Is it true then that one can either do the law in order to be made righteous or one can have faith in the Jewish Messiah to be made righteous? The means to untangle this is to understand what the phrase doing the law means according to Paul. Paul says in verses 9 and 10 of chapter 2, \"Yes, he will pay back misery and anguish to every human being who does evil, to the Jew first, then to the Gentile. But glory and honor and shalom, peace, to everyone who keeps doing what is good to the Jew first and to the Gentile, for God does not show favoritism.\" So the reward for those who do evil is what? Misery. The reward for doing good is what? Glory, honor, and shalom. That's what it says. Thus, we find that the results for those who do what is good is the same as for those who do the law. And this is why Paul is able to say that Gentiles who do what is good but don't have the law are the same as Jews who have the law and they do the law. Both Gentiles and Jews are essentially doing the law. Because to Paul doing the law is a faithoriented obedience to God. Let me say that again. Doing the law according to Paul is a faithoriented obedience to God. So what does that mean for us? I want you to focus all your attention on this please because if you can apprehend this it's going to answer many questions for you. It means that Paul is saying that it is the law, the law of Moses, the Torah, that in its entirety, it embodies the standard that must be met if a person hopes to be justified, righteous by God. But by this I do not mean that the law itself makes us righteous. Rather, I mean that Paul's purpose is not to uh Paul's purpose is not to show how a person how a person can can be justified by God, how a person can be righteous, but rather simply what the standard for justification is. And the standard is it set forth in the law by showing us what is good and right in God's eyes and what is not."
+    },
+    {
+      "id": "14",
+      "title": "撐竿跳的十七英尺門檻",
+      "englishTitle": "The seventeen-foot qualifying height",
+      "blocks": [
+        {
+          "id": "r07-14-1",
+          "type": "paragraph",
+          "text": "我舉個例子說明我的意思。現在是奧運選拔賽。你是撐竿跳明星。可是照規則，可不是誰在選拔賽跳得最高，誰就能去參加奧運。奧委會已經定下一個高度作為標準，任何撐竿跳選手都必須跳到或超過這個高度，才有資格參加奧運。"
+        },
+        {
+          "id": "r07-14-2",
+          "type": "paragraph",
+          "text": "假如標準高度是十七英尺，選拔賽現場最出色的撐竿跳選手卻只能跳過十六英尺十一英寸，那誰都去不成，因為沒人達標。"
+        },
+        {
+          "id": "r07-14-3",
+          "type": "paragraph",
+          "text": "還有呢，你看，奧委會並不告訴你要怎樣才能讓自己達到那個標準。他們所做的，只是定下必須跳過的高度。他們定了標準，就這樣。可是，不論你打算怎麼達標，他們也定了一些規則，劃出你不能越過的界線。"
+        },
+        {
+          "id": "r07-14-4",
+          "type": "paragraph",
+          "text": "保羅說，律法列出的就是那個標準，十七英尺。神……律法列出了在神面前為義的標準。你怎樣才能達到那標準，你要怎樣到得了那裡，那是另一個問題。"
+        },
+        {
+          "id": "r07-14-5",
+          "type": "paragraph",
+          "text": "可是，無論猶太人還是外邦人，無論你有摩西律法作道德指引，還是你唯一的道德指引就只有全人類都有的自然律（natural law），為義的標準都是一樣的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "原稿 pole vter、pole valter 按項目譯為撐竿跳選手。高度「1611」依前後英制單位讀作 16 英尺 11 英寸。這是講道中的假設例子。"
+      ],
+      "timestamp": "38:17–40:21",
+      "en": "Let me give you an example what I mean. It's the Olympic trials. You're a star pole vter. But the rules say it isn't simply a matter of whoever vaults the highest at the trials that gets a trip to the to the Olympics. Rather, it is that a particular height has been set by the Olympic Committee as a standard and it must be met or exceeded if any pole valter is going to qualify for the Olympics. If the height standard is 17 ft and the best pole valter present at the trials can only vault 1611, then nobody gets to go because nobody met the standard. But even more, see, the Olympic Committee doesn't tell you how to get yourself to that standard. All they've done is set the standard height that has to be met. They've set the standard. That's it. But they've also set certain rules as boundaries for however you intend to get there. And Paul says that the law lays out that standard 17 ft. God that that the law lays out the standard for being right with God. How you're able to meet that standard, how you going to get there, that's a different issue. But whether Jew or Gentile, whether you have the law of Moses as your moral guide, or you have the natural law that all human human beings have as your only moral guide, the standard for being righteous is the same."
+    },
+    {
+      "id": "15",
+      "title": "沒有律法，怎會知道標準？",
+      "englishTitle": "How can Gentiles know the standard?",
+      "blocks": [
+        {
+          "id": "r07-15-1",
+          "type": "paragraph",
+          "text": "可是，如果律法就是標準，那些沒有這套律法的人，外邦人，怎麼可能連標準是甚麼都知道呢？保羅在第十五節回答了這個問題。《羅馬書》2:15。"
+        },
+        {
+          "id": "r07-15-2",
+          "type": "quote",
+          "text": "因為他們的生活顯出，妥拉所規定的行為已寫在他們心裡。他們的良心也一同作證，因為他們心裡彼此衝突的意念，有時控告他們，有時又為他們辯護。"
+        },
+        {
+          "id": "r07-15-3",
+          "type": "paragraph",
+          "text": "《猶太人全本聖經》把這節經文的整體意思表達得很好，不過我還想讓你們聽聽另一個英文譯本怎麼譯同一節。這個譯本叫 ESV，English Standard Version，《英文標準譯本》。我想這樣做，因為它更貼近希臘文的字面。那裡說，"
+        },
+        {
+          "id": "r07-15-4",
+          "type": "quote",
+          "text": "他們顯明律法的工作寫在他們心上。他們顯明律法的工作寫在他們心上，同時他們的良心也一同作證，他們彼此衝突的意念控告他們，甚至也為他們開脫。"
+        },
+        {
+          "id": "r07-15-5",
+          "type": "paragraph",
+          "text": "這裡有幾點要看清。第一，保羅說，那些外邦人原本就沒有摩西律法作指引，可是他們的生活仍顯明，律法的工作寫在他們心上。對基督徒來說，一件 work（行為）是身體實際做出來的動作。那麼，一個身體做出來的動作，怎能寫在我們心上呢？"
+        },
+        {
+          "id": "r07-15-6",
+          "type": "paragraph",
+          "text": "注意，保羅在這裡談的不是自然律。他談的是摩西律法。他要說的是，有些外邦信徒對摩西律法一無所知，說來奇妙，他們竟自然而然做出律法裡的事。他們自然而然地行律法。他們內心深處有某種天生的道德敏銳度，反映出神的旨意和祂的標準。照說，你會更期待在猶太人身上看到這一點，因為他們有摩西律法作指引。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "40:21–43:00",
+      "en": "But if the law is the standard, then how can people who don't have the law, Gentiles, even know what the standard is? Paul answers that question in verse 15. Romans 2:15. For their lives show that the conduct the Torah dictates is written in their hearts. Their consciences also bear witness to this because for their conflicting thoughts, sometimes accuse them, sometimes defend them. Now, while the complete Jewish Bible captures the overall meaning of this verse very well, I also want you to hear this same verse in a different English version called the ESV, the English Standard Version. And I want to do it because it's a little more literal to the Greek. There it says, \"They show that the work of the law is written on their hearts. They show that the work of the law is written on their hearts while their conscience also bears witness and their conflicting thoughts accuse or even excuse them. A couple things to see here. First of all, Paul says that the lives of those Gentiles who naturally do not have the law of Moses as their guide nonetheless demonstrate that the work of the law is written on their hearts. Now since to a Christian a work is a physical action, how can a physical action be written on our hearts? Note that Paul is not speaking of the natural law in this case. He's speaking about the law of Moses. And the point he's making is there are gentile believers who have no knowledge of the law of Moses and yet ironically they naturally do what's contained in it. They naturally do the law. They have deep within them some natural moral sensitivity that reflects God's will and his standard that one would sooner expect to find in Jews because they have the law of Moses as their guide."
+    },
+    {
+      "id": "16",
+      "title": "寫在心上的是「律法的工作」",
+      "englishTitle": "The work of the law",
+      "blocks": [
+        {
+          "id": "r07-16-1",
+          "type": "paragraph",
+          "text": "第二，再說得精確一點，這節經文並沒有說律法寫在他們心上。它說，"
+        },
+        {
+          "id": "r07-16-2",
+          "type": "quote",
+          "text": "律法的工作寫在他們心上。"
+        },
+        {
+          "id": "r07-16-3",
+          "type": "paragraph",
+          "text": "又是一節叫基督教聖經註釋家大傷腦筋的經文。因為信徒可能做的事，只要稍微像個「行為」（work），他們就起過敏反應。尤其保羅還明說，「律法的工作寫在他們心上。」"
+        },
+        {
+          "id": "r07-16-4",
+          "type": "paragraph",
+          "text": "問題又來了。從希臘文翻成英文，再加上不懂希伯來人的思維方式，這些就成了我們的障礙，會叫我們領會錯了。"
+        },
+        {
+          "id": "r07-16-5",
+          "type": "paragraph",
+          "text": "你看，在這節裡，英文 work，也就是 work of the law 裡的 work，通常用來翻譯希臘字 ergon。譯成 work 未必錯，可我們每次都會把 work 理解成我們的行為、我們的勞苦之類，跟我們出力、我們努力有關。"
+        },
+        {
+          "id": "r07-16-6",
+          "type": "paragraph",
+          "text": "可是 ergon 的意思有點不同，尤其在這個語境裡，更接近某樣東西的本務（business），就是某樣東西理當成就的事。比方說，我們可以說，《美國憲法》（United States Constitution）的工作，就是讓人人都能平等地享有公義。"
+        },
+        {
+          "id": "r07-16-7",
+          "type": "paragraph",
+          "text": "又比方說，管理學有句老話，"
+        },
+        {
+          "id": "r07-16-8",
+          "type": "quote",
+          "text": "做生意的本務就是做生意。做生意的本務就是做生意。（The business of business is business.）"
+        },
+        {
+          "id": "r07-16-9",
+          "type": "paragraph",
+          "text": "換句話說，一家企業不應該陷在其他事情裡，讓別的事分了心，到頭來，這些事對達成企業的宗旨一點幫助也沒有。順帶一提，這種事可常發生。"
+        },
+        {
+          "id": "r07-16-10",
+          "type": "paragraph",
+          "text": "所以，按二十一世紀說英語的習慣，與其用 work，讓我們想到行為等等，對我們來說，更好的譯法是，"
+        },
+        {
+          "id": "r07-16-11",
+          "type": "quote",
+          "text": "他們顯明律法的本務寫在他們心上。（They show that the business of the law is written on their hearts.）"
+        },
+        {
+          "id": "r07-16-12",
+          "type": "paragraph",
+          "text": "換句話說，保羅說，設立律法所要成就的事，律法的本務，律法真正的用意，就寫在這些外邦人的心上。儘管他們手頭沒有白紙黑字寫下來的摩西律法作指引，律法的目的和標準卻已向這些外邦人的心顯明，儘管律法的細節沒有向他們顯明。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "原稿 urggon 按語境寫作 ἔργον（ergon）。「律法的工作」為 τὸ ἔργον τοῦ νόμου（to ergon tou nomou）。business 是課堂提出的英文釋義。這節起始字幕 42:60 在閱讀版換算為 43:00。"
+      ],
+      "timestamp": "43:00–46:03",
+      "en": "But second, and to put a finer point on it, this verse does not say that the law is written on their hearts. It says, \"The work of the law is written on their hearts.\" Here is another verse that gives Christian Bible commentators fits because of this allergic reaction to anything that a believer might do that even closely assembles a work. And this is especially so when Paul says plainly, \"The work of the law is written on their hearts.\" Here's the thing once again. It is the English translation from the Greek and not also not understanding Hebrew thought. This is what gets in our way and can give us a mistake in understanding. See in this verse the English word work, work of the law is what is usually used to translate the Greek word urggon. And while work isn't necessarily incorrect, without fail, we take the word work to mean something like uh our deeds or our labors. It has to do with our exertion, our efforts. But Urggon has a little different sense to it in this particularly in this context. It more leans towards meaning the business of something. what a certain thing is supposed to accomplish. We might say that for example, the work of the United States Constitution is to bring equal justice for all. Or for instance, there's an old management saying that the business of business is business. The business of business is business. In other words, a business shouldn't get all bogged down in other things and get all distracted by other matters that in the end don't contribute to what the purpose of the business is. By the way, that happens a lot. So in the 21st century way that English is spoken rather than use the word work which makes us think of deeds and so on. A better translation for us would be they show that the business of the law is written on their hearts. In other words, Paul says that when what the law was created to accomplish, the business of the law, what the law is truly all about is written on these Gentiles hearts. Even though they don't have the physical written law of Moses to guide them, the purpose and the standard of the law is what is revealed to the hearts of these Gentiles. even though the details of the law are not."
+    },
+    {
+      "id": "17",
+      "title": "聖經所說的「心」",
+      "englishTitle": "Heart and mind",
+      "blocks": [
+        {
+          "id": "r07-17-1",
+          "type": "paragraph",
+          "text": "今天到現在我已經用了許多次「心」（heart）這個詞。可是我要提醒你們，我只照聖經字面使用這個詞的方式來用它。現代人說到心，會用它來比喻情感的所在。聖經說的卻不是這個意思。《聖經意象辭典》（Dictionary of Bible Imagery）談到聖經怎麼用「心」這個字時，這樣說，"
+        },
+        {
+          "id": "r07-17-2",
+          "type": "quote",
+          "text": "今天我們把思想和記憶跟大腦聯繫起來。可在聖經的慣用語裡，思考是心的功能。"
+        },
+        {
+          "id": "r07-17-3",
+          "type": "paragraph",
+          "text": "思考是心的功能。所以聖經裡的「心」指我們的思想。跟我們感覺怎樣無關。用我們現代的詞彙，換掉 heart，更合適的字是 mind（心思）。考慮到今天英語裡 heart 和 mind 各是甚麼意思，再對照古代 heart 是甚麼意思，每次在聖經裡看到 heart，我們都得把 mind 這個字放進去。"
+        },
+        {
+          "id": "r07-17-4",
+          "type": "paragraph",
+          "text": "從聖經來說，心跟憑情緒行事無關，也跟感受無關。按聖經的用法，心關乎思考、記憶、盤算，關乎作決定，關乎道德判斷。"
+        },
+        {
+          "id": "r07-17-5",
+          "type": "paragraph",
+          "text": "所以這裡談的，並非某種虛無縹緲的活動，或某種無從解釋的情緒衝動，叫一個外邦人追究不出我們為甚麼會作某些道德選擇。保羅說的是，律法的標準已寫進人裡面負責思考、運用理性的部分，也就是我們的心思。這就解釋了他為甚麼會作出那些良善的道德選擇。把標準放在那裡的是神。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "46:03–48:19",
+      "en": "Now, I've used the term heart many times now today. But I want to remind you, I'm only using it the way the Bible literally uses it. But while in modern times we speak of the heart metaphorically as the seat of our emotions, that's not what the Bible means. The dictionary of Bible imagery says this about the use of the word heart in the Bible. We associate thought and memory with the brain today. But in the idiom of the Bible, thinking was a function of the heart. Thinking was the function of the heart. So heart in the Bible refers to our thoughts. It's not about how we feel. The better word for our modern vocabulary instead of heart is mind. Every time we see the word heart in the Bible, we need to insert the word mind according to what the words heart and mind mean in English today versus what the word heart meant in ancient times. Biblically, the heart is not about acting emotionally. It's not about feelings. Biblically, heart is about thinking, remembering, calculating. It's about making decisions. It's about moral judgments. So what is not being talked about is some kind of ethereal activity or or unexplained emotional impulse that a gentile can't trace as to why we make certain moral choices. Rather, it is that Paul says that the standard of the law has been written to the thinking and rational part of a human being, our mind. And that's why the he is making the good moral choices that he is. And it's God who put it there."
+    },
+    {
+      "id": "18",
+      "title": "保羅在為甚麼鋪路？",
+      "englishTitle": "Jews and Gentiles on equal footing",
+      "blocks": [
+        {
+          "id": "r07-18-1",
+          "type": "paragraph",
+          "text": "我要停一下，指出這一點。保羅講這一切，是要引到後面一件事上。這只是在為他要說的話作準備。保羅只是有條有理地為自己的論證打下這個基礎。"
+        },
+        {
+          "id": "r07-18-2",
+          "type": "paragraph",
+          "text": "他所做的，首先是把猶太人和外邦人放在平等的地位，說明猶太人的特權還沒大到憑著猶太人傳承的身分，到了審判日，竟能以某種方式免受神的忿怒。同樣，外邦人也不會只因為不是猶太人，就自動成了惡人。他們對摩西律法一無所知，也不等於到了審判日就自動被判要承受神的忿怒。"
+        },
+        {
+          "id": "r07-18-3",
+          "type": "paragraph",
+          "text": "最後，講完這些要點，他宣告自己所說的合乎福……合乎基督的福音。"
+        },
+        {
+          "id": "r07-18-4",
+          "type": "paragraph",
+          "text": "現在，這堂課裡我要最後一次提醒你們，他寫的這整封信，這卷《羅馬書》，是寫給信徒的。不是寫給所有羅馬人，也不是泛泛寫給全人類，是給信徒的。他在跟信徒談信主的猶太人和信主的外邦人。不過，他對每一群人說話，都是從他們各自的社會背景說起。"
+        },
+        {
+          "id": "r07-18-5",
+          "type": "paragraph",
+          "text": "對外邦人，講自然律、講行善。對猶太人，講摩西律法、講遵行律法。這些都是他們聽得懂的話。可是到頭來他說，這兩樣其實是一回事。也就是說，行律法實際上就是基於信心和信靠而順服神。無論外邦人或猶太人，要在審判時免受神的忿怒，都必須在這個意義上行律法。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "48:19–50:46",
+      "en": "I want to pause to make this point. Paul is saying all of this in order to lead up to something. It's just a preparation for saying something. Paul is simply laying out this foundation of his case in a good orderly way. And what he's doing is putting Jews and Gentiles first on equal footing and explaining that Jews are not so privileged that their Jewish heritage somehow exempts them from God's wrath on judgment day. Because neither are Gentiles automatically evil simply because they aren't Jews. And because they don't know anything about the law of Moses does not mean that they're automatically condemned to God's wrath at judgment day. And finally after making all these points he declares that what he is saying is according with the go according to the gospel of Christ. Now for the final time in this lesson I'm going to remind you this entire letter he is writing the book of Romans is addressed to believers. Not all Romans not all humans in general it's to believers. He's talking to believers about believing Jews and believing Gentiles, but he addresses each group within their own social context. The natural law and doing good for Gentiles, the law of Moses obeying the law for Jews. That's terms they understand. But then he ends up by saying that both of them amount to the same thing. and that it is that doing the law in reality is obedience to God based on faith and trust and that doing the law in that sense is a necessity for both Gentiles and Jews to avoid God's wrath at the judgment."
+    },
+    {
+      "id": "19",
+      "title": "從第十七節轉向割禮",
+      "englishTitle": "Turning to circumcision",
+      "blocks": [
+        {
+          "id": "r07-19-1",
+          "type": "paragraph",
+          "text": "從第十七節起，他繼續用辯論的方式講下去，接著就把矛頭對準猶太人極其看重的那件事。事實上，保羅所針對的「割禮」（circumcision）這個詞，正是那個時代的猶太人用來稱呼自己的詞。他們稱自己為「受割禮的人」。"
+        },
+        {
+          "id": "r07-19-2",
+          "type": "paragraph",
+          "text": "猶太人會自稱「受割禮的人」（the circumcised），所以外邦人就被叫作「沒受割禮的人」（the uncircumcised）。因此，接下來幾節經文，在外邦人和說英語的人聽來，也許叫人摸不著頭腦，保羅用的卻只是他那時代猶太人日常說的話。"
+        },
+        {
+          "id": "r07-19-3",
+          "type": "paragraph",
+          "text": "下次我們要讀完《羅馬書》第二章，並且開始讀第三章。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "逐字稿 diet tribe 按上下文理解為 diatribe（辯論式論述）。"
+      ],
+      "timestamp": "50:46–51:40",
+      "en": "Beginning in verse 17, he continues his diet tribe and then he takes aim at the thing the Jews value so greatly. In fact, the word itself that Paul takes aim at circumcision is a term that Jews in this era actually called themselves. They called themselves the circumcised. The Jews would call themselves the circumcised and so Gentiles were called the uncircumcised. So as confounding as the next few verses might sound to Gentiles and to English speakers, Paul was doing no more than using the common Jewish vernacular of his day. And so we will finish off Romans chapter 2 and get a start on Romans chapter 3 next time."
+    },
+    {
+      "id": "20",
+      "title": "節目結語",
+      "englishTitle": "Torah Class closing",
+      "blocks": [
+        {
+          "id": "r07-20-1",
+          "type": "paragraph",
+          "text": "想收看更多深入研讀聖經的教學，跟湯姆・布拉德福德（Tom Bradford）一起重新發現神的話，今天就上網或透過串流電視收看 Torah Class，或下載 Torah Class 行動應用程式。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "51:52 是最後一行字幕的起點。"
+      ],
+      "timestamp": "51:40–51:52",
+      "en": "For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Torah Class today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ]
+}
