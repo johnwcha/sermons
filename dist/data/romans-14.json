@@ -1,0 +1,796 @@
+{
+  "id": "romans-14",
+  "title": "羅馬書第十四課｜關於向罪死與受浸的錯誤教導",
+  "englishTitle": "False Doctrine About Dying to Sin and Baptism · Romans 6:1–14",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-14.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 6:1–14",
+  "sourcePrefix": "romans-14/",
+  "translationFile": "source/romans-14/Romans-14-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "羅馬書五章末了的難題",
+      "englishTitle": "The puzzle at the end of Romans 5",
+      "blocks": [
+        {
+          "id": "r14-1-1",
+          "type": "paragraph",
+          "text": "好，羅馬書五章二十節。把聖經拿出來，你們一定用得著。羅馬書五章二十節是這麼說的。"
+        },
+        {
+          "id": "r14-1-2",
+          "type": "quote",
+          "text": "妥拉（Torah）介入，為要使過犯增多。可是罪在哪裡增多，恩典就在那裡增多得更多。"
+        },
+        {
+          "id": "r14-1-3",
+          "type": "paragraph",
+          "text": "說白了，保羅的意思是，賜下摩西律法是要使罪更多。可是罪增加，神的恩典增加得更快。所以神總是走在前頭。這話說得非常大膽，可保羅的用意還不止於此。他要信耶穌（Yeshua）的人把這當作一項基本教義來接受。"
+        },
+        {
+          "id": "r14-1-4",
+          "type": "paragraph",
+          "text": "不過，他用典型的《塔木德》方式提出教義，把自己擬定的規條拿給一個假想的對手看。這樣一來，對方大可從中作出一個極端到荒謬的推論。假如保羅的主張屬實，豈不是剛剛給信徒開了綠燈，叫他們儘管多犯罪嗎？看來我們犯罪越多，神傾倒的恩典就越多。神傾倒的恩典越多，敬拜祂的人歸給祂的榮耀也越多。這樣，信徒豈不就有責任多犯罪，好讓神得到更多頌讚和榮耀嗎？"
+        },
+        {
+          "id": "r14-1-5",
+          "type": "paragraph",
+          "text": "保羅很清楚，羅馬（Rome）的信徒可能把這主張推到極端，跟那假想的對手得出同樣荒謬、荒謬透頂的結論。他得設法補救。羅馬書第六章開頭兩節處理的就是這個問題。順帶一提，他顯然擔心羅馬的信徒本來就很容易誤會他的意思。"
+        },
+        {
+          "id": "r14-1-6",
+          "type": "paragraph",
+          "text": "收信人住在異教和世俗風氣的大本營羅馬。保羅從沒見過這些信徒。他只能猜想他們對福音知道些什麼、又有哪些不知道。他們自己當中立了哪些教義，無論好壞，他都沒有親身了解過。"
+        },
+        {
+          "id": "r14-1-7",
+          "type": "paragraph",
+          "text": "我們翻開現代的聖經，可能覺得前後接不上。怎麼保羅在一章提出教義，卻等到下一章才解釋？之所以有這種感覺，全因我們的聖經後來加了章節標記，他那時可沒有。他寫這封信就跟我們寫信一樣，從頭到尾一氣呵成，沒有分章，也沒有標出小節。聖經到十三世紀才分章。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "本課依英文字幕翻譯。中英文小標為編排所加，末段止於最後一行字幕的起點。口吃及重複音節酌作整理，聲音標記留在英文。agilation 疑為 adulation，按上下文譯作「頌讚」。"
+      ],
+      "timestamp": "00:02–03:48",
+      "en": "Well, Romans chapter 5 verse 20. Have your Bibles out. You're sure to need them. Romans 5 verse 20 said this. And the Torah came into the picture so that the offense would proliferate. But where sin proliferated, grace proliferated even more. In plain English, Paul is saying that the law of Moses was given so that sins would become even greater. But where sin increased, God's grace increased at an even greater amount. So God was always ahead of the curve. This is a very bold assertion, but Paul intends it as more than that. He intends this to be a fundamental doctrine that believers in Yeshua should adopt. However, because he is presenting his doctrines in typical Talmudic style, presenting his proposed regulation to a straw man, in essence, he leaves himself wide open for an assumption by that straw man that is radical to the point of absurdity. And that assumption is that if what Paul is asserting is true, then it follows that believers have just been given the green light to go ahead and sin more. Since apparently the more we sin, the more God pours out his grace. And the more God pours out his grace, the more glory God receives from his worshippers. Therefore, it must be the duty of believers to sin more so that more agilation and glory goes to God. Well, Paul's well aware that a Roman believer could take this assertion to an extreme and draw the same absurd absurd conclusion as the straw man. So, he's got to remedy this. That is what the opening two verses of Romans chapter 6 addresses. And by the way, clearly he is concerned that the Roman believers indeed were predisposed to take what he was saying the wrong way. The receivers of the letter live in the capital of paganism and worldliness, Rome. And Paul has never met these believers. And he can only surmise what they know, what they don't know about the gospel. He has no personal knowledge of what doctrines, good or bad, that they might have established among themselves. It might seem disjointed to us when looking at our modern Bibles that Paul would propose the doctrine in one chapter, then wait until the next chapter to explain himself. But it only seems that way because of the addition of chapter divisions and verse markers that we have that didn't exist in his day. And when he wrote the letter, it was just like we would write a letter, just one long narrative without any divisions or marked subdivisions. The Bible was not divided into chapters until the 13th century."
+    },
+    {
+      "id": "2",
+      "title": "恩典是什麼意思？",
+      "englishTitle": "What does grace mean?",
+      "blocks": [
+        {
+          "id": "r14-2-1",
+          "type": "paragraph",
+          "text": "讀第六章以前，我覺得有必要談談「恩典」（grace）這個詞。希伯來文通常譯成恩典的詞是 hen。英文聖經有時把另一個希伯來詞也譯成恩典，其實不該這樣譯。Ken 的意思是恩惠或恩典，另一個詞的意思是慈愛。"
+        },
+        {
+          "id": "r14-2-2",
+          "type": "paragraph",
+          "text": "希臘文裡，我們的英文新約幾乎一律譯作恩典的那個詞是 carus，carus。所以希臘文 carus 要表達的是希伯來文 ken。不過，希臘文這個詞似乎多少把那兩個希伯來詞的定義合在一起了。因此它可以指恩惠、恩典、仁慈、善意，哪一個都可以。"
+        },
+        {
+          "id": "r14-2-3",
+          "type": "paragraph",
+          "text": "這沒什麼不對。這只是說明希臘文和希伯來文的詞彙並不總能完全一一對應。很多希伯來詞沒有直接對應的希臘詞，反過來也一樣。所以把希伯來詞語或思想譯成希臘文，有時最多只能譯個大概。儘管如此，用 carus 表達保羅所說、也是我們一般所理解的恩典，實在沒什麼好挑剔的。他們真的沒有別的希臘詞可用。"
+        },
+        {
+          "id": "r14-2-4",
+          "type": "paragraph",
+          "text": "不論在聖經裡還是在英語用法裡，恩典的含義都很廣。恩典含有恩惠（favor）的意思。可是你看，基督教又往前走了一步，把恩典定義為「不配得的恩惠」（unmerited favor）。不配得的恩惠。因為英文的 favor 完全可以是應得的，可以是禮尚往來。我幫你一個忙，你也幫我一個忙，好嗎？這種恩惠可以是意料之中的，或者是慣例。它可以只表示贊同或支持，也可以表示偏愛，甚至縱容。"
+        },
+        {
+          "id": "r14-2-5",
+          "type": "paragraph",
+          "text": "我完全接受，按聖經來說，恩典就是不配得的恩惠，前提是我們把它限於神賜恩給人。這才是它的語境。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕在此有缺詞，並交替寫作 hen、Ken、ken 及 carus、chorus。依語義可能指 חֵן（ḥen，恩惠）、חֶסֶד（ḥesed，慈愛）和 χάρις（charis，恩典）。第二個希伯來詞無法由字幕確定。"
+      ],
+      "timestamp": "03:48–07:10",
+      "en": "Now before we read chapter 6, I think it is important that we discuss the word grace. In Hebrew, the word typically translated as grace is hen. Although sometimes the Hebrew worded is translated as grace in English Bibles, but it ought not to be. Ken means favor or grace. More means loving kindness. Now in Greek the word that is almost always translated in our New Testaments into English as grace is carus carus. So the Greek carus is attempting to translate the Hebrew ken. However, the Greek word carus seems to more or less combine the definitions of the Hebrew words and so carus can mean Greek chorus can mean favor, grace, kindness, goodwill, can mean any of those things. There's nothing wrong with that. It just points out that Greek and Hebrew vocabularies don't always have a complete oneto-one relationship. That is there are many Hebrew words that don't have a direct equivalent Greek word and vice versa. So when translating Hebrew words or thoughts into Greek, sometimes the best that can be done is an approximation. Nonetheless, there's no reason to quibble over the choice of the Greek word carus to indicate grace in the way Paul meant it and in the way we all typically think of it. There really is no other Greek word they could have used. However, grace has a very broad meaning in the Bible and in English use. Grace involves the notion of favor. But you see, it's Christianity that has taken that word one step further and made the definition of grace as unmmerited favor. Unmmerited favor. That is because in English favor can indeed be fully merited. It can be a tit fortat reciprocation. I did a favor for you. Do you do a favor for me? Favor can be something that is expected. Favor can be customary. Favor can simply indicate approval or support. It can indicate a preference, even an indulgence. I completely accept the notion that biblically speaking, grace means unmmerited favor so long as we limit it to God bestowing it upon humans. That's the context for it."
+    },
+    {
+      "id": "3",
+      "title": "神究竟為我們做了什麼？",
+      "englishTitle": "What favor did God grant?",
+      "blocks": [
+        {
+          "id": "r14-3-1",
+          "type": "paragraph",
+          "text": "即使如此，接下來還得問自己一個重要的問題。神的恩典究竟有什麼具體內容？換句話說，神給我們恩典，就牽涉到祂為我們做了某件具體的事。譬如，神可以給我一份我急需的工作來向我施恩。祂可以醫好我的重病來向我施恩。祂也可以供應一項事工所缺的經費，向這事工施恩。"
+        },
+        {
+          "id": "r14-3-2",
+          "type": "paragraph",
+          "text": "所以，除非把恩典這個詞和某個具體行動或事件連起來，否則對我們來說，這個詞實際上用不上。這樣說你們明白嗎？讀羅馬書第六章時要留意，保羅提到神的恩典，是用了一種簡略的說法。他說恩典，心裡想的就是神所做的某件特定的事，兩者有直接關係。"
+        },
+        {
+          "id": "r14-3-3",
+          "type": "paragraph",
+          "text": "我換個方式再說一次。單說恩典，只表示神給了一份我們不配得的恩惠。可是什麼恩惠呢？在知道這份恩惠究竟是什麼以前，我們就不知道這次施恩包含了什麼。"
+        },
+        {
+          "id": "r14-3-4",
+          "type": "paragraph",
+          "text": "再舉一個例子，我們就往下講。你從大門走進家裡，對太太說："
+        },
+        {
+          "id": "r14-3-5",
+          "type": "quote",
+          "text": "真好啊！鄰居剛剛幫了我們一個大忙。"
+        },
+        {
+          "id": "r14-3-6",
+          "type": "paragraph",
+          "text": "然後你轉身就走出房間。做太太的，你們頭一個念頭會是什麼？首先，滿頭霧水。你根本不知道他在說什麼。你心想，咦，鄰居到底幫了我們什麼忙？"
+        },
+        {
+          "id": "r14-3-7",
+          "type": "paragraph",
+          "text": "恩惠、恩典，得跟一件指得出來的具體行動連在一起，對我們才有實際用處和意義。所以我們說「我們是靠恩典得救的」，如果沒指出神為救我們具體做了哪一件施恩的事，這話就沒多少實際用處。"
+        },
+        {
+          "id": "r14-3-8",
+          "type": "paragraph",
+          "text": "因此，我們讀羅馬書第六章，保羅一再使用恩典這個詞，carus，他心裡想的是先前已經指明的一個行動。保羅說神為罪人做了什麼來施恩呢？祂使我們成為義人。怎麼使我們成為義人？祂就這麼從天上伸下手來，白白地把我們「義」了。用基督徒的行話來說，祂施恩稱我們為義。"
+        },
+        {
+          "id": "r14-3-9",
+          "type": "paragraph",
+          "text": "讀第六章的過程中，我們會回頭把這點講得更清楚。我們要放慢腳步，仔細走過這一章。保羅提出許多神學上的要點，對我們認識自己的信仰至關重要。所以需要多少時間就花多少時間，盡量從中汲取一切，一邊也要下功夫界定一些用語。"
+        },
+        {
+          "id": "r14-3-10",
+          "type": "paragraph",
+          "text": "請翻到羅馬書第六章。羅馬書第六章。用《猶太人全本聖經》（Complete Jewish Bible）的，請翻到第 1408 頁。1408，羅馬書第六章。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "07:10–11:25",
+      "en": "Even so, we next have to ask ourselves an important question. What is the particular substance [snorts] of God's grace? In other words, when God gives us grace, it involves him doing something in particular for us. So, for instance, God could show me grace by giving me the job I badly needed. He could show me grace by healing me from a serious illness. He could show a ministry grace by supplying a monetary need. So the term grace doesn't have any real applicable meaning for us until we connect it with a specific act or event. That make sense to you? So, as we read Romans 6, be aware that when Paul speaks of God's grace, he means it as a kind of shorthand. When Paul speaks of grace, he means it in direct relation to some particular action that God did that Paul's thinking about. I'm going to say it again this way. Saying grace by itself simply means an unmmerited favor from God. But what favor? Till we know the exact nature of the favor, we don't know what that act of grace involved. One more illustration, we'll move on. You walk into the front door and you say to your wife, \"Isn't that nice? Our neighbor just did us a wonderful favor. And then you turn and walk out of the room, wives, what would be your first thought? Well, first of all, bewildered. You have no idea what he's talking about. So you think, well, well, what favor did our neighbor do? Favor, grace must be connected to a particular identifiable action. for it to have any real application or meaning to us. So when we say we are saved by grace, it has little application until we identify what that particular action of grace that God did to save us. Thus, as we read Romans chapter 6 and Paul repeatedly uses the term grace carus, he has a specific action in mind that he has previously identified. And what is it that Paul says God did for sinners as an act of grace? He made us righteous. And how did he make us righteous? He just simply reached down from heaven and he righteous us as a free gift in Christian ease. He justified us as an act of grace. Now, we're going to come back to this to clarify a bit more as we go along in Romans chapter 6. Now, we're going to walk very slowly and deliberately through chapter 6 as Paul makes numerous theological points that are critical for our understanding of our faith. So, we're going to take as much time as needed to get all we can from it, and we'll work at defining some terms as we do. So, open your Bibles to Romans chapter 6. Romans chapter 6. If you have a complete Jewish Bible, it is page 1408. 1408, Romans chapter 6."
+    },
+    {
+      "id": "4",
+      "title": "朗讀羅馬書第六章",
+      "englishTitle": "Reading Romans 6",
+      "blocks": [
+        {
+          "id": "r14-4-1",
+          "type": "quote",
+          "text": "那麼，我們要說什麼呢？「好啊，讓我們繼續犯罪，好讓恩典更多吧！」萬萬不可！我們向罪死了的人，怎能仍活在罪裡？"
+        },
+        {
+          "id": "r14-4-2",
+          "type": "quote",
+          "text": "難道你們不知道，我們這些受浸歸入彌賽亞耶穌的人，都受浸歸入了祂的死嗎？我們藉著受浸歸入祂的死，與祂一同埋葬，好叫我們也能過新的生活，正如彌賽亞藉著父的榮耀從死人中復活一樣。我們若在這樣的死裡與祂聯合，也必在這樣的復活裡與祂聯合。"
+        },
+        {
+          "id": "r14-4-3",
+          "type": "quote",
+          "text": "我們知道，我們的舊人已經和祂一同在刑柱上被處死，好使我們種種犯罪的傾向整個被摧毀，使我們不再受罪奴役。因為死了的人已經脫離罪責。我們既然與彌賽亞同死，就信我們也必與祂同活。"
+        },
+        {
+          "id": "r14-4-4",
+          "type": "quote",
+          "text": "我們知道，彌賽亞已從死人中復活，永遠不再死。死亡對祂再沒有權柄。祂的死是獨一無二的事，無須重複。至於祂的生命，祂一直為神活著。你們也要這樣看自己，向罪已經死了，卻因與彌賽亞耶穌聯合而為神活著。"
+        },
+        {
+          "id": "r14-4-5",
+          "type": "quote",
+          "text": "所以，不要讓罪在你們必死的身體裡作王，叫你們順從罪的慾望。也不要把自己任何一部分獻給罪，作邪惡的工具。相反，要像從死人中活過來的人，把自己獻給神，把身體各部分獻給神，作義的工具。罪必不能轄制你們，因為你們不在律法主義之下，而在恩典之下。"
+        },
+        {
+          "id": "r14-4-6",
+          "type": "quote",
+          "text": "那麼，我們該得出什麼結論？「既然我們不在律法主義之下，而在恩典之下，就繼續犯罪吧！」萬萬不可！難道你們不知道，你們把自己獻給誰作順命的奴僕，順從誰，就是誰的奴僕嗎？或作罪的奴僕，走向死亡，或作順服的奴僕，得以成為義人。"
+        },
+        {
+          "id": "r14-4-7",
+          "type": "quote",
+          "text": "蒙神的恩典，你們這些從前作罪奴僕的人，從心裡順從了你們所接觸的那套教導。你們從罪中得了釋放，就成了義的奴僕。因為你們的人性如此軟弱，我用通俗的話來說。你們從前怎樣把身體各部分獻給污穢和不法作奴僕，以致越發不法，如今也要照樣把身體各部分獻給義作奴僕，以致成聖，分別出來歸給神。"
+        },
+        {
+          "id": "r14-4-8",
+          "type": "quote",
+          "text": "你們作罪的奴僕時，相對於義，你們是自由的。可是你們現在引以為恥的那些事，當時給你們帶來了什麼好處？那些事的結局就是死。如今你們從罪中得了釋放，作了神的奴僕，的確得了好處，就是得以成聖，分別出來歸給神，結局是永生。因為人從罪賺來的是死亡，永生卻是人在與我們的主彌賽亞耶穌聯合中，從神白白領受的禮物。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "經文依現場朗讀翻譯，保留 execution stake（刑柱）和 legalism（律法主義）的用詞。標題所列範圍為 6:1–14，實際朗讀延至 6:23。"
+      ],
+      "timestamp": "11:25–14:59",
+      "en": "So then, are we to say, \"Well, let's keep on sinning so that there can be more grace. Heaven forbid.\" How can we who've died to sin still live in it? Don't you know that those of us who have been immersed into the Messiah Yeshua have been immersed into his death? Through immersion into his death, we were buried with him. So that just as through the glory of the father, the Messiah was raised from the dead. Likewise, we too might live a new life. For if we have been united with him in a death like this, we will also be united with him in a resurrection like this. We know that our old self was put to death on the execution stake with him so that the entire body of our sinful propensities might be destroyed and we might no longer be enslaved to sin. For someone who has died has been cleared from sin. Now since we died with the Messiah, we trust that he we will also live with him. We know that the Messiah has been raised from the dead never to die again. Death has no authority over him. For his death was a unique event that need not be repeated. But his life, he keeps on living for God. In the same way, consider yourselves to be dead to sin, but alive for God by your union with the Messiah Yeshua. Therefore, do not let sin rule in your mortal bodies, so that it makes you obey its desires. Do not offer any part of yourselves to sin as an instrument of wickedness. On the contrary, offer yourselves to God as people alive from the dead and your various parts to God as instruments for righteousness. For sin will not have authority over you because you are not under legalism but under grace. Therefore, what conclusion should we reach? Let's go on sinning because we're not under legalism but under grace. Heaven forbid. Don't you know that if you present yourselves to someone as obedient slaves, then of the one whom you are obeying, you are slaves, whether of sin, which leads to death, or of obedience, which leads to be made being made righteous. By God's grace, you were you who were once slaves to sin obeyed from your heart the pattern of teaching to which you were exposed. And after you had been set free from sin, you became enslaved to righteousness. I'm using a popular language because your human nature so weak. For just as you used to offer your various parts as slaves to impurity and lawlessness, which led to more lawlessness, so now offer your various parts as slaves to righteousness, which leads to being made holy, set apart for God. For when you were slaves of sin, you were free in relationship to righteousness. But what benefit did you derive from the things of which you are now ashamed? The end result of those things was death. However, now freed from sin and enslaved to God, you do get the benefit. It consists in being made holy, set apart for God, and its end result is eternal life. For what one earns from sin is death. But eternal life is what one receives as a free gift from God in union with the Messiah Yeshua our Lord."
+    },
+    {
+      "id": "5",
+      "title": "保羅怎樣回答假想的對手？",
+      "englishTitle": "Paul answers his imaginary opponent",
+      "blocks": [
+        {
+          "id": "r14-5-1",
+          "type": "paragraph",
+          "text": "所以，第六章一開頭，保羅就用典型的《塔木德》方法，處理人犯罪越多、神就賜下越多恩典這個問題。我們那位假想的對手得出一個錯誤的結論，就是第一節提出來的那句話："
+        },
+        {
+          "id": "r14-5-2",
+          "type": "quote",
+          "text": "那麼，我們要說「儘管繼續犯罪，好讓恩典更多」嗎？"
+        },
+        {
+          "id": "r14-5-3",
+          "type": "paragraph",
+          "text": "這樣，假想的對手就自訂了一條規條，說應當鼓勵信徒繼續犯罪，好叫恩典更加洋溢。保羅顯然不同意這條規條。他又用標準的《塔木德》方式，在第二節作出回應。他怎麼答？"
+        },
+        {
+          "id": "r14-5-4",
+          "type": "quote",
+          "text": "萬萬不可！"
+        },
+        {
+          "id": "r14-5-5",
+          "type": "paragraph",
+          "text": "錯誤的規條已經提出來了，保羅也強烈表示反對，接著他就說出正確的規條："
+        },
+        {
+          "id": "r14-5-6",
+          "type": "quote",
+          "text": "我們向罪死了的人，怎能仍活在罪裡？"
+        },
+        {
+          "id": "r14-5-7",
+          "type": "paragraph",
+          "text": "從這裡起，他就把這條規條的細節鋪陳開來，說明為什麼他的教義才是正確的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "14:59–16:17",
+      "en": "So to begin chapter 6, Paul uses the typical Talmud method to deal with the issue of God granting more grace as people sin more. Now our straw man has come to the erroneous conclusion that is presented in verse one which is well then so are we to say let's just keep on sinning so there can be more grace. Thus the straw man has created his own regulation that says that believers should be encouraged to keep on sinning so that more grace will abound. Paul obviously disagrees with that regulation and again in standard Talmud fashion he responds to it in verse two. What's his answer? Heaven forbid. Now that the incorrect regulation has been stated and Paul reacts strongly against it, he states the correct regulation. How can we who have died to sin still live in it? And from there he fleshes out the details of his regulation and why his doctrine is the right doctrine."
+    },
+    {
+      "id": "6",
+      "title": "向罪死了，誰是主人？",
+      "englishTitle": "Dying to sin and the two masters",
+      "blocks": [
+        {
+          "id": "r14-6-1",
+          "type": "paragraph",
+          "text": "保羅確立的另一項主要教義，就是他所說的「向罪死」（dying to sin）。這又是一句基督徒常掛在嘴邊、卻不容易理解也不容易解釋的話。原因之一是，大多數聖經註釋家似乎拿不出一個統一的標準定義。有些人認為，保羅說向罪死，同時有好幾層意思。大家煞費苦心，把向罪死跟基督的死連起來，又把罪跟律法連起來，諸如此類。"
+        },
+        {
+          "id": "r14-6-2",
+          "type": "paragraph",
+          "text": "依我看，基督教把這件事弄得太複雜了，實在沒有必要。因為我們沒有從第一世紀猶太文化的思維去理解它。當時這種理解非常普遍，是猶太人都有的常識。保羅既然是猶太學者，我們就得從他的角度來看。"
+        },
+        {
+          "id": "r14-6-3",
+          "type": "paragraph",
+          "text": "猶太人最基本的信念之一，從前如此，現在也如此，就是所有人生來都有兩種傾向，向善的傾向 yet hat，和向惡的傾向 yet harah。既然神給了每個人內在兩種相反的傾向，那麼我們自然也有自由選擇順從哪一個。這就是猶太人給自由意志下的定義，在猶太思想裡，自由意志就是這樣成為可能的。"
+        },
+        {
+          "id": "r14-6-4",
+          "type": "paragraph",
+          "text": "這樣，支配一個人的，或是他的善念，或是他的惡念。這裡設想的是主奴關係，因為在聖經時代，奴隸制度是日常生活中隨處可見的事，奴僕跟主人的關係，人人都懂。照猶太人的這個信念，傾向是主人，人是奴僕。"
+        },
+        {
+          "id": "r14-6-5",
+          "type": "paragraph",
+          "text": "法利賽人教導的一項基本猶太教義把這原則概括起來，叫作「兩條路」的教義，有時也叫「兩個主人」的教義。愛色尼派也有一套幾乎一模一樣的教義，稱為「兩個靈」的教義。思路都一樣。歸根究柢，人不能作一個服事兩個主人的奴僕。所以一個人不能同時順從自己的惡念和善念。他得選擇。"
+        },
+        {
+          "id": "r14-6-6",
+          "type": "paragraph",
+          "text": "耶穌顯然相信這套教義、這種哲理，也這樣教導人。祂在馬太福音六章二十四節是這麼教的："
+        },
+        {
+          "id": "r14-6-7",
+          "type": "quote",
+          "text": "沒有人能作兩個主人的奴僕。他要麼恨第一個、愛第二個，要麼輕看第二個、忠於第一個。你們不能既作神的奴僕，又作金錢的奴僕。"
+        },
+        {
+          "id": "r14-6-8",
+          "type": "paragraph",
+          "text": "在耶穌這句話裡，神被描繪成善念的主人，金錢呢，其實指的是這世界的體系，被描繪成惡念的主人。既然產生罪的是惡念，那麼行在罪中，就是作惡念這個主人的奴僕。反過來，向罪死，就是承認自己換了主人。你不再作惡念的奴僕，轉而作善念的奴僕。真的就這麼簡單。對猶太人來說，向罪死肯定就是這個意思。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "兩種傾向的字幕音寫疑指 יֵצֶר הַטּוֹב（yetzer ha-tov，善念）與 יֵצֶר הָרַע（yetzer ha-ra，惡念）。字幕 essence、Essen 按群體名稱理解為 Essenes（愛色尼派）。"
+      ],
+      "timestamp": "16:17–20:52",
+      "en": "Now another of the main doctrines that Paul establishes is what he calls dying to sin. Now here's one of those phrases or terms that Christians often use which is not easy to understand or explain. For one reason, most Bible commentators don't seem to be able to come up with a single standard definition of it, with some commentators suggesting that Paul means dying to sin in a number of ways simultaneously. Great pains are made to connect dying to sin to Christ's death and sin to the law and so on. Now, I see the issue as becoming needlessly complicated within Christianity because we don't understand it in the Jewish cultural mindset of the first century. An understanding that was widespread and it was common knowledge among the Jewish people. So since Paul is a Jewish scholar, then we need to look at it the way he would have. One of the most fundamental Jewish beliefs was and still is that all mankind is born with two inclinations. A good inclination yet hat and an evil inclination yet harah. Now, since all humans then have two opposing God-given inclinations within us, it follows we will also have the freedom to choose to obey the one or the other. That is the Jewish definition of free will and it's how it's made possible in Jewish thought. A man is then mastered either by his good inclination or by his evil inclination. So a master slave relationship is contemplated since slavery was a normal and visible part of life in the biblical era and the relationship of a slave to his master was well understood by everybody. Now in this Jewish belief, the master is the inclination, the slave is the person. And this principle was encaps encapsulated by a fundamental Jewish doctrine taught by the Pharisees called the doctrine of the the two ways or the even the sometimes called the doctrine of the two masters. The essence held an almost identical doctrine that they titled the doctrine of the two spirits. They all go along the same lines of thought. And the bottom line to these doctrines is that man cannot be a slave that serves two masters. Thus, a man cannot obey both his evil inclination and his good inclination simultaneously. He has to choose. Yeshua obviously believed this doctrine of philosophy and he taught it and he taught it in this way in Matthew 6:24. No one can be a slave to two masters. For he will either hate the first and love the second or scorn the second and be loyal to the first. You can't be a slave to both God and money. Now in Yeshua's statement, God is personified as the master of the good inclination. Good inclination and money really the world system is the point is personified as the master of the evil inclination. Now since it is the evil inclination that produces sin, then to walk in sin is to be a slave to the master of your evil inclination. Conversely, to die to sin is to acknowledge a change of masters. you cease being a slave to the evil inclination and instead become a slave to the good inclination. It really is no more difficult than that. And it's certainly what dying to sin would have meant to the Jews."
+    },
+    {
+      "id": "7",
+      "title": "受浸歸入基督如同布料染色",
+      "englishTitle": "Immersion and the dye vat",
+      "blocks": [
+        {
+          "id": "r14-7-1",
+          "type": "paragraph",
+          "text": "所以保羅在第三節開頭說："
+        },
+        {
+          "id": "r14-7-2",
+          "type": "quote",
+          "text": "難道你們不知道嗎？"
+        },
+        {
+          "id": "r14-7-3",
+          "type": "paragraph",
+          "text": "他對羅馬信徒這麼說，就表示他認定他們已經明白受浸這項儀式。希伯來人從遠古就一直遵行這儀式。禮儀性的沐浴是基本要求，任何外邦信徒要跟猶太信徒一起聚會，都得這樣做。所以保羅把受浸象徵向罪死這個觀念，和耶穌的死連在一起。"
+        },
+        {
+          "id": "r14-7-4",
+          "type": "paragraph",
+          "text": "有一點可能叫人摸不著頭腦。「受洗歸入基督」（baptized into Christ），或說「浸入基督」（immersed into Christ），到底是什麼意思？"
+        },
+        {
+          "id": "r14-7-5",
+          "type": "paragraph",
+          "text": "希臘文「施浸」這個詞是 baptiso。當時這個字相當常見，並不總帶有宗教意味。做布匹生意的人也用這個詞。baptiso 的意思很簡單，就是浸入。可是它又不光是把東西往水裡或某種液體裡一浸。在布業裡，意思是把布浸入一大缸染液，然後布就帶上了染液的特性。也就是說，布吸收了有顏色的染料，就變成那個顏色。"
+        },
+        {
+          "id": "r14-7-6",
+          "type": "paragraph",
+          "text": "所以，用在宗教上，猶太人走進 mikvet，也就是禮儀浴池，就帶上了他們浸入其中的活水的特質。活水是純淨的，能潔淨人。信徒浸入基督、受洗歸入基督，意思就是我們浸入祂的種種特質中，再把這些特質吸收進來，就像布吸收染缸裡有顏色的液體。"
+        },
+        {
+          "id": "r14-7-7",
+          "type": "paragraph",
+          "text": "既然基督的特質之一就是祂死過，那麼我們受浸時，也吸收了祂死亡的特質。因此我們可以說，我們已經與基督同死。"
+        },
+        {
+          "id": "r14-7-8",
+          "type": "paragraph",
+          "text": "當然，到保羅的時代，對信耶穌的人來說，受浸也是取得信徒群體成員身分的儀式，很像我們今天基督教看待受浸的方式。這可不是新觀念。早在耶穌出生很久以前，愛色尼派就這樣做了。想加入愛色尼群體的人，必須受浸歸入這個群體。他得浸入禮儀浴池，象徵吸收愛色尼派的特質，要成為群體的一分子就得具備這些特質。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕 baptiso、mikvet 所對應的常見寫法為 βαπτίζω（baptizō，浸入）和 מִקְוֶה（mikveh，禮儀浴池）。"
+      ],
+      "timestamp": "20:52–24:20",
+      "en": "So in verse three, Paul begins by saying, \"Don't you know?\" So he is saying to the believers of Rome, he assumes that they already understand the ritual of baptism that has been practiced by Hebrews since time in memorial. Ritual bathing was fundamental and would have been required for any gentile believer to congregate with any Jewish believer. So Paul is connecting the the concept of baptism as a symbol of dying to sin with the death and with the death of Yeshua. Now what can be a little bit confusing is what the term baptized into Christ or immersed into Christ. What does that mean? Now, the Greek word for baptize is baptiso. It was a rather common word for that era, and it didn't always have a religious connotation. Rather, it was something that those in the cloth industry used. Baptiso simply means to immerse. But it also meant more than just dunking an object into a to water or some kind of a liquid. In the cloth industry, it meant to immerse cloth in a vat of dye and then the cloth taking on the characteristics of the dye liquid. That is the cloth absorbed the colored dye and so it became that color. So when used in the religious realm, when Jews walked into a mikvet, a ritual bath, they took on the qualities of the living water that they were immersing in. Now living water is pure. It cleanses. And when a believer immerses themselves into Christ, baptized into Christ, the idea is we are being immersed into his qualities which we then absorb into ourselves much like a cloth absorbs the colored liquid in a vat of dye. Thus, since one of Christ's qualities was that he died, then when we are baptized, we also absorb the quality of his death. Therefore, we can say we have died with Christ. Now, of course, for believers in Yeshua, by Paul's day, baptism was also a ritual for gaining membership into the community of believers. very much as it's seen in Christianity in our time. This was not a new concept. The essence did the very same thing a long time before Yeshua was born. A person who wanted to join the Essen community had to be baptized into it. He had to be immersed into a mikvet symbolizing absorbing the qualities of the essence which was needed to become part of the community. Now"
+    },
+    {
+      "id": "8",
+      "title": "同死、同葬與復活",
+      "englishTitle": "Death, burial and resurrection",
+      "blocks": [
+        {
+          "id": "r14-8-1",
+          "type": "paragraph",
+          "text": "從第四節開始，保羅進一步細分他要傳達的意思。坦白說，開始變得相當複雜了。我會盡力把它理清楚，讓大家容易明白一點。"
+        },
+        {
+          "id": "r14-8-2",
+          "type": "paragraph",
+          "text": "保羅說，我們浸入、受洗歸入基督的死，也就是我們既認同基督，又承受了祂死亡的特質，藉此我們也和祂一同埋葬了。死是一回事，埋葬是另一回事。要表示生命到了盡頭，埋葬是合乎情理、文化上也公認的方式。這也是舊生命正式的終結。"
+        },
+        {
+          "id": "r14-8-3",
+          "type": "paragraph",
+          "text": "所以信徒受浸，既認同基督的死，也認同祂的埋葬。祂從前的生命怎樣死了、埋葬了，我們的舊生命，就是得救以前的生命，也照樣死了、埋葬了。基督是釘十字架死的，這本身就有意義。所以信徒受浸，象徵我們與基督一同上了十字架，這是死的方式，又與祂一同進了墳墓，表示死亡已成定局。明白死亡和埋葬各自不同的象徵，讀下去就更容易看出保羅的意思。"
+        },
+        {
+          "id": "r14-8-4",
+          "type": "paragraph",
+          "text": "第四節後半解釋，我們受浸，認同基督的死和埋葬，是為了能走下一步。下一步就是認同基督從死人中復活。父怎樣使耶穌從死人中復活，進入全新的生命，我們也會怎樣。"
+        },
+        {
+          "id": "r14-8-5",
+          "type": "paragraph",
+          "text": "可是有件事一定要明白，信徒經歷的復活有兩方面。就在此時此地，我們已經復活，生活有了全新的質素。第二，將來我們的身體要復活，進入一個全新、得榮耀的身體狀態，就像基督復活時一樣。所以受浸歸入基督所帶給我們的改變，一部分立刻發生，另一部分在將來。保羅到第七章還要分得更細。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "24:20–27:25",
+      "en": "starting in verse four, Paul starts to further nuance what he wants to communicate. And frankly, it starts to get rather complicated. I'm going to do my best to untangle it and make it a little more comprehensible. Paul says that through our immersion, our baptism into Christ's death, that is we both identify with Christ and we take on the qualities of his death. We are also buried with him. Death is one thing, burial is another thing. Burial signals the logical and culturally accepted way to indicate the end of life. It is also the official end of the old life. So a believer's baptism doesn't only identify us with Christ's death but also with his burial. Thus, just as his old life was dead and buried, so is our old life, our life before salvation, dead and buried. Christ's death was by means of crucifixion. That has significance in itself. So believers baptism identifies us as symbolically joining Christ on the cross as the means of death and also of joining him in the grave as the finality of death. Now understanding this different symbolism between death and burial is going to help us see what Paul is getting at as we move along in this chapter. Now, the last half of verse four explains that the reason for our baptism and identification with Christ's death and burial is in order for us to be able to take the next step. And the next step is to identify with Christ's resurrection from the dead. So just as the father resurrected Yeshua from the dead into a brand new life, so it will be for us. But it's important that we understand that this resurrection that believers experiences twofold. We are resurrected into a new quality of life in the here and now. Second, in the future, we will be bodily resurrected and we will enter into an entire new glorified physical state just as Christ did when he was resurrected. So the change we undergo upon baptism into Christ is partly immediate. This also partly in the future. Paul's going to nuance that even more in chapter 7."
+    },
+    {
+      "id": "9",
+      "title": "受浸是必須的嗎？",
+      "englishTitle": "Is baptism optional?",
+      "blocks": [
+        {
+          "id": "r14-9-1",
+          "type": "paragraph",
+          "text": "現在問個問題。到這裡保羅一直在談受浸。受浸是非做不可，還是可以自行選擇？如果非做不可，是否表示我們還沒受浸，就還沒向罪死，還沒和基督同葬，所以仍然是舊人，還沒活出信徒如今蒙救贖的生命？"
+        },
+        {
+          "id": "r14-9-2",
+          "type": "paragraph",
+          "text": "換句話說，一個人已經公開承認基督，卻因某種緣故一直沒受浸，或是環境不許可，或是自己選擇不受浸，這人又怎麼說？"
+        },
+        {
+          "id": "r14-9-3",
+          "type": "paragraph",
+          "text": "我也許給不了你滿意的答案。但有一點很肯定，從羅馬書第六章和其他經文來看，對保羅而言，無論外邦人或猶太人，洗禮，也就是浸禮，絕對是不可或缺的儀式。就在那一刻，我們離開在亞當裡舊有的罪中生活，進入在基督裡全新的義的生活，這件事終於確定下來。"
+        },
+        {
+          "id": "r14-9-4",
+          "type": "paragraph",
+          "text": "我們去參加喪禮，尤其是在墓旁行禮，眼看棺木緩緩放進土裡，就會有一種事情終於告一段落的感覺。即使親人已經過世好幾天，通常要到喪禮結束，死亡無可挽回的衝擊才開始臨到。對保羅來說，受浸對初信者起的就是這個作用。它表明事情已成定局，告一段落了。"
+        },
+        {
+          "id": "r14-9-5",
+          "type": "paragraph",
+          "text": "不過受浸還有另一面要考慮。可以這麼說，受浸是初信者加入信徒群體的入門禮。當然，前提是受浸以前已經信了基督。所以看來，得救是獨立於受浸、在受浸以前發生的。可是得救和得救帶給我們的影響，並非全都立即發生，也不是一下子全發生。"
+        },
+        {
+          "id": "r14-9-6",
+          "type": "paragraph",
+          "text": "對一個剛公開認信的人來說，信主的先後次序和時間，在宗教界引起很大的爭論。聖靈住進來，是什麼時候？領受屬靈恩賜，又是什麼時候？等等，等等。"
+        },
+        {
+          "id": "r14-9-7",
+          "type": "paragraph",
+          "text": "但我認為毫無疑問，對保羅來說，受浸確實是得救過程的一環。這是一個重要的里程碑，絕不能擱在一旁。在保羅看來，受浸遠遠超過單純的象徵，它帶來真實、摸得著的結果。有意思的是，受浸所帶來的結果，似乎更多體現在此時此地我們現有的身體上，超過將來復活所得的新身體。"
+        },
+        {
+          "id": "r14-9-8",
+          "type": "paragraph",
+          "text": "那麼，同樣地，沒有受浸也會帶來真實、摸得著的後果嗎？信徒們，我勸你們，即使你還想像不出受浸究竟有多少益處，也不要忽略受浸。保羅堅持，受浸的益處確實存在，千真萬確。但最重要的是，受浸關乎順服。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "27:25–31:39",
+      "en": "So now a question. So far Paul has been talking about baptism. Is baptism a must or is it optional? If it is a must, does this mean that until we are baptized, we are not dead to sin? We are not buried with Christ. And so we are still the old person not yet living the now redeemed life of a believer. That is what about a person who has professed Christ but for one reason or another has never been baptized whether prevented by circumstances or declined by choice. Now, I may not be able to give you a satisfactory answer to to that, but one thing's certain in Romans chapter 6 and in other passages for Paul, baptism, immersion is absolutely the indispensable ritual moment for Gentiles or Jews when the finality of leaving our old sin life in Adam and entering our new righteous life in Christ occurs. When we go to a funeral and especially if there's a graveside service and then the casket is is is lowered into the earth, there is a sense of closure that occurs. Even if that loved one has been deceased for a few days, the impact of death's finality doesn't usually begin until the funeral's over. For Paul, baptism serves that same role for a new believer. It indicates finality and closure. But there's also another aspect of baptism to consider. Baptism is the initiation right if you would into the community of believers for a new believer. Faith in Christ is of course assumed before baptism occurs. So it seems that salvation happens independently from before baptism. But salvation and its effects upon us are not all immediate. They're not all at once. There are great religious debates over the sequence and the timing of coming to faith. The indwelling of the Holy Spirit, when does that happen? The reception of spiritual gifts, when does that happen? And so on and so forth for a newly professed believer. But I think that without doubt, baptism to Paul is purely part of the salvation sequence. It's an important milestone and it must not be set aside. For Paul, baptism goes well beyond mere symbolism and it carries a real and tangible consequence with it. Interestingly, the consequences of baptism seem to be in the here and now in these present bodies more than upon our resurrection into new bodies. So too, therefore, does the lack of baptism carry real tangible consequences with it? But believers, I urge you, do not neglect being baptized, even if you cannot quite imagine all of the true benefits from it. Paul insists that the benefits of baptism are there and they are real. But most importantly, baptism is a matter of obedience."
+    },
+    {
+      "id": "10",
+      "title": "舊人死了，為何仍受試探？",
+      "englishTitle": "The old self and temptation",
+      "blocks": [
+        {
+          "id": "r14-10-1",
+          "type": "paragraph",
+          "text": "第六節，保羅斷言，我們的舊人在十字架上被處死，也就是我們在受浸時與基督一同上了那十字架，就在那一刻，一切使我們犯罪的東西都被摧毀了。如今我們不再是罪的奴僕。"
+        },
+        {
+          "id": "r14-10-2",
+          "type": "paragraph",
+          "text": "「舊人」（old self）指我們的全部，整個人。從前我們這個人身上，凡是反映亞當使人墮落所造成的種種影響的每一面，理論上都以某種奧祕的方式不再存在了。可是，那個舊人仍舊徘徊不去，一輩子都給我們帶來挑戰。我們這些舊身體如此脆弱，受時間限制，還要一直陪著我們，直到我們死去。我們從洗禮潔淨的水裡上來，並沒有換上一個新身體。"
+        },
+        {
+          "id": "r14-10-3",
+          "type": "paragraph",
+          "text": "在基督裡死，跟在基督裡復活一樣，是個過程。一部分在現在，一部分在以後。所以，試探有時還是佔了上風，我們用不著驚訝。可是對我們來說，最好的消息就是我們不再是罪的奴僕。從保羅時代猶太人的觀點來看，惡念不再是我們非得為奴服事的主人了。我們得了釋放，能夠回應神，也能回應我們裡面的善念。"
+        },
+        {
+          "id": "r14-10-4",
+          "type": "paragraph",
+          "text": "為什麼我們能這樣脫離罪，得到自由？保羅在第七節說，因為死人不能犯罪。我們既然在基督的死上完全與祂認同，當然也在祂的復活和祂的新生命上與祂認同。"
+        },
+        {
+          "id": "r14-10-5",
+          "type": "paragraph",
+          "text": "然而，基督的死和復活，對祂來說是已經完成的事，對我們卻還不是這樣。耶穌不再受脆弱身體的拖累，也不再受跟這世界的種種聯繫和關係牽累。可是我們這些敬拜祂的人，還是受牽累。直到我們進了墳墓，那些聯繫和關係才會全部結束。直到我們從墳墓裡復活，我們的身體才會換成嶄新、永恆、得榮耀的身體。"
+        },
+        {
+          "id": "r14-10-6",
+          "type": "paragraph",
+          "text": "所以我們等候，盼望每過一天，我們的新生命、我們對基督的認同，即使在現今這個世界上，也能發揮越來越大的作用。可是這要看我們了。我們有責任確保這件事發生。我們對鄰舍的饒恕、憐憫、同情、慈愛，沒有一樣會隨著得救自動出現。我們得下功夫。得下功夫，就像我們要順服神也得下功夫一樣。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "31:39–35:17",
+      "en": "Now in verse six, Paul asserts that when our old self is put to death on the cross, that is in baptism, we have joined Christ up on that cross, that's the moment when everything that caused us to sin is laid waste. Now we're no longer slaves to sin. The old self means all of us, the whole person. Every aspect of who we were that represents all the effects of fallen man as caused by Adam theoretically no longer exists in some mystical way. That old self though lingers on to be a challenge for us all all of our days. These old bodies so fragile and and subject to time will continue on until our death. We don't emerge from the cleansing waters of baptism with a new body. Death in Christ just as resurrection in Christ is a process. Some now some later. So, we must not be surprised when temptation at times still wins out. But the best news for us is we're no longer slaves to sin. From the Jewish view of Paul's time, no longer is the evil inclination our master to weak to which we are slave. We have been liberated to be able to respond to God and to the good inclination within us. And why are we so free from sin? Paul says in verse 7, it's because dead people can't sin. And since we have fully identified with Christ in his death, then of course we identify with him in his resurrection and his new life. Yet, while Christ's death and resurrection is a completed happening for him, it's not that way for us. Yeshua is no longer burdened by a fragile body, nor the links and relationships with this world, but we, his worshippers, we still are. Not until we go to the grave will all those links and and relationships end. Not until we are resurrected from the grave will our bodies be replaced with new eternal glorified bodies. So we wait and hopefully with each passing day our new life and our identifying with Christ it increases in its effects even in this present world. But that's up to us. That is our obligation to see to it that it happens. Our forgiveness, our mercy, our compassion, our loving kindness towards our neighbor. None of this comes automatically with salvation. We have to work at it. to work at it just as we have to work at our obedience to God."
+    },
+    {
+      "id": "11",
+      "title": "處境變了，反應卻還沒變",
+      "englishTitle": "Old responses in a new situation",
+      "blocks": [
+        {
+          "id": "r14-11-1",
+          "type": "paragraph",
+          "text": "到了第十二節，保羅根據到目前為止所提出的一切，得出幾個結論。我們若向罪死了，又藉著基督向神活著，那就表示，我們可以有一套全新的生活方式。我們得意識到這一點，也得善用它。"
+        },
+        {
+          "id": "r14-11-2",
+          "type": "paragraph",
+          "text": "現在我們已經學會該怎樣想，學會從屬靈的層面理解耶穌的死和復活對信徒有什麼意義。下一步就要明白，既然如今實情變了，我們在身體上該採取哪些具體、看得見的行動。"
+        },
+        {
+          "id": "r14-11-3",
+          "type": "paragraph",
+          "text": "信徒頭一件必須做的事，就是不讓罪在我們的生活中作王。得救以前，面對罪的力量，我們相當無助。如今我們比較能作主了。既然惡念不再是我們的主人，我們也不再是它的奴僕，行事為人就不該好像一切還是老樣子。"
+        },
+        {
+          "id": "r14-11-4",
+          "type": "paragraph",
+          "text": "軍人和其他經歷過可怕遭遇的人，尤其是經歷了很長一段時間的人，有時事後會出現所謂的 PTSD，創傷後壓力症候群。它可以用好些不同的方式表現出來。說到底，等到受創的人已經離開原來的處境，未必還身處險境，他們的潛意識有時仍叫他們覺得自己還在險境中。"
+        },
+        {
+          "id": "r14-11-5",
+          "type": "paragraph",
+          "text": "他們沒辦法把從前那種危險的處境和現在比較安全的處境調和起來。結果，行為可能跟當前的情況完全不相稱，倒更像是過去創傷留下的強烈餘波。"
+        },
+        {
+          "id": "r14-11-6",
+          "type": "paragraph",
+          "text": "我們這些信徒從出生就一直在罪的勢力下，受惡念支配。我們在那種危險處境裡待了那麼久，等到得救那一刻，整個情況改變了，我們反倒不太知道該怎麼做。成了信徒，身上還可能帶著從前犯罪留下的痕跡。所以我們做起事來，往往憑本能、憑不假思索的反射動作，很少照著眼前這個新事實來回應。"
+        },
+        {
+          "id": "r14-11-7",
+          "type": "paragraph",
+          "text": "保羅說，信徒因為得了救，現在有了一種掌控力，有了一項信主前根本沒有的資源。因為我們不再受邪惡的主人、受惡念的擺布。我們現在已經離開那種危險、使人受創的處境。所以我們用不著再任憑罪擺布了。"
+        },
+        {
+          "id": "r14-11-8",
+          "type": "paragraph",
+          "text": "事實上，每當我們察覺自己又漸漸滑回舊人的行為和心態時，就必須起來對抗那些揮之不去的犯罪傾向，就像反抗軍起來對抗邪惡的暴君。那個舊人，對我們來說，其實只存在於記憶裡了。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "35:17–39:07",
+      "en": "Well, in verse 12, Paul draws some conclusions from all that he has asserted up till now. It is that if we're dead to sin and we're alive to God through Christ, then this means that an entire new dynamic is possible for us and we need to be aware of it and we need to take advantage of it. So now that we have learned how how we're to think, we've learned how to understand what Yeshua's death and resurrection means for believers on a spiritual level. Then the next step is to understand what physical tangible actions we are to take as a result of this new reality. And the first thing a believer must do is to prevent sin from reigning in our lives. Before salvation, we were fairly helpless against the power of sin. But now we have more control. And since the evil inclination is no longer our master and we its slave, then we shouldn't behave as though it's still that way. soldiers and others who have had horrific experiences, especially over long periods of time, can sometimes come away with what's called PTSD, post-traumatic stress disorder. And while it can manifest itself in a number of ways, in the end, the situation is that when the time comes that the victims of PTSD are no longer in those same circumstances, they're not necessarily in harm's way anymore. Their subconscious minds still at times makes them feel as though they are. They can't reconcile their old dangerous situation with their new safer situation. The result can be behavior that just doesn't match the current conditions, but rather is more like a strong afterglow from the trauma of the past. As believers, we have been under the power of sin, under the mastery of evil inclinations since our birth. We were in that dangerous condition for so long, we're not quite sure how to act, since the moment of our salvation when that whole situation changed. As believers, we can still carry the residue of our past sins with us. And so we behave out of instinct and knee-jerk reaction more than in relation to this new reality. Paul says that believers, thanks to salvation, now have a control, have a resource they simply didn't have before coming to faith. Because as a result, we're no longer upon under the spell of an evil master or evil inclinations. We're now removed from our dangerous, traumatic conditions. Thus, we don't have to let sin have its way with us any longer. In fact, we must fight our lingering sinful tendencies as rebels fight against an evil tyrant when we feel ourselves slipping back to that that behavior that mindset of the old self which in reality exists for us only as a memory."
+    },
+    {
+      "id": "12",
+      "title": "誰來管束我們的身體？",
+      "englishTitle": "Taking responsibility for our bodies",
+      "blocks": [
+        {
+          "id": "r14-12-1",
+          "type": "paragraph",
+          "text": "所以保羅把注意力放在我們的身體上。你看，我們的身體仍屬於現今這個世界，可以拿來做敬虔的事，也可以拿來做不義的事。我們藉著身體，透過感官，透過四肢，跟這個世界接觸。所以我們必須學會管束這些身體，得救並沒有使身體變得有什麼不同。"
+        },
+        {
+          "id": "r14-12-2",
+          "type": "paragraph",
+          "text": "我們得有意識地管束自己的身體，看什麼、聽什麼、摸什麼、說什麼、吃什麼、喝什麼、做什麼。罪正是透過這些必死的身體，發揮它最具破壞力的影響，因為這些身體基本上就是舊人遺留下來的部分。"
+        },
+        {
+          "id": "r14-12-3",
+          "type": "paragraph",
+          "text": "可是現在我們有神的能力幫助我們重新掌握主導權，拿這些身體去做義的事，取代以前常做的不義之事。不過，千萬別弄錯了，我再說一遍，這責任在我們身上。我們再也不能拿這些話當藉口："
+        },
+        {
+          "id": "r14-12-4",
+          "type": "quote",
+          "text": "是魔鬼叫我做的。"
+        },
+        {
+          "id": "r14-12-5",
+          "type": "quote",
+          "text": "唉，做錯事就是我的天性。"
+        },
+        {
+          "id": "r14-12-6",
+          "type": "paragraph",
+          "text": "你不再是罪的奴僕了。你若信靠基督，就不再是自己惡念的奴僕了。你不是了！你裡面任何聲音說你還是，那都是謊言。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "39:07–41:14",
+      "en": "So Paul focuses his attention on our bodies. See our bodies still belong to this present world and they can be used either for godly things or for unrighteous things. It is through our bodies that we connect to this world through our senses through our extremities. So we must learn to control these bodies that were not made any different from our salvation. We must consciously control what our bodies see, what they hear, what they touch, what they say, what they eat, what they drink, what they do. It is through these mortal bodies where sin can have its most devastating effect because these bodies are essentially the hold over vestigages of our old self. But now we have the power of God to help us regain control for doing righteous things with these bodies instead of the unrighteous things we used to do. But make no mistake, I'm going to say it again. That responsibility lies with us. We can no longer offer the excuse, \"The devil made me do it.\" Oh, it's just my nature to do wrong. You are no longer a slave to sin. You are no longer a slave to your evil inclination if you trust Christ. You are not. And anything inside of you that says you are is a lie."
+    },
+    {
+      "id": "13",
+      "title": "第十四節的三種英譯",
+      "englishTitle": "Three English readings of verse 14",
+      "blocks": [
+        {
+          "id": "r14-13-1",
+          "type": "paragraph",
+          "text": "這一切怎麼可能呢？第十四節，保羅說了一句話，幾個世紀以來，這句話被人解釋了又解釋，再三重新解釋。結果教會發展出一項幾乎普遍接受的教義，說律法已經死了，已經過去了。可是一些頂尖的基督教學者仍然說，這不可能成立。一來是因為保羅自己說過的話，二來是因為這種想法跟耶穌的教導相差太遠。"
+        },
+        {
+          "id": "r14-13-2",
+          "type": "paragraph",
+          "text": "我們來看第十四節。無論你用哪個版本，我要你拿自己的聖經來看。我也要挑幾個不同的英譯本念給你們聽，只挑很少幾個。先看你們很多人手上都有的《猶太人全本聖經》（Complete Jewish Bible）。"
+        },
+        {
+          "id": "r14-13-3",
+          "type": "quote",
+          "text": "因為罪必不能轄制你們，因為你們不在律法主義之下（under legalism），而在恩典之下。"
+        },
+        {
+          "id": "r14-13-4",
+          "type": "paragraph",
+          "text": "再看《新美國標準聖經》（New American Standard Bible）。"
+        },
+        {
+          "id": "r14-13-5",
+          "type": "quote",
+          "text": "因為罪必不能作你們的主人，因為你們不在律法之下（under law），而在恩典之下。"
+        },
+        {
+          "id": "r14-13-6",
+          "type": "paragraph",
+          "text": "《英王欽定本》（King James Version）。"
+        },
+        {
+          "id": "r14-13-7",
+          "type": "quote",
+          "text": "因為罪必不能統管你們，因為你們不在那律法之下（under the law），而在恩典之下。"
+        },
+        {
+          "id": "r14-13-8",
+          "type": "paragraph",
+          "text": "你耳朵調到哪個頻道，聽出來的意思就可能是，信徒不再受摩西律法管轄，現在改受恩典管轄。新約裡界定「律法與恩典相對」這項教義，主要靠的就是這一節。這牽涉的不單是得救的途徑，還牽涉摩西律法在信徒生活中究竟還有沒有任何關係。"
+        },
+        {
+          "id": "r14-13-9",
+          "type": "paragraph",
+          "text": "我告訴你們，誠實又出色的聖經學者都承認，這一節的意思很不清楚，有好幾種解法。所以各宗派從這裡讀出的東西各不相同。現在就看看我們在「亞伯拉罕的後裔」妥拉課堂（Seed of Abraham Torah Class）能得出什麼結論。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "41:14–43:22",
+      "en": "And how is all of this possible? Verse 14, Paul says something that has been interpreted and reinterpreted and reinterpreted over the centuries. It has led the church to come up with the nearly universal doctrine that the law is dead and gone. And yet some top Christian scholars continue to say that such cannot be the case because of what Paul said and because such a thought is such a radical departure from what Yeshua instructed. Let's take a look at verse 14. I want you to look at it in your Bibles, whatever you're using, but I'm also going to repeat it to you in just a very small sampling of different English translations in the complete Jewish Bible, which many of you have. For sin will not have authority over you because you are not under legalism but under grace in the uh New American Standard Bible. For sin shall not be master over you, for you are not under law but under grace. King James version, for sin shall not have dominion over you, for ye are not under the law, but under grace. Now, depending how on how your ears are tuned, what you may have heard is that believers are no longer subject to the law of Moses, but are rather subject to grace. This is the primary New Testament verse where the doctrine of law versus grace is defined not as not only a means to salvation but whether the law of Moses has any relevance in the life of a believer. And I tell you that honest good Bible scholars confess that this verse is very unclear and ambiguous in its meaning. So that is why various denominations will each take something different from it. Now let's see what conclusions we can reach here in seed of Abraham Torah class."
+    },
+    {
+      "id": "14",
+      "title": "有沒有定冠詞，差別在哪裡？",
+      "englishTitle": "Under law or under the law?",
+      "blocks": [
+        {
+          "id": "r14-14-1",
+          "type": "paragraph",
+          "text": "先留意，剛才我念給你們聽的三個版本裡，有一個翻得特別差，就是《英王欽定本》。另一個是所謂的動態翻譯（dynamic translation），意思就是只求把意思告訴我們，沒有把希臘文詞語逐一轉寫成英文。那就是《猶太人全本聖經》。"
+        },
+        {
+          "id": "r14-14-2",
+          "type": "paragraph",
+          "text": "注意，《新美國標準聖經》說的是 under law，《英王欽定本》說的卻是 under the law。很明顯，聖經裡無論舊約新約，the law 這個說法幾乎一律是指摩西律法。可是這裡譯成英文 the law 是不對的。我不是希臘語專家，但我懂的足以看出，希臘文抄本裡「律法」這個詞前面沒有定冠詞 the。我也請教了我們事工裡的希臘語博士 Baroo 拉比。他同意，這裡沒有定冠詞。"
+        },
+        {
+          "id": "r14-14-3",
+          "type": "paragraph",
+          "text": "所以這裡不是 under the law，經文沒這麼說。它只說 under law。差別可大了。這表示我們不該理解成保羅把摩西律法放在恩典的對立面。我們倒要看出，律法本身的某種特性，跟恩典的某種特性彼此相對。"
+        },
+        {
+          "id": "r14-14-4",
+          "type": "paragraph",
+          "text": "所以教會和聖經學者苦苦思索的基本問題是，保羅是在說恩典突然出現，取代了神的律法和規條嗎？還是恩典取代或減輕了律法和規條的某一方面、某一種後果呢？"
+        },
+        {
+          "id": "r14-14-5",
+          "type": "paragraph",
+          "text": "第二個問題，保羅說恩典的時候，心裡想的是什麼？就像這一課開頭我們學到的，我們不能只管說恩典，把它解作不配得的恩惠，卻不知道神把哪一件施恩的行動跟它連在一起。"
+        },
+        {
+          "id": "r14-14-6",
+          "type": "paragraph",
+          "text": "保羅已經說得很清楚，恩典不是神給敬拜祂的人、使我們得救的某種說不清楚的神聖恩惠。它非常具體，就是神恩待我們。可以這麼說，祂把義當作恩典賜給我們。更確切地說，神藉著把我們「義」了來恩待我們，用比較傳統的話說，就是稱我們為義，儘管我們不配。"
+        },
+        {
+          "id": "r14-14-7",
+          "type": "paragraph",
+          "text": "你們知道我在這件事上的立場。最基本的一點，無論這一節想傳達什麼，保羅都絕不可能是在說，神一次施恩的行動已經廢掉並取代了摩西律法。因為保羅真是這個意思的話，就跟他自己的彌賽亞耶穌正面衝突了。"
+        },
+        {
+          "id": "r14-14-8",
+          "type": "paragraph",
+          "text": "因為在馬太福音十五章十七至十九節，耶穌說祂來並不是要廢掉摩西律法。天地過去以前，律法連最微小的一部分都不會改變，更不用說整部消失。事實上，祂說，誰要是說祂廢了律法，因而決定不遵守律法，基督就會把這人列在祂將來國度裡最小的位置。至於那些贊同祂、認定摩西律法原封不動繼續有效，又遵守這律法的人，基督說祂會把他們列為祂國度裡最大的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "羅 6:14 的兩個片語是 ὑπὸ νόμον（hypo nomon，在律法之下）和 ὑπὸ χάριν（hypo charin，在恩典之下）。正文保留講者對冠詞的推論。Baroo 依字幕拼寫。字幕作 Matthew 15:17-19，所述內容與馬太福音 5:17–19 相符。"
+      ],
+      "timestamp": "43:22–47:49",
+      "en": "Let's begin by noticing that of these three different versions of this verse that I read to you, one in particular is a poor translation. It's a King James version. Another is what is called a dynamic translation which means it is just an attempt to tell us the meaning rather than transliterating the Greek words to English. That's the complete Jewish Bible. Notice how the New American Standard says under law while the King James version says under the law. Clearly, the use of the term the law is nearly universally used in the Bible, Old Testament or New to refer to the law of Moses. However, the law is an incorrect English translation. I'm not a Greek language expert, but I know enough to notice that the definite article 'the' does not appear before the word law in the Greek manuscripts. And I consulted our ministry Greek language PhD, Rabbi Baroo. He agreed. There is no definite article present. So it is not under the law. It's not what it says. Rather it is simply under law. Big difference as this means that we are not to see this as meaning that Paul places the law of Moses in opposition to grace. But it does mean that we are to see some characteristic of law itself in opposition to some characteristic of grace. So the basic question that the church and and Bible scholars wrestle with is is Paul saying that grace has suddenly appeared and it's replaced God's laws and regulations or does grace perhaps replace or mitigate some aspect some consequence of laws and regulations? But the second question is what does Paul have in mind when he speaks of grace? And as we learn to start off this lesson, we can't just speak of grace taking it to mean unmmerited favor without knowing what act of favor God connected with it. Paul has made it clear that grace is not some indefinable divine favor that God has given to his worshippers that saves us. It's something very specific. It is that God favors us. He graces us, if you would, with righteousness. Or better, God favors us by means of him righteousing us, justifying us in more traditional terms, even though we don't deserve it. Now, you know my position on this. At its most basic, whatever this verse may intend to convey, it cannot possibly mean that Paul is saying that an act of divine grace has abolished and replaced the law of Moses. Because if Paul does indeed mean that, he has placed himself in a direct confrontation with his Messiah, Yeshua. Because in Matthew 15:17-19, Yeshua says he did not come to abolish the law of Moses. and that not even the tiniest part of the law is going to change, let alone vanish in its entirety until heaven and earth passes away. And in fact, he says, if anyone says he did, and so decides not to obey the law, then Christ will relegate him or her to the least position in his coming kingdom. But the people who agree with him that the law of Moses continues untouched and obeys that law, Christ says he will relegate as the greatest in his kingdom."
+    },
+    {
+      "id": "15",
+      "title": "克蘭菲爾德論律法與定罪",
+      "englishTitle": "Cranfield on law and condemnation",
+      "blocks": [
+        {
+          "id": "r14-15-1",
+          "type": "paragraph",
+          "text": "就連當代最傑出的基督教學者都認為，C. B. 克蘭菲爾德（Cranfield）教授的《羅馬書》註釋無人能及。他的著作登峰造極，是《羅馬書》註釋的黃金標準。以下是克蘭菲爾德對第十四節的說明："
+        },
+        {
+          "id": "r14-15-2",
+          "type": "quote",
+          "text": "「因為你們不在律法之下，而在恩典之下」，一般人廣泛地把這句話理解為舊約律法已被取代，它對信徒的權威已經廢除。我們可以承認，假如這句話單獨出現，這種解釋倒也說得過去。"
+        },
+        {
+          "id": "r14-15-3",
+          "type": "quote",
+          "text": "可是這句話出現在一份文獻，也就是《羅馬書》裡。這封信包含了羅馬書三章三十一節、七章十二節、十四節上半、八章四節，以及十三章八至十節這些經文，而且一再提及律法，視其具有權威。既是如此，這種讀法就極不可能成立。"
+        },
+        {
+          "id": "r14-15-4",
+          "type": "quote",
+          "text": "「在律法之下」與「在恩典之下」形成對照，這使我們想到，保羅在這裡很可能想到的並非一般意義上的律法，而是律法給罪人定罪的作用。既然恩典指神所賜、人不配得的恩惠，與恩典自然相對的，似乎就是處在神的不悅之下，或在祂的定罪之下。"
+        },
+        {
+          "id": "r14-15-5",
+          "type": "quote",
+          "text": "因此有人提出，這句話的意思是信徒不再處在神藉律法宣告的定罪之下，卻在祂所賜、人不配得的恩惠之下。羅馬書八章一節有力地印證了這個看法。那一節開頭說：「這樣看來，如今那些在基督耶穌裡的人就不被定罪了。」"
+        },
+        {
+          "id": "r14-15-6",
+          "type": "paragraph",
+          "text": "噹噹！看到了吧。都給我們擺在眼前了，我們只要讀一讀，把它串起來。不好意思。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "引文按課堂朗讀翻譯，未與註釋書原版校勘。字幕「138-10」依上下文讀作羅馬書 13:8–10。"
+      ],
+      "timestamp": "47:49–49:58",
+      "en": "Professor CB Cranfield's commentary on the book of Romans is thought by even the greatest modern Christian scholars to have no peer. His is the pinnacle. His is the gold standard for Roman commentaries. Here was what Cranfield says about verse 14. For you are not under the law but under grace is widely taken to mean that the Old Testament law has been superseded. Its authority having been abolished for believers. This it may be admitted would be a plausible interpretation if this sentence stood by itself. But since it stands within a document, the letter to the Romans, which contains such things as Romans 3:31, 7:12, 14a, 8:4, and 138-10, and in which the law is referred to again and again as authoritative, such a reading is extremely unlikely. The fact that under law is contrasted with under grace suggests the likelihood that Paul is here thinking not of the law in general but of the law as condemning sinners. For since grace denotes God's undeserved favor, the natural opposite to grace would seem to be under God's disfavor or under his condemnation. And the suggestion that the meaning of the sentence is the is that believers are no longer under God's condemnation pronounced by the law but under his undeserved favor receives strong confirmation from Romans 8:1 which begins so then there is no condemnation for those who are in Christ Jesus. Tada. There you are. It's just laid out for us and we'll just read it and string it together. Excuse me."
+    },
+    {
+      "id": "16",
+      "title": "律法的咒詛與神的恩典",
+      "englishTitle": "The curse of the law and God's grace",
+      "blocks": [
+        {
+          "id": "r14-16-1",
+          "type": "paragraph",
+          "text": "基於剛才跟你們說的理由，我不同意克蘭菲爾德所說，保羅在這一節指的是摩西律法。不過我同意他一點，在體制化的基督教裡，大家通常都認定這裡指的就是摩西律法。"
+        },
+        {
+          "id": "r14-16-2",
+          "type": "paragraph",
+          "text": "可是即使這樣假定，也推不出保羅在說，信徒既然在恩典之下，就不再有義務遵守摩西律法。律法今天究竟以什麼方式跟信徒有關，這一點可以公開辯論。可是有一點沒有辯論的餘地，尤其是拿保羅自己在《羅馬書》其他地方說的話來看。難道他在第四節的意思，是律法對基督徒來說已經死了、已經過去了嗎？"
+        },
+        {
+          "id": "r14-16-3",
+          "type": "paragraph",
+          "text": "所以看來很清楚，我們作信徒的人所不在其下的，是律法的咒詛。問題不在律法本身。律法的咒詛來自違背律法。整本聖經，舊約、新約，都把違背律法界定為犯罪。犯罪招來的咒詛就是神的忿怒。神對我們的忿怒帶來的結果，就是我們永遠的死亡。"
+        },
+        {
+          "id": "r14-16-4",
+          "type": "paragraph",
+          "text": "可是，違背律法的信徒之所以不受神的忿怒或永死的轄制，當然不是因為神索性把律法廢掉了。原因在於神把我們不配得的恩惠，就是祂的恩典，施在我們身上，藉此把我們這些罪人「義」了。"
+        },
+        {
+          "id": "r14-16-5",
+          "type": "paragraph",
+          "text": "別忘了，從第一章起，保羅就把這封寫給羅馬人的信，安排成圍繞著犯罪的問題和神忿怒所帶來的後果來談。一直以來講的都是這件事。這忿怒不只臨到有律法卻違背了律法的百姓，就是猶太人，也臨到外邦人。他們雖然沒有摩西律法，卻有神的自然律，就是寫在我們每個人裡面的律法，他們也違背了它。所以我們全都在神的忿怒之下。"
+        },
+        {
+          "id": "r14-16-6",
+          "type": "paragraph",
+          "text": "祂的解決辦法，神的解決辦法，就是把那些信靠耶穌對祂父神之信實的猶太人和外邦人稱為義。祂就是這麼做的。因此，這義使我們免受神的忿怒。這才是正確的教義。下次我們繼續讀羅馬書第六章。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "50:41–50:51 字幕斷句不清，原作「But what he means is verse four is that the law is dead and gone for Christians.」。正文依前後論證作反問理解，保留「第四節」。本段一直討論 6:14，節號可能為誤錄，未經音訊確認。"
+      ],
+      "timestamp": "49:58–53:06",
+      "en": "Now, while I don't agree with Cranfield that what Paul is referencing in this verse is the law of Moses for reasons I gave you a moment ago, I do agree with him that it is usually assumed in institutional Christianity that the law of Moses is what is intended. But even under that assumption, it still doesn't pan out that Paul is saying that believers have no further obligation to obey the law of Moses because instead we're under grace in exactly what capacity the law has relevance for believers today is an open debate. But it is not open for debate, especially using Paul's own words and other places in his letters to the Romans. But what he means is verse four is that the law is dead and gone for Christians. So it seems clear that what we as believers are not under is the curse of the law. The issue is not the law itself. The curse of the law comes from disobeying the law. Disobedience to the law is defined throughout the Bible, Old Testament and New Testament, as sinning. The curse that results from sinning is God's wrath. And God's wrath against us results in our eternal death. But the reason that believers who disobey the law are not subject to God's wrath or eternal death is certainly not because God has just abolished the law, but rather because God has righteous we sinners by means of his undeserved favor upon us, his grace. Now remember, since chapter 1, Paul has framed this letter to the Romans as revolving around the problem of sinning and the consequences of God's wrath. That's what it's all been about. And that wrath is not only applicable to the people of the law, Jews who've broken it, but also it applies to Gentiles who did not have the law of Moses, but did have God's natural law that all humans have written within us, but broke it. So, we're all subject to God's wrath. His solution, God's solution, he righteouses Jews and Gentiles who were trust in Yeshua's faithfulness to God his father. That's how he does it. And this righteousness therefore exempts us from God's wrath. That is the proper doctrine. And we'll continue with Romans chapter 6 next time."
+    },
+    {
+      "id": "17",
+      "title": "片尾資訊",
+      "englishTitle": "Closing announcement",
+      "blocks": [
+        {
+          "id": "r14-17-1",
+          "type": "paragraph",
+          "text": "想跟湯姆・布拉德福德（Tom Bradford）一起聽更多扎實研讀聖經的教導，重新發現神的話，今天就上網或透過串流電視收看妥拉課堂（Torah Class），或下載 Torah Class 手機應用程式。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "53:06–53:17",
+      "en": ">> For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Toraclass today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ]
+}
