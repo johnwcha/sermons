@@ -1,0 +1,805 @@
+{
+  "id": "romans-13",
+  "title": "羅馬書第十三課｜時間真是一種咒詛嗎？死亡的真相",
+  "englishTitle": "Is Time Actually a Curse? The Truth About Death · Romans 5:12–21",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-13.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 5:12–21",
+  "sourcePrefix": "romans-13/",
+  "translationFile": "source/romans-13/Romans-13-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "亞當與耶穌亞",
+      "englishTitle": "Adam and Yeshua",
+      "blocks": [
+        {
+          "id": "r13-1-1",
+          "type": "paragraph",
+          "text": "希望大家一直很喜歡研讀羅馬書。嗯，講起來是有一點複雜，可是我們才剛碰到一點皮毛呢。現在回到羅馬書第五章。上回我們剛學到，保羅怎樣解釋福音是如何起作用的。他拿亞當和耶穌亞（Yeshua）作比較。在羅馬書五章12節，保羅這樣說："
+        },
+        {
+          "id": "r13-1-2",
+          "type": "quote",
+          "text": "事情是這樣的。罪藉著一個人進了世界，死亡又藉著罪進來。就這樣，死亡遍及全人類，因為人人都犯了罪。"
+        },
+        {
+          "id": "r13-1-3",
+          "type": "paragraph",
+          "text": "基督教有個習慣，這回也一樣，拿了這一節經文，把它變成一條教義，給它起了個名字，又把它立為我們基督信仰的根基之一。這就是「原罪」（original sin）的教義。大多數信徒都知道教會怎樣教導亞當的原罪。不過，上星期我們看過，這教義有好些不同的版本，我跟你們講了其中六種。"
+        },
+        {
+          "id": "r13-1-4",
+          "type": "paragraph",
+          "text": "不管怎樣，說到保羅的神學，他對耶穌亞捨命獻祭究竟成就了什麼，整個理解都建立在這個前提上。亞當在伊甸園（Garden of Eden）悖逆，縱使沒有把罪帶進整個世界，至少也把罪帶進了人類當中，而罪帶來的後果就是死亡。"
+        },
+        {
+          "id": "r13-1-5",
+          "type": "paragraph",
+          "text": "我把話說清楚。保羅的意思是，在亞當越界吃了禁果以前，人身上沒有罪。所以在那一刻以前，人身上也沒有死亡。保羅就這樣把罪和死亡連在一起，這關係是拆不開的。有了這一樣，就有那一樣。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "中英文小標為編排所加。經文按課堂朗讀翻譯。中文略去口吃、語助聲及字幕重複碎字（如 eneral），英文照錄。時間按字幕，片尾標至最後一句字幕的起點。原稿有 09:60、14:60、25:60、29:60 四處非標準時間碼。"
+      ],
+      "timestamp": "00:03–02:49",
+      "en": "I hope you've been enjoying Romans. Um, it gets a little complicated, but we just scratched the surface. And as we return to Romans chapter 5, we had just finished learning of Paul's approach to explaining how the gospel works. And he's doing it by a comparison he's making between Adam and Yeshua. So in chapter Romans 5:12, Paul stated this. Here's how it works. It was through one individual that sin entered the world and through sin death. And in this way, death passed through the whole human race. in as much as everyone sinned. Now, Christianity as it kind of has a habit of doing has taken this verse and turned it into a doctrine and it gave that doctrine a name and made made it fundamental to our Christian faith. The doctrine of original sin. Now, most believers are aware of the church's teaching on the original the doctrine of the original sin of Adam. However, as we saw last week, there are variations on it, and I told you about six of them. No matter Paul's theology, his entire understanding of what Yeshua's sacrificial death accomplished rests on the proposition of of of Adam's rebellion in the Garden of Eden and that it introduced sin into the human race, if not into the entire world in general. eneral and that sin brought death in as a consequence. Now, let me be clear. Paul implies that sin did not exist in humans prior to Adam's trespass of eating the forbidden fruit. Thus, death did not exist in humans before that moment. So, Paul links sin and death as having an unbreakable bond. If you have one, you have the other."
+    },
+    {
+      "id": "2",
+      "title": "時間也是一種咒詛嗎？",
+      "englishTitle": "Is time a curse?",
+      "blocks": [
+        {
+          "id": "r13-2-1",
+          "type": "paragraph",
+          "text": "有些人相信，動物界原先也沒有死亡。其實，直到亞當犯罪，我們所認識的時間也還不存在。那麼，在那以前為什麼可能沒有時間呢？因為時間基本上就是用來衡量衰敗的尺度，而衰敗就是走向死亡的過程。耶穌亞在馬太福音六章19、20節這樣說，這段話你們都很熟："
+        },
+        {
+          "id": "r13-2-2",
+          "type": "quote",
+          "text": "不要為自己在地上積存財富，這裡有蛀蟲和鏽蝕來毀壞，也有賊闖進來偷。要為自己在天上積存財富，那裡沒有蛀蟲，也沒有鏽蝕來毀壞，賊也不會闖進來偷。"
+        },
+        {
+          "id": "r13-2-3",
+          "type": "paragraph",
+          "text": "生鏽，也就是氧化，就是衰敗。基督描述地上的情形時，說明蛀蟲和鏽蝕怎樣使有形的東西逐漸朽壞，最後完全毀掉。可是祂說，天上沒有蛀蟲。這可太好了！也沒有鏽蝕來毀壞東西。祂用當時的人聽得懂的話來描述衰敗。"
+        },
+        {
+          "id": "r13-2-4",
+          "type": "paragraph",
+          "text": "要是沒有衰敗，你想想看，要是沒有衰敗，那麼一切存在的事物都會永遠保持起初完美無損的狀態。我們有個名稱來說這件事，叫作「永恆」（eternity）。永恆啊！"
+        },
+        {
+          "id": "r13-2-5",
+          "type": "paragraph",
+          "text": "說到存在的各個維度，也許只有我們看見的周遭這三個空間維度，也可能還有更多。數學模型這樣提示，許多物理學家也這麼想。這三個維度必然以時間為要素之一，或者，在那些我們一無所知的維度中，有些可能以永恆為要素之一。你看，時間和永恆不能並存，因為正如聖經所見證的，永恆是一種沒有時間、因而也沒有衰敗的存在狀態。"
+        },
+        {
+          "id": "r13-2-6",
+          "type": "paragraph",
+          "text": "所以，宇宙起初受造時，也許有三個永恆的維度。第四個維度，也就是時間，可能是亞當犯罪的後果之一。或者這樣說更合適，死亡突然出現的那一剎那，時間也跟著出現了，因為二者融為一體，其中一個實際上就是衡量另一個的尺度。"
+        },
+        {
+          "id": "r13-2-7",
+          "type": "paragraph",
+          "text": "這麼看來，第四個維度就好比加在原先三個維度上的一種咒詛。時間一加進來，原本不受時間限制的三個維度就變成受時間限制的三個維度。我知道，這有點難消化。可是整本聖經，舊約和新約，基本上把死亡看成什麼？終極的咒詛。"
+        },
+        {
+          "id": "r13-2-8",
+          "type": "paragraph",
+          "text": "那麼，有什麼辦法呢？自從亞當和夏娃以來，很少有什麼比想到自己終有一死更叫人恐懼的了。古往今來，有錢人花了大把大把的錢，想抵擋時間在身上留下的影響，想逃過一死。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "原稿 mos、time in eternity、timelited 依上下文分別按 moths、time and eternity、time-limited 理解。時間與衰敗的關係是此處提出的推想。"
+      ],
+      "timestamp": "02:49–07:37",
+      "en": "Now, some believe that death in the animal kingdom also did did not exist. And in fact, neither did time as we know it exist until Adam sinned. Well, now why might time not have existed before then? Because time is essentially a measure of decay. And decay is the process of dying. Yeshua said this in Matthew 6:19 and 20. We're you're all familiar with this. Do not store up for yourselves wealth here on earth where moths and rust destroy and burglars break in and steal. Instead, store up for yourselves wealth in heaven where neither moth nor rust destroys. and burglars do not break in or steal. Now, rust oxidation is decay. So, when Christ describes the conditions here on earth, he explains how moths and and and rust gradually degrade and ultimately destroy physical things. But he says in heaven there's no mos. That's good. And there's no rust to destroy. He is describing decay in terms suitable for his era. If there's no decay, think about this. If there is no decay, then all that exists remains in its pristine state forever. We have a name for that. Eternity. eternity, all dimensions of existence, whether there are only the three dimensions of space that we see all around us and there may be more dimensions as mathematical models suggest, as many physicists think there are. These are necessarily dimensions of these three dimensions that either have time as one of its elements or some of these dimensions we don't know anything about have eternity possibly as one of its elements. See, time in eternity cannot coexist because eternity so that as the Bible attests is an existence without time and thus without decay. So perhaps the universe was originally created as three eternal dimensions. The fourth dimension, time, may have been part of the co of the consequence of Adam's sin. Or perhaps better put, maybe time erupted, the instant death erupted because they're fused together as one with one actually being the measure of the other. Thus, the fourth dimension can be seen as a kind of a curse laid upon the three original dimensions. By the addition of time, three timeless dimensions were changed to three timelited dimensions. I know it's a little heavy. But the Bible, old and new testaments, fundamentally approaches death as what? The ultimate curse. The question then is what can be done about it? Because little has terrified humans since Adam and Eve more than the prospect of our own mortality. Over the eons, rich people have spent enormous sums of money trying to defeat the effects of time and to cheat death."
+    },
+    {
+      "id": "3",
+      "title": "福音能扭轉死亡嗎？",
+      "englishTitle": "Can the gospel reverse death?",
+      "blocks": [
+        {
+          "id": "r13-3-1",
+          "type": "paragraph",
+          "text": "所以我要向你們提出這個大膽的主張。正如保羅所說，福音是亞當的罪唯一可能的補救辦法。沒有別的解決辦法。還不只如此，福音的用意是要扭轉死亡和衰敗，因為福音確實要使信靠神的人從死裡得生命。"
+        },
+        {
+          "id": "r13-3-2",
+          "type": "paragraph",
+          "text": "連我們大家生活於其中的這三個維度，最終也都要更新，永遠不再因第四個維度，也就是時間的存在而受咒詛，因為時間將不復存在。要是它真的算得上一個維度，那麼第四個維度將不再是時間的維度，而要成為永恆的維度。"
+        },
+        {
+          "id": "r13-3-3",
+          "type": "paragraph",
+          "text": "聽起來像科幻小說嗎？我是說，湯姆・布拉德福德（Tom Bradford）到底打哪兒弄來這套偽科學的胡言亂語，又把宗教和神全攪在一塊兒，還指望你們相信呢？我到底打哪兒弄來這些東西的？聽聽啟示錄二十一章1至7節，然後我們再讀二十二章1至5節。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "07:37–09:18",
+      "en": "So I set this radical proposition before you. The gospel is, as Paul states, the only possible remedy for Adam's sin. There's no other solution. But even more, the gospel is meant to reverse death and decay because the gospel will literally usher in life from the dead. For humans who trust in God, even the three dimensions that we all live in will eventually be renewed. never again to be cursed by the existence of the fourth dimension of time because time will no longer exist. And if it can truly be counted as a dimension, then the fourth dimension will cease being a dimension of time. Instead, it will become a dimension of eternity. Does that sound like science fiction? I mean, where in the world would Tom Bradford come up with such pseudocience babble all mixed up with religion and God and expect you to believe such a thing? Where in the world would I get that stuff? Listen to Revelation 21 1-7. Then we'll move into Revelation 22 1-5."
+    },
+    {
+      "id": "4",
+      "title": "看哪，我使一切都更新了",
+      "englishTitle": "I am making everything new",
+      "blocks": [
+        {
+          "id": "r13-4-1",
+          "type": "quote",
+          "text": "接著我看見新天新地，因為舊天舊地已經過去，海也不再有了。我又看見聖城新耶路撒冷（New Jerusalem）從天上、從神那裡降下來，預備好了，好像新娘為丈夫妝飾得漂漂亮亮。"
+        },
+        {
+          "id": "r13-4-2",
+          "type": "quote",
+          "text": "我聽見從寶座傳來一個響亮的聲音說：「看哪，神的榮耀同在（Shekhinah）就在人間！祂要與他們同住，他們要作祂的子民。祂自己，這位與他們同在的神，要作他們的神。祂要擦去他們眼中的每一滴淚。不再有死亡，不再有哀慟、哭泣、疼痛，因為舊的秩序已經過去了。」"
+        },
+        {
+          "id": "r13-4-3",
+          "type": "quote",
+          "text": "接著，坐在寶座上的那一位說：「看哪，我正使一切都更新！」祂又說：「寫下來，這些話真實可信。」祂對我說：「成了！我是 A，也是 Z，是開始，也是終結。誰渴了，我就親自把生命泉的水白白給他喝。得勝的要承受這一切。我要作他的神，他要作我的兒子。」"
+        },
+        {
+          "id": "r13-4-4",
+          "type": "paragraph",
+          "text": "接著讀啟示錄二十二章。"
+        },
+        {
+          "id": "r13-4-5",
+          "type": "quote",
+          "text": "接著，天使指給我看生命水的河，像水晶一樣閃閃發亮，從神和羔羊的寶座流出來。在大街和河流之間有生命樹，結十二種果子，每個月各結一種。樹葉是用來醫治萬民的。再也沒有任何咒詛了。"
+        },
+        {
+          "id": "r13-4-6",
+          "type": "quote",
+          "text": "神和羔羊的寶座要在城裡，祂的僕人要敬拜祂。他們要見祂的面，祂的名要寫在他們的額上。不再有黑夜，所以他們既不需要燈光，也不需要日光，因為主（Adonai）神要光照他們，他們要作王，直到永永遠遠。"
+        },
+        {
+          "id": "r13-4-7",
+          "type": "paragraph",
+          "text": "大家說一聲阿們好不好？嘿，我心裡也是這麼想的！"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "shikina 按 Shekhinah（שכינה）譯。ws the victory 疑為 wins the victory。啟 22:1 的 in a bl. 不完整，依同段後文及啟 22:1 補譯「和羔羊」。未取得音訊核實。"
+      ],
+      "timestamp": "09:18–11:36",
+      "en": "Then I saw a new heaven and new earth, for the old heaven and the old earth had passed away, and the sea was no longer there. Also I saw the holy city, new Jerusalem, coming down out of heaven from God, prepared like a bride, beautifully dressed for her husband. I heard a loud voice from the throne say, \"See, God's shikina is with mankind, and he will live with them, and they'll be his people, and he himself, God with them, will be their God. He will wipe away every tear from their eyes. There will no longer be death. There will no longer be mourning, crying, pain because the old order has passed away.\" And then the one sitting on the throne said, \"Look, I'm making everything new.\" Also, he said, \"Write, these words are true and they're trustworthy.\" And he said to me, \"It's done. I am the A and the Z, the beginning and the end. To anyone who is thirsty, I myself will give water free of charge from the fountain of life. He who ws the victory will receive these things. I will be his God and he will be my son. Moving on to Revelation 22. Next, the angel showed me the river of the water of life sparkling like crystal flowing from the throne of God in a bl. And between the main street and the river was the tree of life, producing 12 kinds of fruit, a different kind every month. The leaves of the tree were for healing the nations. No longer will there be any curses. The throne of God and of the Lamb will be in the city and his servants will worship him. They will see his face and his name will be on their foreheads. Night will no longer exist. So they will need neither the light of a lamp nor the light of the sun because Adonai God will shine upon them and they will reign as kings forever and ever. Do I get an amen for that? Hey, that's how I feel about it."
+    },
+    {
+      "id": "5",
+      "title": "福音所及的範圍",
+      "englishTitle": "The reach of the gospel",
+      "blocks": [
+        {
+          "id": "r13-5-1",
+          "type": "paragraph",
+          "text": "各位，今天一開課我就帶大家繞這一圈，是因為我們談到福音、想到福音，往往把它想得太狹窄了。我們從教會的角度去想，覺得就是得救，然後待每個人都好。嗯，有些人是這麼想的。我們也會想到怎樣才能取得某個團體的會員資格。當然，我們也想到死後可以上天堂，用不著去另外那個地方。"
+        },
+        {
+          "id": "r13-5-2",
+          "type": "paragraph",
+          "text": "可是福音偉大得多，涵蓋的範圍也廣得多。福音影響一切存在的事物，因為亞當的罪和隨之而來的死亡咒詛影響了一切存在的事物。"
+        },
+        {
+          "id": "r13-5-3",
+          "type": "paragraph",
+          "text": "難怪動物的血靠著神的恩典，確實能在有限的範圍內為人的罪贖罪，公牛和山羊的血卻沒辦法真的按下宇宙的重設鍵。獻羊和牛為祭所流的血，不能為我們帶來一個全新的創造過程，基督的血卻能。事實上，已經做到了。隨著這件事一步步實現，福音正在帶我們進入一個全新的創造，在那裡，連犯罪的可能都沒有。"
+        },
+        {
+          "id": "r13-5-4",
+          "type": "paragraph",
+          "text": "既然不可能有罪，也就不可能有死亡和衰敗。正因如此，保羅才非把這好消息帶給全世界不可，自己付出多大代價都在所不惜。我們也該有這股迫切的心。想想看，在一個幾乎沒什麼可盼望的世界裡，這是多麼給人盼望的信息啊！"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "11:36–14:16",
+      "en": "See folks, I took us on this route to open our lesson today because too much we speak of and think of the gospel in a much too limited way. We think of it in church terms. We think of it as getting saved and then being nice to everybody. Well, some of us we think of it in terms of how one gain gains membership to a group. And of course, we think of it in terms of when we die, we get to go to heaven instead of that other place. But the gospel is far greater. It's much more expansive than that. The gospel affects everything that exists because Adam's sin and the resultant curse of death affects everything that exists. It is no wonder that that while on a limited basis and by God's grace the blood of animals could indeed atone for human sins but the blood of bulls and goats could not literally push the reset button on the universe. The sacrificial blood of sheep and cattle could not bring us an entirely new creation process, but Christ's blood could. In fact, it did. And as it plays out, the gospel is in the process of bringing us to an entirely new creation where sin isn't even a possibility. And since sin isn't possible, then neither is death and decay. This is why Paul was driven to take this good news to the world at any personal cost. And it's why we should be driven as well. I mean, what a message of hope in a world that has precious little to hope for."
+    },
+    {
+      "id": "6",
+      "title": "重讀羅馬書五章12至21節",
+      "englishTitle": "Reading Romans 5:12–21",
+      "blocks": [
+        {
+          "id": "r13-6-1",
+          "type": "paragraph",
+          "text": "我們再讀一遍羅馬書第五章的一部分，從第12節讀到章末。用《猶太人全本聖經》（Complete Jewish Bible）的，請翻到第1407頁。"
+        },
+        {
+          "id": "r13-6-2",
+          "type": "quote",
+          "text": "事情是這樣的。罪藉著一個人進了世界，死亡又藉著罪進來。就這樣，死亡遍及全人類，因為人人都犯了罪。妥拉（Torah）頒布以前，世上確實已經有罪。可是沒有妥拉的時候，罪就不算為罪。然而，從亞當到摩西，死亡一直作王，連那些犯罪的方式跟亞當直接違抗明令不盡相同的人，也在死亡的權下。在這一點上，亞當預表了那將要來的一位。"
+        },
+        {
+          "id": "r13-6-3",
+          "type": "quote",
+          "text": "可是白白的恩賜和過犯不同。如果因一個人的過犯，許多人就死了，那麼神的恩典，就是耶穌亞彌賽亞這一個人所賜的恩惠，豈不更豐豐富富地臨到許多人嗎？"
+        },
+        {
+          "id": "r13-6-4",
+          "type": "quote",
+          "text": "不，白白的恩賜跟一個人犯罪所帶來的結果不同。從一個罪人而來的是審判，帶來了定罪。白白的恩賜卻是在許多過犯之後來的，帶來了無罪的宣判。如果因一個人的過犯，死亡就藉著那一個人作了王，那麼那些領受這滿溢的恩典，就是領受被算為義這份禮物的人，豈不更要藉著耶穌亞彌賽亞這一個人，在生命中作王嗎？"
+        },
+        {
+          "id": "r13-6-5",
+          "type": "quote",
+          "text": "換句話說，正如一次過犯使所有人都被定罪，一次義行也照樣使所有人都被算為義。正如因為一個人的悖逆，許多人成了罪人，照樣，因為另一個人的順服，許多人也將成為義人。"
+        },
+        {
+          "id": "r13-6-6",
+          "type": "quote",
+          "text": "妥拉加入進來，為要使過犯增多。可是罪在哪裡增多，恩典就在那裡增多得更多。這一切的發生，是要使恩典藉著使人被算為義而作王，正如罪藉著死亡作王一樣，好讓人藉著我們的主耶穌亞彌賽亞得永生。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "Torah（תורה）音譯「妥拉」。a quitt 依上下文按 acquittal 譯為「無罪的宣判」。"
+      ],
+      "timestamp": "14:16–16:55",
+      "en": "Let's reread a portion of Romans chapter 5. We're going to start at verse 12 and go to the end. page 1407 if you have a complete Jewish Bible. Here's how it works. It was through one individual that sin entered the world and through sin death. And in this way, death passed through to the whole human race in as much as everyone sinned. Now, sin was indeed present in the world before Torah was given. But sin is not counted as such when there is no Torah. Nevertheless, death ruled from Adam until Moses, even over those whose sinning was not exactly like Adam's violation of a direct command. In this, Adam prefigured the one who was to come. But the free gift is not like the offense. For if because of one man's offense, many died, then how much more has God's grace, that is, the gracious gift of one man, Yeshua the Messiah, overflowed to many? No, the free gift is not like what resulted from one man's sinning. For from one sinner came judgment that brought condemnation. But the free gift came after many offenses, and it brought a quitt. For if because of the offense of one man, death ruled through that one man, how much more will those receiving this overflowing grace, that is the gift of being considered righteous, rule in life through the one man, Yeshua, the Messiah. In other words, just as as it was through one offense that all people came under condemnation, so it is through one righteous act that all people come to be considered righteous. For just as through the obed disobedience of the one man, many were made sinners, so also through the obedience of the other man, many will be made righteous. And the Torah came into the picture so that the offense would proliferate. But where sin proliferated, grace proliferated even more. All this happened so that just as sin ruled by means of death, so also grace might rule through causing people to be considered righteous, so that they might have eternal life through Yeshua, the Messiah, our Lord."
+    },
+    {
+      "id": "7",
+      "title": "沒有妥拉，罪就不算為罪？",
+      "englishTitle": "Is sin counted without Torah?",
+      "blocks": [
+        {
+          "id": "r13-7-1",
+          "type": "paragraph",
+          "text": "在第12節，保羅告訴我們原罪的影響，死亡起初是怎樣進入人類，甚至可能進入宇宙，又是怎樣傳開的。它是因著僅僅一個人，就是亞當，做錯了一件事而來的。"
+        },
+        {
+          "id": "r13-7-2",
+          "type": "paragraph",
+          "text": "可是到了第13節，保羅談罪和妥拉的關係，又回到一種比較少談神學、比較講邏輯和理性的論證方式。先跟大家說一聲，今天我說「妥拉」和「摩西律法」（Law of Moses），這兩個詞多少會交替著用。"
+        },
+        {
+          "id": "r13-7-3",
+          "type": "paragraph",
+          "text": "他說：「按簡單的邏輯就知道，神把妥拉賜給摩西以前，人類早就存在很久了。那麼，如果告訴我們什麼是罪的唯一根據就是摩西律法，從亞當到摩西之間，還沒有摩西律法的那段日子又怎麼算呢？」"
+        },
+        {
+          "id": "r13-7-4",
+          "type": "paragraph",
+          "text": "保羅說，是啊，摩西以前世上當然就有罪了。說真的，誰能認真跟你爭這一點呢？可是他接著說了一句我覺得相當令人費解的話。其實，讀到這裡，許多優秀而坦誠的聖經註釋家都會說，羅馬書第五章餘下的部分非常難懂，有些地方語意不明，對保羅的話可以有不只一種合理的理解。"
+        },
+        {
+          "id": "r13-7-5",
+          "type": "paragraph",
+          "text": "保羅在第13節說："
+        },
+        {
+          "id": "r13-7-6",
+          "type": "quote",
+          "text": "可是沒有律法的時候，罪就不算為罪。"
+        },
+        {
+          "id": "r13-7-7",
+          "type": "paragraph",
+          "text": "沒有妥拉。什麼？這是什麼意思？我還以為保羅在第一、二章就已經把道理講清楚了呢！當時有沒有摩西律法，外邦人對律法是否一無所知，都無關緊要。因為從亞當起，人人都知道的自然律（natural law）已經明明白白告訴我們，神的是非標準是什麼，神要人怎樣，又不要人怎樣。"
+        },
+        {
+          "id": "r13-7-8",
+          "type": "paragraph",
+          "text": "所以有一種妥拉，姑且說是一種律法，跟摩西律法有別，歷世歷代全人類都要拿這把尺來衡量。因此，人人都可能在神面前犯罪，神審判他們也完全公正。嘿，亞當可沒有摩西律法！可是他的罪改變了世界的本質。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "16:55–20:18",
+      "en": "So in verse 12, Paul tells us about the effects of the original sin and how death was initially introduced into humanity, possibly into the universe and how it propagates. It came through the wrong deed of merely one man, Adam. But in verse 13, Paul returns to less of a theological, more of a logical, rational argument about sin in relation to the Torah. Now, just so you know, I'm going to use the terms Torah and the law of Moses somewhat interchangeably today. He says, \"Simple logic tells us that mankind existed a long time before God gave the Torah to Moses. So if it is the law of Moses that is the sole source of what tells us what sin is then what about that time in between Adam and Moses when there was no law of Moses. And Paul says yes of course sin was in the world before Moses. I mean, how could anybody seriously argue that point? However, he goes on to say something, I think, rather confusing. In fact, it's at this point that many good, honest Bible commentators will say that the remainder of Romans chapter 5 is very difficult and it contains some ambiguities that could allow us to legitimately understand Paul's words in more than one way. So Paul says to in verse 13, \"But sin is not counted as sin when there is no law.\" No Torah. What? And what does that mean? See, I thought back in chapters in 1 and two that Paul had made his case. It doesn't matter whether the law of Moses was in existence or whether Gentiles didn't have any knowledge of the law. Because the natural law that is known to all human beings from Adam onward tells us plainly God's standard of right and wrong. what God wants, what he doesn't want from human beings. Thus, there exists a kind of a Torah, let's say a kind of a law that's not the law of Moses against which all humanity in all eras are measured. And so, all humans can sin before God and rightfully be judged by God. Hey, Adam didn't have the law of Moses. Yet his sin changed the nature of the world."
+    },
+    {
+      "id": "8",
+      "title": "把這句話推到底，會怎麼樣？",
+      "englishTitle": "Where does that reasoning lead?",
+      "blocks": [
+        {
+          "id": "r13-8-1",
+          "type": "paragraph",
+          "text": "這裡我們得小心。保羅說，哪裡沒有律法、沒有妥拉，罪就不能算為罪。我們不能把這話套得太死，也不能把它用到所有情況上，尤其不能用現代西方人的思維去理解它。可惜我們大家偏偏都有這種思維。"
+        },
+        {
+          "id": "r13-8-2",
+          "type": "paragraph",
+          "text": "保羅有幾句話引出了一些相當可疑的基督教教義，這就是其中一句。我承認這句話確實難懂。基督教界大多數人誤解了這句話，於是把下面這個說法當成教會裡不證自明的道理。既然沒有摩西律法就不可能有罪，那麼，今天的猶太人該有多傻，古時那些以色列人又該有多傻、走得多偏，居然真的去遵行摩西律法！因為他們只要拒絕遵行，就可以免得犯罪了。"
+        },
+        {
+          "id": "r13-8-3",
+          "type": "paragraph",
+          "text": "你猜怎麼著？對基督徒來說就更是如此了。照這個說法，我們作信徒的只要拒絕了解摩西律法，什麼都別去知道，就可以保證不犯罪了。好，要是這樣，非基督徒的處境豈不更好？他們對律法當然一無所知。這些不信的人既然不知道律法，又怎能違背呢？所以他們根本不可能犯罪，對吧？"
+        },
+        {
+          "id": "r13-8-4",
+          "type": "paragraph",
+          "text": "那麼，既然他們因為對律法一無所知就不能犯罪，那些根本不存在的罪，又何必由基督來贖呢？我希望你們看得出來，這種教義就像行刑隊圍成一圈，朝自己人開槍。這再明顯不過了，保羅在這裡無論想說什麼，肯定都不是這個意思。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "20:18–22:37",
+      "en": "Now, we have to be careful here not to take Paul's statement that where there is no law, no Torah, then sin can't be counted as sin. can't take that too rigidly or too universally nor especially from can we take it from a modern western mindset which unfortunately we all have. See this statement is one of a few that Paul makes that has resulted in some pretty dubious Christian doctrines. A misunderstanding of this admittedly difficult statement of Paul has caused the bulk of Christianity to make it a church axiom since without the law of Moses then there can be no sin. Therefore, just how dumb the Jews are today and how dumb and misguided those Israelites of old must have been to have actually followed the law of Moses. Because if they had just refused to follow it, they could have avoided sinning. And guess what? It's even more so for Christians. I mean, by believers refusing to know anything about the law of Moses, we are supposedly made safe from sinning. Well, if that's the case, then non-Christians have it even better. They certainly don't know anything about the law. So, these non-believers can't possibly sin because they don't know the law in order to disobey it, right? Then if they can't sin because they don't know anything about the law, why would their non-existent sins need to be atoned for by Christ? And I hope you see that such a doctrine is essentially a circular firing squad. I mean, it's self-evident that whatever it is that Paul intends here, it's certainly not that"
+    },
+    {
+      "id": "9",
+      "title": "同一個 nomos，三種意思",
+      "englishTitle": "Three meanings of nomos",
+      "blocks": [
+        {
+          "id": "r13-9-1",
+          "type": "paragraph",
+          "text": "那他可能是什麼意思呢？我要告訴你們我的看法，但也就只是我的看法。往下講的時候，我免不了要穿插一些解釋。"
+        },
+        {
+          "id": "r13-9-2",
+          "type": "paragraph",
+          "text": "我們碰上的問題，一部分在於希臘文裡沒有一個專指「妥拉」的詞。要表達一條法律、一項規定，甚至只是一個沿用已久的習俗，希臘文通常偏愛用同一個詞。那個希臘字就是 nomos（νόμος）。Nomos。"
+        },
+        {
+          "id": "r13-9-3",
+          "type": "paragraph",
+          "text": "從一段話的上下文我們知道，有時候保羅說律法，說 nomos，特指摩西律法，就是妥拉。可是另一些時候，他說律法，講的是猶太律法，哈拉卡（Halakhah）。還有些時候，他用一模一樣的詞 nomos，描述的是我們每個人裡面都有的神的律法，無論外邦人還是猶太人都有。這就是猶太教與基督教傳統後來所稱的自然律。"
+        },
+        {
+          "id": "r13-9-4",
+          "type": "paragraph",
+          "text": "所以保羅用希臘字 nomos，至少有三種合理的意思。可以是摩西律法，可以是自然律，也可以是猶太律法。"
+        },
+        {
+          "id": "r13-9-5",
+          "type": "paragraph",
+          "text": "說實在的，我很納悶，保羅怎麼沒覺得有必要多加一兩個字，幫讀者分清這三種可能？雖然偶爾他也這麼做。我只能猜，他大概以為上下文已經交代清楚了。又或者，他這些信向來都是送到會堂去的，當時信徒就在會堂聚集，所以他想當然地認為，猶太人自然會明白他的意思，有必要的話，也會解釋給那些同樣來會堂、參加會眾聚會的外邦信徒聽。"
+        },
+        {
+          "id": "r13-9-6",
+          "type": "paragraph",
+          "text": "我還認為，很可能有許多時候，保羅自己心裡也沒把摩西律法和猶太律法分得那麼清楚。身為法利賽人，對於許多已經成為傳統的拉比釋法，他很自然就會接受，認為解得對。所以他用不著那麼精確地交代，自己講的究竟是聖經原文，還是對聖經的解釋。在他心裡，兩者實在太接近了，明白嗎？未必需要分開。"
+        },
+        {
+          "id": "r13-9-7",
+          "type": "paragraph",
+          "text": "然而，自第二世紀末以來，外邦基督徒在教義上就有一種反對猶太人、也反對摩西律法的傾向。順帶一提，第四世紀教會還把這種傾向定成了法律。結果，保羅每逢用到「律法」這個詞，希臘文 nomos，幾乎一律被解作摩西律法。尤其當人們覺得保羅對律法的某句話帶有貶意時，更是如此。"
+        },
+        {
+          "id": "r13-9-8",
+          "type": "paragraph",
+          "text": "接下來我要用我自己的話，把我理解的保羅的意思轉述給你們聽。"
+        },
+        {
+          "id": "r13-9-9",
+          "type": "paragraph",
+          "text": "然後再解釋為什麼我會這麼想。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "Holoca 依語境按 Halakhah（הלכה）理解，rabbitic 按 rabbinic 理解，2n 按 second 理解。原文字形為譯註所補。"
+      ],
+      "timestamp": "22:37–26:44",
+      "en": "So, what might he mean? I'm going to give you my opinion, but that's all it is. It's my opinion. I'll necessarily have to pepper in some explanation as we go along here. Part of what we're dealing with is that there is no Greek word for Torah. And there is just one Greek word typically favored to express a law or a regulation or even just an established custom. That word in Greek is nomos. Nomos. Now we know from the context of a passage that sometimes when Paul speaks of law nomos, he speaks specifically about the law of Moses, the Torah. But at other times when he speaks of the law, he's speaking of Jewish law, Holoca. And yet at other times when he employs that same exact term, Nomos, it's used to describe the law of God that all men have within us, Gentile or Jew, what Judeo-Christianity has come to call the natural law. So when the Greek word nomos is used by Paul, it can legitimately mean at least three different things. The law of Moses or the natural law, or it can mean Jewish law. Now, I'm baffled, frankly, as to why Paul didn't see the need to insert a word or two to help his readers differentiate between those three possibilities, although he occasionally does. I can only guess that he assumed that the context made it plain or that because these letters of his always were sent to synagogues where the believers in his day gathered. Then he took it for granted that the Jews would naturally understand his meaning and if necessary explain it to the believing Gentiles who also attended these synagogues and their congregational meetings. Now I think it's also highly likely that many times in Paul's own mind he did not make a strong distinction between the law of Moses and Jewish law. As a Pharisee, he would have easily accepted as correct many of the rabbitic interpretations of the law that had become traditions. So there was no need to be too terribly precise to say whether he was speaking directly about holy scripture or about an interpretation of the holy scripture. In his mind, they were too close together, all right, to necessarily separate. However, because since the late 2n century, there has been a doctrinal bent by gentile Christians against Jews and also against the law of Moses. A bent by the way that the church made into law in the 4th century. Then whenever the term whenever Paul uses the term lawn nomos in Greek, it is nearly always interpreted to mean the law of Moses. This is especially so when a statement about the law is seen as Paul saying something negative about it. So, I'm going to use my own words to paraphrase what I think it is that Paul is meaning. Then I'll explain why I think that's so."
+    },
+    {
+      "id": "10",
+      "title": "摩西以前，神有沒有頒過命令？",
+      "englishTitle": "Divine law before Moses",
+      "blocks": [
+        {
+          "id": "r13-10-1",
+          "type": "paragraph",
+          "text": "我想他說的是這個意思："
+        },
+        {
+          "id": "r13-10-2",
+          "type": "quote",
+          "text": "摩西律法頒布以前，世上確實已經有罪。可是沒有神所定的律法，罪就不算為罪。"
+        },
+        {
+          "id": "r13-10-3",
+          "type": "paragraph",
+          "text": "換句話說，保羅說，摩西以前就有罪，這是不言而喻的。所以按理說，當時必定已經有神的律法，即使那些律法並非出自摩西律法。為什麼作這個推斷呢？因為如果神沒有定下任何律法，那就真的沒辦法犯罪了。罪的定義就是違反神的律法嘛！"
+        },
+        {
+          "id": "r13-10-4",
+          "type": "paragraph",
+          "text": "可憐的亞當。神只給了亞當一條律法：「不准吃那果子。」就這麼一條。他偏要反抗。神給他的那唯一一條律法，他違反了。亞當犯了罪。"
+        },
+        {
+          "id": "r13-10-5",
+          "type": "paragraph",
+          "text": "從羅馬書第一章開始，保羅一直在解釋，罪不只牽涉違反摩西律法，也牽涉違反自然律，或違反神可能直接給某個人的任何一道命令。保羅剛剛舉的例子就是亞當。亞當當然沒有摩西律法，可是神親口向亞當頒了一條神聖的律法：「那棵分別善惡樹上的果子，你可不許吃！」他違反了那條律法。結果怎麼樣？死亡就進了世界。"
+        },
+        {
+          "id": "r13-10-6",
+          "type": "paragraph",
+          "text": "所以，儘管歷史上很長一段時期沒有摩西律法，並不表示當時沒有神的律法。人違反了那些律法，無論是誰、在什麼時候，都算為罪。正如保羅先前解釋的，這就是為什麼全人類，豈止猶太人，都可能犯罪，因而承受神的忿怒。"
+        },
+        {
+          "id": "r13-10-7",
+          "type": "paragraph",
+          "text": "所以，違反自然律，甚至違反一條專門只給某個人的特別律法，對犯罪的人來說，跟違反摩西律法一樣致命。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "本段開頭的引文是課堂上對羅 5:13 的意譯。"
+      ],
+      "timestamp": "26:44–29:28",
+      "en": "So, I think what he was saying is sin was indeed present in the world before the law of Moses was given. But sin is not counted as sin when there is no divine law. In other words, Paul is saying that it's self-evident that there was sin before Moses. So logically, there had to be laws of God in existence even if those laws didn't come from the law of Moses. Now, this assumption is because if there weren't any laws of God, there truly was no way to sin. I mean, the very definition of sin is breaking God's laws. Poor Adam. Adam was given one law. Don't eat the fruit. That's it. He rebelled. He broke the one law that God gave him. Adam sinned. And since Romans chapter 1, Paul has been explaining that sin is not only associated with the violations of the law of Moses. Sin is also associated with violations of the natural law or any direct law that God might give a person. Paul has just used the example of Adam who certainly didn't have the law of Moses. And yet by a divine law that God directly pronounced to Adam, don't you eat that fruit of the tree of knowledge of good and evil, he broke that law. What happened? It brought death into the world. So even though there was a long time of history where there was no law of Moses, that does not mean there weren't any laws of God in existence. And when a human broke those laws, any human at any time, it was counted as sin. And as Paul explained earlier, that's why all human beings, not just Jews, are liable to sinning and thus to experiencing God's wrath. So the sin of violating the natural law or even a special law just directed at only one person is just as deadly for the sinner as it is for violating the law of Moses."
+    },
+    {
+      "id": "11",
+      "title": "保羅在跟誰辯論？",
+      "englishTitle": "Paul’s imagined opponent",
+      "blocks": [
+        {
+          "id": "r13-11-1",
+          "type": "paragraph",
+          "text": "保羅為什麼在第13節說了那麼一句叫今天的我們摸不著頭腦的話？因為他談的是亞當和摩西之間，還沒有摩西律法這回事的那段時期。他是在回答那個假想的辯論對手（straw man）。從羅馬書一開頭，他就一直在跟這個人辯論。這位假想的對手得出了一個錯誤的結論：「可是，沒有摩西律法，人就不可能犯罪。根本不可能！」"
+        },
+        {
+          "id": "r13-11-2",
+          "type": "paragraph",
+          "text": "結果你知道嗎？這還真是保羅時代主流猶太教的信念。你知道這回事嗎？他們就是這麼信的。保羅當然再清楚不過了。他之所以反駁這個想法，是因為這跟他對福音的神學理解相牴觸。"
+        },
+        {
+          "id": "r13-11-3",
+          "type": "paragraph",
+          "text": "我認為，第14節在很大程度上印證了我對第13節用意的理解。保羅說，亞當親自從神領受了一道直接給他的命令，卻違反了它。從亞當而出的全人類也各按自己的方式繼續犯罪，因而經歷死亡。"
+        },
+        {
+          "id": "r13-11-4",
+          "type": "paragraph",
+          "text": "可是人不可能犯下跟亞當一模一樣的罪，因為人已經不准再住在那座園子裡，那棵禁樹就在園中。所以，人違反的必定是一些大家共有、神沒有明說的律法。照保羅的措辭，這些罪人「犯罪的方式跟亞當直接違抗明令不盡相同」。"
+        },
+        {
+          "id": "r13-11-5",
+          "type": "paragraph",
+          "text": "第14節結尾，保羅說亞當預表了後來要來的一位。他暗指的就是基督。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "29:28–31:44",
+      "en": "So, the reason that Paul said what he said in verse 13, something so confusing to us in our time, it's because he's talking about the period of time in between Adam and Moses before there was such a thing as the law of Moses. He was addressing the straw man that he's been debating with since the beginning of Romans. And Paul's straw man has incorrectly surmised, \"But sin is impossible without the law of Moses. It's impossible.\" And as it turns out, that actually was the belief within mainstream Judaism of Paul's day. Do you know that? That's what they believed. Paul, of course, then was acutely aware of it. and he was refuting that thought because it went against his theology concerning the gospel. Now verse 14 I think goes a long way towards validating my opinion about the intent of verse 13. That is Paul says that even though Adam received a direct a personal commandment from God that he violated, the entire human race that came from Adam continued sinning in each in his own way and so experienced death. Yet, humans couldn't possibly have committed the same sin Adam did because humans were no longer allowed to live in the garden where the forbidden tree was located. Thus, there had to be some common unspoken divine laws that humans violated. Or as Paul phrases it, the sinners were those whose sinning was not exactly like Adam's violation of a direct command. Paul ends verse 14 by saying that Adam prefigured someone who would come later. Paul is alluding to Christ."
+    },
+    {
+      "id": "12",
+      "title": "亞當怎樣預表基督？",
+      "englishTitle": "Adam as a figure of Christ",
+      "blocks": [
+        {
+          "id": "r13-12-1",
+          "type": "paragraph",
+          "text": "可是到了第15節，保羅才剛說完亞當預表基督，隨即又把話說得細一點，說即便如此，亞當跟耶穌亞還是有差別的。你看，保羅就是常做這種事，把研究聖經的學者逼瘋了。"
+        },
+        {
+          "id": "r13-12-2",
+          "type": "paragraph",
+          "text": "他說，耶穌亞白白賜下的禮物，這禮物是什麼？義。這義跟亞當所犯的過犯不同。他說，因一個人做了一件壞事，許多人死了。然而，因另一個人耶穌亞做了一件好事，神的恩典臨到了同樣多的人。"
+        },
+        {
+          "id": "r13-12-3",
+          "type": "paragraph",
+          "text": "又因一個人做了一件壞事，每一個人都在法庭上被判了死刑。然而，因一個人做了一件好事，人就可以獲得法庭的赦免。更妙的是，這赦免還是白白送給你的禮物。"
+        },
+        {
+          "id": "r13-12-4",
+          "type": "paragraph",
+          "text": "所以在第17節，保羅說，死亡和罪既是親兄弟，亞當的罪就開了門，讓死亡的權勢進來，統治全人類。可是耶穌亞死在十字架上，使神得以把義白白賜給罪人，這就開了門，讓生命的權勢進來，統治人類。這樣，亞當帶來的死亡權勢，就由耶穌亞帶來的生命權勢抵消了。"
+        },
+        {
+          "id": "r13-12-5",
+          "type": "paragraph",
+          "text": "要弄懂保羅這番話要把我們帶到哪裡，有一點值得留意。雖然他起先說亞當預表基督，到頭來他拿來比較的兩邊卻截然相反。亞當帶來審判，耶穌亞帶來義。亞當帶來死亡，耶穌亞帶來生命。相似之處只在於，這兩個人都使許多別的人身上發生了這一切。這兩個人帶來的結果卻正好相反。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "31:44–34:25",
+      "en": "Yet in verse 15, after just saying that Adam preffigured Christ, Paul nuances his statement by saying that even so, there are differences between Adam and Yeshua. See, these are the kinds of things that Paul does that drives Bible academics crazy. He says that the free gift from Yeshua, what is that free gift? Righteousness. righteousness is not like the offense that Adam committed. He says that because of the bad deed of one man, many have died. However, from the good deed of a different man, Yeshua, God's grace has come to just as many. And that because of the bad deed of one man, every human being has been judicially condemned to death. However, because of the good deed of one man, a judicial pardon is available. Even more, that pardon is a free gift. So, in verse 17, Paul says that because death and sin are blood brothers, Adam's sin opened the door for the dominion of death to enter in and rule over all of mankind. However, because God offers the free gift of righteousness to sinners, made possible by Yeshua's death on the cross, then this has opened the door for the dominion of life to enter in and rule over mankind. So, the Adam caused dominion of death gets counteracted by the Yeshua caused dominion of life. The point to notice from the perspective of trying to understand where Paul's going with this is that even though he said first says that Adam prefigured Christ, it is not a comparison of like for like that Paul winds up making, but rather it's quite a stark contrast. Adam caused judgment. Yeshua caused righteousness. Adam caused death. Yeshua caused life. Other than the comparison that two human men caused all these things to happen to many other humans, what is produced from these two men are opposite results."
+    },
+    {
+      "id": "13",
+      "title": "讀保羅的信，要留意他在對誰說話",
+      "englishTitle": "Reading Paul’s letters in context",
+      "blocks": [
+        {
+          "id": "r13-13-1",
+          "type": "paragraph",
+          "text": "往下講以前，我想說明保羅的幾個特點。你們或許已經漸漸察覺了，這也許對你個人研讀聖經有幫助。"
+        },
+        {
+          "id": "r13-13-2",
+          "type": "paragraph",
+          "text": "保羅說起話來往往比較隨意，像跟人聊天。所以他常常先說一句相當大膽，我看甚至有點冒失的話，然後再稍微往回收一點。他知道自己可能說過頭了那麼一丁點，忽然發覺自己正朝一個原本沒打算去的方向走。"
+        },
+        {
+          "id": "r13-13-3",
+          "type": "paragraph",
+          "text": "還有，他談一個信仰問題、一項神的原則，或神學上的某個題目，裡頭可能有好幾個複雜的面向，他卻只挑一兩個出來強調，其他的完全不碰。研讀聖經的人要是讀得不夠全面，就可能以為保羅強調的那一兩面就是這問題或原則的全部，或至少只有那一兩面值得重視。其實並非如此。"
+        },
+        {
+          "id": "r13-13-4",
+          "type": "paragraph",
+          "text": "我的結論是，他選擇強調哪一點，完全取決於他在跟誰說話，以及他具體想把什麼事講明白。保羅認定，凡讀他信的人都跟收信的會眾有直接關係，無論是在以弗所（Ephesus）、哥林多（Corinth），還是羅馬（Rome）。他這樣設想很合理。"
+        },
+        {
+          "id": "r13-13-5",
+          "type": "paragraph",
+          "text": "儘管制度化的教會把他的信當成某種普遍性的神學宣言和教導，套用在所有基督徒身上，適用於任何處境，事實卻差得遠了。幾百年來，神學家一直主張，保羅的信合起來，就是他有意精心構建、條理分明的一套基督教神學體系。我完全不同意。這裡根本就不是這麼回事。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "34:25–37:10",
+      "en": "Now, before we go further, I want to explain some things about Paul that you may have already been picking up on, and perhaps it'll help you in your personal study. Paul tends to communicate in a somewhat casual conversational style. So, it's not unusual for him to make a rather bold, I think even brash statement and then walk it back a little bit because he knows he may have gone just a tad overboard and he's found himself suddenly heading a direction he really didn't intend to go. He also tends to discuss discuss a faith issue or or a God principle or an area of theology that might have several complex aspects to it, but he highlights only one or two of the aspects and he doesn't confront the other aspects at all. Without a more thorough reading, it can seem to Bible students that those one or two aspects Paul highlights are the only aspects of that particular issue or principle that exists or perhaps are the only aspects of any importance. Even though that's not the case, my conclusion is that this highlighting he does has everything to do with whom he's talking to and what the specific agenda is he's trying to communicate. Paul rightly assumes that anyone reading his letters is directly associated with the congregation to whom he's writing whether it's at Ephesus or Corenth or Rome and despite what the institutional church has done with his letters that is to to make them out to be some kind of general theological proclamations and teachings applicable to all Christians in all circumstances. That's far from the case. And for centuries, the assertion of theologians has been that when taken together, Paul's letters are his intentional organized system of Christian theology that Paul is carefully crafting. And I thoroughly deny that that's the case. That is not what's going on here."
+    },
+    {
+      "id": "14",
+      "title": "「所有人」還是「許多人」？",
+      "englishTitle": "All people or many?",
+      "blocks": [
+        {
+          "id": "r13-14-1",
+          "type": "paragraph",
+          "text": "到了第18節，他又解釋一件光在這一段就已經講過兩三次的事。他說，正如一次過犯、一樁罪，就是亞當的原罪，使全人類都落在定罪之下，照樣，藉著一次義行，就是耶穌亞走上十字架，所有人，聽清楚，他說「所有人」，都可以被算為義。"
+        },
+        {
+          "id": "r13-14-2",
+          "type": "paragraph",
+          "text": "他用的字眼涵蓋面非常廣，可是同時他處理的問題又非常窄。譬如說，因著這一次義行，想來就是耶穌亞的義行，所有人都能被算為義。這話就不符合事實。他把亞當這個模式套得過頭了一點。典型的保羅！"
+        },
+        {
+          "id": "r13-14-3",
+          "type": "paragraph",
+          "text": "亞當的罪確實把死亡帶給了在他以後來到世上的所有人。可是要說基督的犧牲把義帶給了所有人，那就絕對不對。又是典型的保羅，他剛剛又說了一句大膽的話，稍微說過頭了一點。所以到了第19節，他開始把話往回收。"
+        },
+        {
+          "id": "r13-14-4",
+          "type": "paragraph",
+          "text": "第19節他說，因一個人亞當的悖逆，許多人成了罪人。照樣，因一個人耶穌亞的順服，許多人將成為義人。等一等！他剛剛才說，基督的犧牲使所有人都成了義人。現在卻是「許多人」。怎麼回事？保羅就是保羅嘛！這就是他的風格。"
+        },
+        {
+          "id": "r13-14-5",
+          "type": "paragraph",
+          "text": "他喜歡用隱喻和類比，也順著他那個時代的作風，為了讓話更有力，措辭上就像詩人那樣自由發揮一下。我絲毫沒有貶低保羅的意思。我沒有批評他，也沒說保羅靠不住。"
+        },
+        {
+          "id": "r13-14-6",
+          "type": "paragraph",
+          "text": "我是說，聖經有那麼多位作者，最不該做的就是單挑保羅的一句話出來，立成教會的教義。因為他很可能對那個題目還有話要說。你知道嗎？下一回他再談這件事，說法又會不一樣。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "第18節朗讀時是 come to be considered righteous，解說時改說 may be considered righteous。兩處按各自措辭翻譯。finning 疑為 fitting。"
+      ],
+      "timestamp": "37:10–40:07",
+      "en": "So in verse 18 when he explains something he's already addressed two or three times just in this section. He says that just as it was one offense, one sin that brought all human beings under condemnation, Adam's original sin. So it is that with one righteous act, Yeshua going to the cross, that all people all people he says may be considered righteous. He is speaking using very sweeping words but at the same time he's dealing with a very narrow issue. For instance, saying that because of this righteous act presumably of Yeshua, all people can be considered righteous. That's simply not true. He has taken the Adam pattern a little too far. Typical Paul. And while it is true that Adam's sin indeed brought death to all people who would come after him, it is definitely not true that Christ's sacrifice brings righteousness to all people. So again, typical Paul, he just made another bold statement. He's gone overboard a little bit. And so in verse 19, he starts to walk his statement back. In verse 19, he says that through the disobedience of one man, Adam, many were made sinners. So through the obedience of one man, Yeshua, many will be made righteous. Wait a minute. Just a second ago, he said all people were made righteous by Christ's sacrifice. Now it's many. What happened? It is simply Paul being Paul. It's just his style. and he loves to use metaphors and analogies and and and finning for his era. He takes some poetic liberties to make it impactful. I'm in no way denigrating Paul. I'm not criticizing him. I'm not saying Paul's suspect. I'm saying that of the many writers of the Bible, Paul is the last one. We should be plucking out one of his statements and making it into a church doctrine. because very likely he'll have more to say on that topic. And you know what? He's going to say something different about it next time."
+    },
+    {
+      "id": "15",
+      "title": "兩節經文，兩種教義",
+      "englishTitle": "Two verses and two doctrines",
+      "blocks": [
+        {
+          "id": "r13-15-1",
+          "type": "paragraph",
+          "text": "第18、19節恰好就是我所說的絕佳例子。有些宗派偏愛第18節，於是說，照保羅的神學，全世界，每一個人，無一例外，都已經因基督的死蒙了救贖。就這麼回事。只不過有些人意識到自己蒙了救贖，有些人沒有。"
+        },
+        {
+          "id": "r13-15-2",
+          "type": "paragraph",
+          "text": "這其實是天主教會和其他一些教會當中的一種理解。教宗方濟各（Pope Francis）不久前特別強調過這一點，若干年前教宗若望保祿二世（Pope John Paul II）也曾強調過。下面引一段若望保祿二世的話："
+        },
+        {
+          "id": "r13-15-3",
+          "type": "quote",
+          "text": "在聖靈裡，每一個人，所有的人，都藉著基督的十字架和復活，成了神的兒女，有分於神的性情，成為承受永生的後嗣。所有人都蒙了救贖。所有人都蒙召來分享耶穌基督的榮耀，無分語言、種族、國家或文化。"
+        },
+        {
+          "id": "r13-15-4",
+          "type": "paragraph",
+          "text": "所有人，每一個人！可是對那些偏重第19節的宗派來說，只有一部分人會得救，其餘的人不會。得救的人好像參加了一場天上的抽獎，給選中了，或者說，神預定了他們要得救。這是加爾文（Calvin）所持的一項信條。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "教宗引文與宗派立場依課堂轉述翻譯，未另行核對原始文獻。"
+      ],
+      "timestamp": "40:07–41:43",
+      "en": "Now, in verses 18 and 19, they are a perfect example of what I'm talking about. Some denominations prefer verse 18. So they say Paul's theology is the entire world, every last human being has been redeemed by Christ's death. Period. It's just that only some realize their redemption, some don't. This is actually an understanding within the Catholic Church among other churches and it was emphasized by Pope Francis fairly recently and Pope John Paul II some years ago. Here's a quote from Pope John Paul II. In the Holy Spirit, every individual, all people have become through the cross and resurrection of Christ, children of God, partakers in the divine nature and heirs to eternal life. All are redeemed. All are called to share in the glory of Jesus Christ without any distinction of language, race, nation, or culture. All everybody. However, to those denominations that prefer to lean on verse 19, then it is only some people who will be saved. The remainder won't be. The saved were in some heavenly lottery and they were elected or they were predestined by God to be saved. This is a precept that Calvin held."
+    },
+    {
+      "id": "16",
+      "title": "從整封信讀到猶太文化背景",
+      "englishTitle": "The letters and Paul’s Jewish background",
+      "blocks": [
+        {
+          "id": "r13-16-1",
+          "type": "paragraph",
+          "text": "你看，讀聖經任何一卷書，無論談什麼主題，讀哪一段經文，都得看緊接著的上下文，再看範圍更廣的脈絡。這一點至關重要，否則我們很可能迷失方向，得出錯誤的結論。讀使徒保羅的話尤其如此。"
+        },
+        {
+          "id": "r13-16-2",
+          "type": "paragraph",
+          "text": "我們得看整章，還得看他寫的整卷書、整封信。有時候甚至得把保羅所有的書信放在一起看，才能歸納出他在某一項原則上真正的神學觀點。"
+        },
+        {
+          "id": "r13-16-3",
+          "type": "paragraph",
+          "text": "有時我們得時刻牢記，雖然他是基督親自揀選、奉差遣到外邦人中去的使徒，他自己可不是外邦人。照保羅對自己的描述，他依然是猶太人中的猶太人，法利賽人中的法利賽人。他像猶太人一樣思考。你知道為什麼嗎？因為他就是猶太人！他從小在那個文化裡長大。他用猶太教的宗教觀念思考，因為他是在耶路撒冷（Jerusalem）猶太教的頂尖學府，迦瑪列（Gamaliel）的學院裡受訓的。"
+        },
+        {
+          "id": "r13-16-4",
+          "type": "paragraph",
+          "text": "保羅沒辦法鑽進外邦人的腦袋裡，因為他自己並不是外邦人。的確，身為散居海外的猶太人（Diaspora Jew），他跟外邦人來往時比較自在，對外邦人也多了那麼一點包容，這是住在聖地（Holy Land）的猶太人所沒有的。可是就連保羅直接對外邦人講話，他也用猶太人的觀念和用語來溝通，因為他就是這樣一個人。"
+        },
+        {
+          "id": "r13-16-5",
+          "type": "paragraph",
+          "text": "所以我們始終得從保羅身上那份猶太文化特質去理解他。要知道，他有些特別難懂、含意不明的話，很可能是當時猶太文化裡人人常用的說法，意思卻已經失傳了。這就是為什麼讀保羅的信既引人入勝，又叫人洩氣，沿路還坑坑洞洞的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "Corenth、Gumleiel 按 Corinth、Gamaliel 譯。at the count 為未完語句。"
+      ],
+      "timestamp": "41:43–44:23",
+      "en": "See, it's critical in all Bible books to look at the immediate but then also the broader context of what's being said on any particular subject or within any particular passage or we can find ourselves losing our bearings and coming up with some some incorrect conclusions. It is especially so with the Apostle Paul. We must not only look at at an entire chapter, but rather an entire book letter that he's written. Sometimes we even have to look to all of Paul's letters as a whole to distill his actual theology on any given principle. At times we must keep at the forefront of our minds that even though he was Christ's personally chosen apostle to the Gentiles, he was not a Gentile. Paul was still a Jew of Jews and a Pharisee of Pharisees according to his own description of himself. He thought like a Jew. You know why he was a Jew? That was his cultural upbringing. He thought in the religious terms of Judaism because he was trained at the elite school of Judaism in Jerusalem at the count at the academy of Gumleiel. Paul couldn't get into the mind of a gentile because he wasn't one. Indeed, because he was a diaspora Jew, he did have a have certain social comfort level with he had a little bit of tolerance for Gentiles that Holyland Jews didn't have. But even when Paul is directly addressing Gentiles, he uses Jewish thoughts and terms to communicate because that's who he was. See, we must always understand Paul within his Jewish cultural character and recognize that some of the especially difficult and ambiguous things he says are very likely Jewish cultural expressions commonly used in his day, but whose meanings have become lost to history. This is what makes reading Paul both fascinating and frustrating and fraught with POS potholes."
+    },
+    {
+      "id": "17",
+      "title": "妥拉來了，過犯反倒增多？",
+      "englishTitle": "Why would offenses increase?",
+      "blocks": [
+        {
+          "id": "r13-17-1",
+          "type": "paragraph",
+          "text": "現在到了第20節，保羅開始把前面說的話攏在一起，歸結出一個結論，為的是確立一項教義。我先告訴你們，他到目前為止談摩西律法的這番話，會讓大多數猶太讀者大吃一驚，也會讓他們覺得受了侮辱。他筆下的妥拉可不怎麼光彩。"
+        },
+        {
+          "id": "r13-17-2",
+          "type": "paragraph",
+          "text": "毫無疑問，他就是有意要震撼他們。你要是溫溫和和、說話處處圓融，哪裡震撼得了人？反正保羅也實在不擅長那一套。"
+        },
+        {
+          "id": "r13-17-3",
+          "type": "paragraph",
+          "text": "他說，神之所以制定摩西律法，又選在那個時候把律法賜給以色列（Israel），目的就在於使人得罪神的過犯增多。我們用的《猶太人全本聖經》裡有個字 proliferate，說罪會大量增多。其他英文譯本用 increase（增加）或 abound（多起來）。希臘字是 pleonazō（πλεονάζω）。Pleonazō。"
+        },
+        {
+          "id": "r13-17-4",
+          "type": "paragraph",
+          "text": "這個字的意思是多得不得了，極其大量地增加。這個詞表示增長的幅度極大。然而保羅說，為了抵消律法所造成的罪的大幅增長，主要使恩典更大幅度地增長，增到比罪還高的地步。"
+        },
+        {
+          "id": "r13-17-5",
+          "type": "paragraph",
+          "text": "保羅又來了！他又說了一句大膽、冒失的話，基本上把妥拉的目的和作用範圍縮減了。妥拉這部猶太人敬奉的古老聖書，給他這麼一說，就算本身沒有毛病，也成了個大半只有負面作用的東西。律法非但沒有帶來義，反倒使罪和咒詛暴增到聞所未聞的地步。"
+        },
+        {
+          "id": "r13-17-6",
+          "type": "paragraph",
+          "text": "我的意思是，按羅馬書讀到這裡為止保羅的說法，妥拉簡直就像一匹特洛伊木馬（Trojan horse）。還是神送給自己選民的一匹特洛伊木馬！"
+        },
+        {
+          "id": "r13-17-7",
+          "type": "paragraph",
+          "text": "可是第21節說，這一切都在神的計畫之內，為要讓恩典取代罪和死亡，成為世界的統治者。耐人尋味的是，這帶來罪的妥拉反倒引來更多恩典。恩典使神把更多人算為義，到最後，他們全都得著永生。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕 playonazo 按希臘文詞典形 πλεονάζω（pleonazō）標示。詞義強度依講道保留。"
+      ],
+      "timestamp": "44:23–47:13",
+      "en": "So now in verse 20 Paul starts to pull it together. He pulls together what he's been saying into a conclusion which is for the purpose of establishing a doctrine. I'm going to tell you in advance that what he has been saying about the law of Moses would have been shocking. It would have been insulting to most of his Jewish readers. He has put the Torah in a less than stellar light. Now, no doubt he intended to shock them. You don't shock people by being gentle and diplomatic, something which Paul would have been ills suited for anyway. So he says that the reason that the law of Moses was created by God then given to Israel when he gave it was so that offenses against God would increase. Now where we find the word proliferate in our complete Jewish Bible, sin would proliferate or increase or abound. In other English versions, the Greek word has playonazo playonazo. See now this word means to superabound, to increase super abundantly. It is a word that indicates an extreme amount of growth. However, says Paul, to counteract the super amount of increase of sin that the law would produce, the Lord would super increase grace to an even higher level. Paul's done it again. He has made a bold, brash statement that essentially reduces the purpose and the scope of the Torah. The Jews venerated an ancient holy book to something mostly negative, if not intrinsically faulty. And rather than causing righteousness to come about, the law causes sins and curses to explode to unheard of levels. I mean, to hear Paul tell it thus far in the book of Romans, the Torah is akin to a Trojan horse. It's a Trojan horse sent by God to his chosen people. Yet says verse 21, this is all part of God's plan for grace to overtake sin and death as the ruler of the world. And this Torah that causes sin, ironically, brings on more grace. The grace causes more people to be righteous by God. And in the end they all wind up with eternal life."
+    },
+    {
+      "id": "18",
+      "title": "「要選擇生命」與人心的悖逆",
+      "englishTitle": "Choose life and the human inclination",
+      "blocks": [
+        {
+          "id": "r13-18-1",
+          "type": "paragraph",
+          "text": "首先，這整段話用了很強的誇張手法。同時，保羅也確實如實而準確地說明了一個非常複雜的題目當中很窄的一面。這個題目就是妥拉，就是律法。保羅知道，任何認真研讀過妥拉的人也知道，你們研讀過的都知道，神把妥拉賜給祂的子民，是要賜福給他們。經文明明這麼說。這也是神賜給祂子民的一份生命的禮物。妥拉裡一遍又一遍地說："
+        },
+        {
+          "id": "r13-18-2",
+          "type": "quote",
+          "text": "要選擇生命！"
+        },
+        {
+          "id": "r13-18-3",
+          "type": "paragraph",
+          "text": "第二，保羅談起賜下妥拉的目的，說得再怎麼誇張，再怎麼負面，畢竟揭露了一個關乎人性的大道理。人家越告訴我們哪件事不許做，哎呀，我們就越想去做！"
+        },
+        {
+          "id": "r13-18-4",
+          "type": "paragraph",
+          "text": "一長串這個要做、那個不許做的規條，不知怎麼就是能讓我們裡面作惡的傾向活躍起來。凡是神不願意我們做的，我們裡面作惡的傾向偏要去做。反過來也一樣。"
+        },
+        {
+          "id": "r13-18-5",
+          "type": "paragraph",
+          "text": "律法藉著一條條細節和說明，把神對我們生活的旨意全面揭示出來。自然律原來只是籠統地說，如今摩西律法把一切講得明明白白。我們的行為、我們的心思，現在都無處可藏了，因為律法毫不含糊。我們用不著猜自己做得對不對，摩西律法講得很清楚。列出來的除了各條律法，還有神為違反各條律法所定的刑罰。"
+        },
+        {
+          "id": "r13-18-6",
+          "type": "paragraph",
+          "text": "從這個意義上說，律法使罪增多了。律法把我們生命中的罪揭露出來，讓我們看見罪的真面目。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "47:13–49:32",
+      "en": "Now first all this is a great piece of hyperbole. It is also Paul speaking truthfully and accurately about one narrow aspect of a very complex subject, the Torah, the law. He knows as does anyone as do you know who have seriously studied the Torah. The Torah was given as a blessing. Specifically says so, and as a gift of life by God to his people. It's repeated over and over within the Torah. Choose life. Second, as exaggerated and negative as Paul has made his comment about the purpose of the Torah, nonetheless, it exposes a great truth about humanity. It is that the more we're told not what to what not to do, man, the more we want to do it. There is something about long list of dos and don'ts that just energizes our evil inclinations. Our evil inclinations want to do whatever it is that God does not want us to do and vice versa. The law in its detail, in its explanation, comprehensively reveals God's will for our lives. The generality of that natural law, now it's given way to the explicitness of the law of Moses. There's no hiding now from our behavior or our thoughts because there's no ambiguity with the law. We don't have to wonder if we're doing right or wrong. The law of Moses makes it clear. Not only are the laws set out, so are the God- ordained penalties for breaking those laws. So in that sense, the law increases sins. The law exposes sin in our lives for what it truly is."
+    },
+    {
+      "id": "19",
+      "title": "那麼，我們該多犯罪嗎？",
+      "englishTitle": "Should we sin more?",
+      "blocks": [
+        {
+          "id": "r13-19-1",
+          "type": "paragraph",
+          "text": "可是保羅這麼直衝衝地一說，也讓他那位假想的辯論對手有了個印象。那人憋不住了，非說出來不可。"
+        },
+        {
+          "id": "r13-19-2",
+          "type": "paragraph",
+          "text": "難道保羅真的是說，基本上我們犯罪越多，神給的恩典就越多嗎？難道保羅真在暗示，犯罪是件好事，因為罪能增添恩典？這麼說，多犯點罪好讓恩典有用武之地，讓更多恩典有用武之地，叫神因此得到更多榮耀，簡直就成了我們宗教上的本分了？神把妥拉賜給摩西和以色列，就是為了這個。你看，就這麼簡單。"
+        },
+        {
+          "id": "r13-19-3",
+          "type": "paragraph",
+          "text": "還不只如此，照同一套推理走下去，神的選民一下子就處在極其不利的地位了。神把他們從埃及（Egypt）救出來，在西奈山（Mount Sinai）把祂的妥拉賜給他們，要求他們遵行。他們一遵行，卻發現自己的處境比那些沒領受妥拉的外邦人危險得多。"
+        },
+        {
+          "id": "r13-19-4",
+          "type": "paragraph",
+          "text": "說到底，照保羅剛才講的邏輯，誰最有可能面臨神忿怒的危險？是沒有律法的人，還是有律法的人？如果妥拉的全部目的就是要製造更多的罪，那麼遵行妥拉有什麼好處？神為什麼要這樣對待以色列呢？"
+        },
+        {
+          "id": "r13-19-5",
+          "type": "paragraph",
+          "text": "看來保羅給自己挖了個好深的坑。下星期我們開始讀第六章，看看他怎麼從坑裡爬出來。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "Mount Si 依出埃及與頒賜妥拉的上下文譯作西奈山。"
+      ],
+      "timestamp": "49:32–51:35",
+      "en": "But Paul in his brashness has also created an impression in his straw man that is just bursting to come out. Can Paul really be saying that essentially the more we sin, the more grace God gives? I mean, can Paul really be implying that sin is a good thing? Because it increases grace that it is practically our religious duty to sin more so that grace can be applied. More grace can be applied and therefore God gets even more glory. That's why God gave Torah to Moses and Israel. See, it's just as simple as that. But even more, according to the same line of reasoning, suddenly God's chosen people have been put at a horrible disadvantage. God rescues them from Egypt. He gives them his Torah on Mount Si. He demands that they obey it. And when they do, they find themselves in a much more dangerous position than the Gentiles who weren't given the Torah. I mean, after all, by Paul's logic that he's expressed, who is the most exposed to the danger of God's wrath? The people who do not have the law or the people who do? I mean, if the entire purpose of the Torah is to create more sin, well, what's the benefit of following the Torah? Why would God even do that to Israel? I mean, Paul seems to have dug himself into a deep hole. Next week, we'll begin chapter 6 and see how he digs himself out."
+    },
+    {
+      "id": "20",
+      "title": "片尾資訊",
+      "englishTitle": "Closing announcement",
+      "blocks": [
+        {
+          "id": "r13-20-1",
+          "type": "paragraph",
+          "text": "想收看更多扎實研讀聖經的教導，跟湯姆・布拉德福德一起重新認識神的話，今天就請上網或透過串流電視收看 Torah Class，或下載 Torah Class 手機應用程式。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "51:35–51:47",
+      "en": "For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Torah Class today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ]
+}
