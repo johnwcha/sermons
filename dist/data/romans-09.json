@@ -1,0 +1,940 @@
+{
+  "id": "romans-09",
+  "title": "羅馬書第九課｜你自己的義救不了你",
+  "englishTitle": "Your Righteousness Can't Save You · Romans 3:1–24",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-09.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 3:1–24",
+  "sourcePrefix": "romans-09/",
+  "translationFile": "source/romans-09/Romans-09-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "以色列蒙揀選，還要面對審判嗎？",
+      "englishTitle": "Israel’s election and judgment",
+      "blocks": [
+        {
+          "id": "r09-1-1",
+          "type": "paragraph",
+          "text": "上次我們才剛剛講到《羅馬書》第三章，這星期要接著講。在重讀第三章以前，請大家記住，保羅在做什麼？至少在第三章開頭幾節，他是在為以色列蒙揀選、成為神分別出來的子民這件事辯護。"
+        },
+        {
+          "id": "r09-1-2",
+          "type": "paragraph",
+          "text": "第三章只是第二章的延續。這裡根本就不該分章，這麼一分，把保羅的思路完全打斷了。第三章一開頭，保羅就問："
+        },
+        {
+          "id": "r09-1-3",
+          "type": "quote",
+          "text": "那麼，猶太人有什麼優勢呢？"
+        },
+        {
+          "id": "r09-1-4",
+          "type": "paragraph",
+          "text": "這個問題為保羅接下來的論證鋪了路。無論他在第二章說過什麼，以色列過去是、現在是、將來也仍是神分別出來的子民。所以，猶太人和外邦人不論有多少共同之處，都無損於以色列在主面前的特殊地位。"
+        },
+        {
+          "id": "r09-1-5",
+          "type": "paragraph",
+          "text": "另一方面，耶和華（Yhovah）分別出來的子民領受了神所立的約，也正式確認了這些約，這才使他們有別於其他人。可是，這並沒有把他們跟其餘的人類分隔得那麼徹底，讓他們可以免去全人類共同的命運。他們仍會犯罪，因而仍要經歷神的忿怒。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "中英文小標為編排所加。時間取自字幕，末尾標至最後一句的起點。標題範圍依附件，課中另朗讀第三章全文。字幕「set aart」按 set apart 翻譯。"
+      ],
+      "timestamp": "00:03–01:50",
+      "en": "We barely got started on Romans chapter 3 last time and this week we're going to continue it. Now, before we reread Romans 3, I want you to please keep in mind that what Paul is doing, at least for the first few verses of of Romans 3, is defending Israel's election as God's set aart people. Romans chapter 3 is only a continuation of chapter 2. There never should have been a chapter break here as a completely disrupts the flow of Paul's thought pattern. Paul's opening words of chapter 3 are then what advantage has the Jew? Now, this question is what sets the stage for Paul to make the argument that Israel was, is, and shall remain God's set aart people despite what he may have said in chapter 2. So, whatever commonality Jews and Gentiles may share does not diminish Israel's special standing before the Lord. On the other hand, Yhovah's set apart people having received uh and ratified covenants from God that makes them set apart does not so this does not so totally separate them from the rest of humanity that they are considered exempt from the shared fate of the human race. they are still liable to sin and therefore to experience God's wrath."
+    },
+    {
+      "id": "2",
+      "title": "律法在信徒生活中的地位",
+      "englishTitle": "The place of the Law",
+      "blocks": [
+        {
+          "id": "r09-2-1",
+          "type": "paragraph",
+          "text": "整章裡，我們看見保羅跟我們一樣，竭力要說清楚律法，也就是摩西律法，在信徒生活中究竟居於什麼地位。猶太信徒、外邦信徒都包括在內。"
+        },
+        {
+          "id": "r09-2-2",
+          "type": "paragraph",
+          "text": "我們之所以這麼費力，真正的原因倒不在於基督來臨以後，律法在敬拜以色列之神的人生活中的地位有了改變，因為根本沒有改變。問題出在第二聖殿時期的猶太教裡，律法的地位和用途已遭扭曲，人們使用律法已經偏離了神的本意。"
+        },
+        {
+          "id": "r09-2-3",
+          "type": "paragraph",
+          "text": "耶書亞（Yeshua）的登山寶訓，很大一部分就是要恢復摩西律法真正的目的和含義。耶書亞無意改革律法本身，也無意把律法重新塑造一番。事實上，祂一開始就直截了當地說，律法連最微小的一點也不會改變。要到什麼時候呢？到天地過去的時候。"
+        },
+        {
+          "id": "r09-2-4",
+          "type": "paragraph",
+          "text": "祂要改革的是猶太人的宗教，也就是猶太教，因為猶太教誤用了律法，也誤解了律法。從許多方面來看，保羅也正是在做這件事。他想讓人從正確的角度看待律法，回到律法一向的本意。自從被擄到巴比倫（Babylon）以來，幾百年間，人訂的種種規條使律法變了質，遭到顛覆，也有些扭曲了。"
+        },
+        {
+          "id": "r09-2-5",
+          "type": "paragraph",
+          "text": "傳統，Haka，越來越快地滲透進來。到最後，我們聽見耶書亞在《馬太福音》15:7–9 說："
+        },
+        {
+          "id": "r09-2-6",
+          "type": "quote",
+          "text": "你們這些偽善的人哪！……指著你們說預言，說得對極了。這百姓嘴唇尊敬我，心卻遠離我。他們敬拜我也是徒然，因為他們把人訂的規條當作教義來教導人。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕作「Haka」，可能指 Halakhah（הֲלָכָה，哈拉卡）。太 15:7 的英文在「was right」前缺主詞，譯文以省略號標示。"
+      ],
+      "timestamp": "01:50–04:26",
+      "en": "Throughout this chapter, we see see Paul struggling as we do to define the place of the law, meaning the law of Moses within the lives of believers, Jew and Gentile. But the real reason for this struggle is not so much that the law's place in the lives of worshippers of the God of Israel has changed due to Christ's advent because it hasn't. The reason for the struggle is because the place and purpose of the law within second temple Judaism had become corrupted and it was now not being utilized as God had intended. Yeshua's sermon on the mount was largely about recovering the true purpose and meaning of the law of Moses. Yeshua was not trying to reform or to recast the law itself. In fact, he stated straight away that not the tiniest speck of the law would change till when heaven and earth passed away. Rather, he was trying to reform the religion of the Jews, Judaism, that was misusing and misunderstanding the law. In many ways, that's what Paul is trying to do. He is trying to put the law into proper perspective as it was always intended because it had become deluded and subverted and kind of twisted over the centuries since the Babylonian exile and this was as a result of man-made rules and regulations. tradition Haka had crept in at an everinccreasing rate until finally we hear Yeshua say in Matthew 15 7-9 you hypocrites was right when he prophesied about you these people honor me with their lips but their hearts are far away from me their worship of me is useless because they teach man-made rules as as if they were doctrines."
+    },
+    {
+      "id": "3",
+      "title": "先放下從前學錯的東西",
+      "englishTitle": "Unlearning what we have been taught",
+      "blocks": [
+        {
+          "id": "r09-3-1",
+          "type": "paragraph",
+          "text": "講到這裡，我們看到保羅在《羅馬書》裡教導一些神的基本原則，尤其是羅馬（Rome）的猶太信徒，照理早就該知道了。可是他們信奉的猶太教把人訂的教義和這些原則交織在一起，把神的原則扭曲了，以致他們原先相信的許多東西，都得先丟掉，保羅才有辦法教他們神的真理。"
+        },
+        {
+          "id": "r09-3-2",
+          "type": "paragraph",
+          "text": "說來諷刺，這正是二十一世紀基督教的處境。教會把神的話和數以百計的人為教義混在一起，再加上西方新興的政治正確，一般平信徒幾乎已經無從分辨是非真假了。"
+        },
+        {
+          "id": "r09-3-3",
+          "type": "paragraph",
+          "text": "所以，這責任就落在少數幾個人身上。他們得挺身而出，重新確立神最基本的原則。怎麼做呢？就是重新確立神的話，照著它原來的樣子，把它當作唯一可靠的真理來源。正如保羅所發現的，信徒得先把許多學錯的東西放下，神的光才能照進來，除去我們錯誤的信念。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "04:26–06:10",
+      "en": "So up to now in the book of Romans, we find Paul teaching some basic God principles that the believing Jews of Rome especially should have already known. But their Judaism had distorted these God principles by intertwining them with man-made doctrines such that they had to unlearn much of what they believed. This was before Paul could even teach them the divine truth. Ironically, this is precisely the place that we find Christianity in the 21st century. The church has so mixed God's word with the hundreds of doctrines of men supplemented supplemented by the new political correctness of the west to the point that for the average layman it is nearly impossible to disting to distinguish truth from error. So it falls to a few individuals to step forward and try to reestablish God's most basic principles by reestablishing God's word just as it is as the only reliable source of truth and just like what Paul discovered. There is much unlearning that must come about among believers before godly illumination can take place and and rid us of our false beliefs."
+    },
+    {
+      "id": "4",
+      "title": "重讀《羅馬書》第三章",
+      "englishTitle": "Reading Romans 3",
+      "blocks": [
+        {
+          "id": "r09-4-1",
+          "type": "paragraph",
+          "text": "好，我們再讀一遍《羅馬書》第三章。手邊有《猶太人全本聖經》（Complete Jewish Bible）的，請翻到第 1404 頁。《羅馬書》第三章。第三章。"
+        },
+        {
+          "id": "r09-4-2",
+          "type": "quote",
+          "text": "那麼，猶太人有什麼優勢呢？受割禮有什麼價值呢？各方面都大有好處！首先，神把祂親口所說的話託付給了猶太人。"
+        },
+        {
+          "id": "r09-4-3",
+          "type": "quote",
+          "text": "那麼，他們當中有些人不忠，又怎麼樣呢？難道他們的不忠會抵銷神的信實嗎？絕無可能！就算人人都說謊，神仍是真實的。正如《塔納赫》（Tanakh）所說：「神啊，好讓你的話證明你是對的，當你受審時，你也必勝訴。」"
+        },
+        {
+          "id": "r09-4-4",
+          "type": "quote",
+          "text": "可是，如果我們的不義反倒凸顯神的義，我們該怎麼說呢？神向我們發怒，難道祂就不義了嗎？我這裡用的是一般人的說法。絕無可能！不然，神怎能審判世界呢？"
+        },
+        {
+          "id": "r09-4-5",
+          "type": "quote",
+          "text": "可是你說：「假如因為我的謊言，神的真實更加彰顯，祂也得到更大的榮耀，那麼，為什麼單單因為我是個罪人，我就要受審判呢？」乾脆說「那我們就作惡，好讓善從中產生」豈不更好？有人就這樣毀謗我們，硬說我們講過這種話。這些人受審判，實在公道。"
+        },
+        {
+          "id": "r09-4-6",
+          "type": "quote",
+          "text": "那麼，我們猶太人的處境更好嗎？也不盡然。因為我已經提出指控，所有人，無論猶太人或外邦人，都受罪支配。正如《塔納赫》所說："
+        },
+        {
+          "id": "r09-4-7",
+          "type": "quote",
+          "text": "「沒有一個義人，連一個也沒有。沒有人明白，沒有人尋求神。人人都偏離了正路，一同變得毫無用處。沒有一個人行善，連一個也沒有。他們的喉嚨是敞開的墳墓，舌頭用來欺騙，嘴唇底下藏著毒蛇的毒液。滿口都是咒罵和苦毒。他們的腳奔跑去流人的血。所到之處，盡是毀滅和悲慘。平安（shalom）的路，他們不認識。他們眼中毫無對神的敬畏。」"
+        },
+        {
+          "id": "r09-4-8",
+          "type": "quote",
+          "text": "再者，我們知道，妥拉（Torah）所說的一切，都是對生活在妥拉規範之下的人說的，好堵住每一張口，讓全世界都顯出理當受神定罪。因為在祂眼中，沒有一個活人會因循著律法主義的方式遵守妥拉的誡命而被算為義。妥拉真正的作用，是讓人看見自己罪有多深。"
+        },
+        {
+          "id": "r09-4-9",
+          "type": "quote",
+          "text": "但如今，神使人在祂眼中成為義人的方法，已經在妥拉以外清楚顯明了，雖然妥拉和先知書也都為此作見證。這義來自神，藉著彌賽亞耶書亞的信實，臨到一切持續信靠的人。"
+        },
+        {
+          "id": "r09-4-10",
+          "type": "quote",
+          "text": "無論猶太人或外邦人，都沒有分別，因為人人都犯了罪，人人都達不到配得神稱許的地步。靠著神的恩典，人人都白白獲賜在祂面前被算為義的身分，這是藉著彌賽亞耶書亞所完成的救贖，把我們從罪的奴役中贖了出來。"
+        },
+        {
+          "id": "r09-4-11",
+          "type": "quote",
+          "text": "神把耶書亞擺在人面前，藉著祂甘願流血犧牲至死所顯的信實，使祂成為贖罪的祭（kapara）。這就證明了神的義，因為祂先前一直容忍，對人過去所犯的罪姑且放過，既沒有懲罰，也沒有赦免。這也證明祂在現今這世代的義，顯明祂自己是義的，也顯明祂就是那位根據耶書亞的信實使人成為義人的神。"
+        },
+        {
+          "id": "r09-4-12",
+          "type": "quote",
+          "text": "那麼，還有什麼可誇的呢？一點也沒有。是哪一種妥拉把誇口排除在外呢？是那種講究以律法主義的方式守規條的妥拉嗎？不，是講信靠的妥拉。所以我們認定，人蒙神算為義，根據的是信靠，跟以律法主義的方式遵守妥拉誡命毫無關係。"
+        },
+        {
+          "id": "r09-4-13",
+          "type": "quote",
+          "text": "難道神只是猶太人的神嗎？祂不也是外邦人的神嗎？是的，祂的確也是外邦人的神。因為你們也承認，神只有一位。所以，祂要根據信靠，算受割禮的人為義，也要藉著同樣的信靠，算未受割禮的人為義。"
+        },
+        {
+          "id": "r09-4-14",
+          "type": "quote",
+          "text": "那麼，照這樣說，我們因著信靠就廢掉妥拉了嗎？絕無可能！恰恰相反，我們確立了妥拉。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "06:10–11:20",
+      "en": "Well, let's reread Romans chapter 3. Go to page 1404 if you have a complete Jewish Bible. Romans chapter 3. Romans chapter 3. Then what advantage has the Jew? What's the value of being circumcised? Much in every way. In the first place, the Jews were entrusted with the very words of God. Now, if some of them were unfaithful, so what does their faithlessness cancel God's faithfulness? Heaven forbid. God would be true even if everyone were a liar. As the Tanakh says, so that you, God, may be proved right in your words and win the verdict when you are put in trial. Now, if our unrighteousness highlights God's righteousness, what should we say that God is unrighteous to inflict his anger on us? I'm speaking here the way people commonly do. Heaven forbid. Else how could God judge the world? But you say, \"If through my lie, God's truth is enhanced and it brings him greater glory, then why am I judged merely for being a sinner?\" Indeed, why not say as some people slander us by claiming we do say, well then let us do evil, so that good may come of it. Against them the judgment's a just one. So are we Jews better off? Not entirely. For I have already made the charge that all people, Jews and Gentiles alike, are controlled by sin. As the Tanakh puts it, there is no one righteous, not even one. No one understands. No one seeks God. All have turned away and at the same time become useless. There is no one who shows kindness. Not a single one. Their throats are open graves. They use their tongues to deceive. Vipers venom is under their lips. Their mouths are full of curses and bitterness. Their feet rush to shed blood. And in their ways are ruin and misery. And the way of shalom they do not know. There is no fear of God before their eyes. Moreover, we know that whatever the Torah says, it says to those living within the framework of the Torah, in order that every mouth may be stopped and the whole world be shown to deserve God's adverse judgment. For in his sight, no one alive will be considered righteous on the ground of legalistic observance of Torah commands. Because what Torah really does is to show people how sinful they are. But now quite apart from Torah, God's way of making people righteous in his sight has been made clear. Although the Torah and the prophets give their witness to it as well. And it is and it is a righteousness that comes from God through the faithfulness of Yeshua the Messiah to all who continue trusting. It makes no difference whether one is a Jew or a Gentile since all have sinned and all come short of earning God's praise by God's grace without earning it. All are granted the status of being considered righteous before him through the act redeeming us from our enslavement to sin that was accomplished by the Messiah Yeshua. Now God put Yeshua forward as the kapara for sin through his faithfulness in respect to his bloody sacrificial death. This vindicated God's righteousness because in his forbearance he had passed over with neither punishment nor remission the sins people had committed in the past and it vindicates his righteousness in the present age by showing that he is righteous himself and is also the one who makes people righteous on the grounds of Yeshua's faithfulness. So what room is there left for boasting? None at all. What kind of Torah excludes it? one that has to do with legalistic observance of rules. No, rather a Torah that has to do with trusting. Therefore, we hold the view that a person comes to be considered righteous by God on the ground of trusting, which has nothing to do with legalistic observance of Torah commandments? Or is God the God of the Jews only? Isn't he also God of the Gentiles? Yes, he is indeed the God of the Gentiles. Because as you will admit, God is one. Therefore, he will consider righteous the circumcised on the ground of trusting and the uncircumcised through that same trusting. Now, does it follow that we abolish the Torah by this trusting? Heaven forbid. On the contrary, we confirm Torah."
+    },
+    {
+      "id": "5",
+      "title": "猶太人「各方面」都有優勢？",
+      "englishTitle": "What advantage has the Jew?",
+      "blocks": [
+        {
+          "id": "r09-5-1",
+          "type": "paragraph",
+          "text": "我先提醒大家，我們在這裡看到的，特別是本章開頭保羅說話的方式，在猶太人的《塔木德》（Talmud）裡十分常見。保羅辯論起來像個拉比，因為他就是拉比。他的做法是先提出一個問題，再反駁先前的裁決，藉此找出正確的解答。這個解答隨後就成了教義或規條。"
+        },
+        {
+          "id": "r09-5-2",
+          "type": "paragraph",
+          "text": "所以，他一開始就問：「那麼，猶太人有什麼優勢呢？」這是回頭接著第二章講的，保羅在那裡解釋，猶太人和外邦人在神面前是平等的。照他到目前為止所說的一切看來，答案似乎應該是「嗯，沒什麼優勢」。沒想到，他的回答竟然是「各方面都大有好處」。"
+        },
+        {
+          "id": "r09-5-3",
+          "type": "paragraph",
+          "text": "保羅說，猶太人的優勢來自一個事實，就是神給了他們優先的地位，讓他們居首。這地位從哪方面看都有價值，都很重要。接著保羅開始解釋，這地位最重要的一面是什麼。他們領受了神的話，又受託看守、保存神的話。沒有別的國家、別的民族得過這樣的殊榮。"
+        },
+        {
+          "id": "r09-5-4",
+          "type": "paragraph",
+          "text": "聽到保羅說猶太人的優勢是「各方面都大有好處」，我們要按日常談話的語氣來理解，別把它當成神學上的絕對命題。我常聽見牧師或教聖經的人說，聖經裡的「全部」（all）就是全部，百分之百。才不是呢！在聖經裡，all 或 every 的意思是大部分、幾乎全部，或絕大多數。就是這個意思。這兩個詞原本就不求精確。凡是通則，總有例外。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "11:20–13:53",
+      "en": "Let me begin by reminding you that what we see here, especially at the opening of this chapter, is Paul speaking in a way that is quite familiar in the Jewish Talmud. Paul debates as a rabbi because he's a rabbi. His method is to present a problem and then argue against a previous ruling in order to arrive at the correct solution. The solution then becomes a doctrine or a regulation. So he begins the argument by asking the question then what advantage has the Jew? And this refers back to chapter 2 where Paul explains that Jews and Gentiles are equal before God. And rather surprisingly when it seems as though from everything he has said up to now that the answer to his question would be well no advantage. He answers the question much in every way. The Jews advantage says Paul stems from the reality that they have a Godestablished priority, a preeminence which in every respect is valuable and it's important. And then Paul begins to explain the most important aspect of this preeminence. They have received and were entrusted to keep and maintain the word of God. No other nation, no other people had received such an honor. Now when we hear Paul say that the Jews advantage is much in every way, we need to take that in a conversational sense and not as a theological absolute. Often I hear pastors or or Bible teachers say that in the Bible all means all 100%. No, it doesn't. In the Bible the terms all or every means mostly, almost entirely, or the vast majority. That's what it means. All and every are not meant to be precise terms. There will always be exceptions to the rule."
+    },
+    {
+      "id": "6",
+      "title": "人的不忠能抵銷神的信實嗎？",
+      "englishTitle": "Does unfaithfulness cancel God’s faithfulness?",
+      "blocks": [
+        {
+          "id": "r09-6-1",
+          "type": "paragraph",
+          "text": "然而，猶太人雖然有這麼大的干擾……我是說，這麼大的殊榮，替人類保管神的聖言，他們卻沒有盡到責任。保羅承認他們失職，在第三節又問了一個問題："
+        },
+        {
+          "id": "r09-6-2",
+          "type": "quote",
+          "text": "可是，如果以色列不忠，他們的缺乏信實會抵銷神對他們的信實嗎？"
+        },
+        {
+          "id": "r09-6-3",
+          "type": "paragraph",
+          "text": "朋友們，這個問題可是一觸即發。它牽涉到以色列究竟還是不是神特別的子民。神是不是因為他們背約就拋棄了他們？用神學界的話說，這就牽涉到取代論（supersessionism），也叫替代神學（replacement theology）。以色列是不是因為悖逆，就被外邦人的教會取代了？"
+        },
+        {
+          "id": "r09-6-4",
+          "type": "paragraph",
+          "text": "幾百年來，直到今天，制度化教會中有很大一部分對這個問題的回答都是斬釘截鐵的：「是的，的確如此！」要是教會當權的人肯再往下讀個兩節，認真看待那些話，那該多好。因為到了第四節，保羅就回答了他向這位假想對手提出的問題。他說，有些猶太人對神不忠，辜負了神，這當然絲毫不影響神對他們的信實。"
+        },
+        {
+          "id": "r09-6-5",
+          "type": "paragraph",
+          "text": "我們得弄清楚，這裡說神信實，指的是祂忠於自己與以色列所立的約。反過來說，以色列不忠，也正是因為他們沒有忠於這些約。"
+        },
+        {
+          "id": "r09-6-6",
+          "type": "paragraph",
+          "text": "所以，以色列雖然毀了自己那一方的承諾，神卻守住了祂那一方的承諾，而且一直守到今天。因此，這些約依然完整，依然有效。我指的是亞伯拉罕之約和摩西之約。是因為以色列守住了這些約嗎？他們沒守住。是因為神，這些約的保證人，守住了這些約。"
+        },
+        {
+          "id": "r09-6-7",
+          "type": "paragraph",
+          "text": "所以，以色列和猶太民族向來比外邦人享有的優勢，今天依然有效。外邦人並沒有取代猶太人成為神立約的子民。外邦人並不比猶太人佔優勢。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "13:53–16:47",
+      "en": "And yet, even with their great distraction, rather distinction as the keepers of God's oracles to mankind, the Jews failed in their obligations. And so Paul acknowledges this failure by asking yet another question in verse three. He asks, \"But if Israel was unfaithful, does that lack of faithfulness cancel God's faithfulness towards them?\" Now that my friends is a very volatile question because it involves the issue of whether Israel is still God's special people or has God abandoned them because they broke the covenant or in what theology circles what in theology circles is called supersessionism replacement theology due to their rebellion. and has Israel been replaced by the gentile church? Now, for centuries, including in our day, much of the institutional church answers this question with a resounding yes, it does. It would have been nice if third church authorities would have just read and taken seriously a couple of more verses because in verse four, Paul answers the question that he had asked this straw man. He says that if some Jews failed by being unfaithful to God, then this certainly does not affect God's faithfulness towards them. I mean, let's be clear that this faithfulness of God has to do with his being faithful to the covenants that he made with Israel. And conversely, Israel's unfaithfulness is based on their not being faithful to those same covenants. So while Israel broke their end of the deal, God kept his and he continues to keep it. Thus, the covenants remain intact and effective. The covenants of Abraham and Moses, not because Israel upheld them, they didn't. It's because God, the guarantor of those covenants, upheld them. Therefore, the advantage that Israel and the Jewish people have always enjoyed over Gentiles continues in force. Gentiles have not superseded Jews as God's covenant people. Gentiles do not have an advantage over Jews."
+    },
+    {
+      "id": "7",
+      "title": "「絕無可能！」的語氣有多強？",
+      "englishTitle": "Heaven forbid!",
+      "blocks": [
+        {
+          "id": "r09-7-1",
+          "type": "paragraph",
+          "text": "那麼，神對自己與以色列所立的約，已經收回了祂的信實嗎？保羅回答「絕無可能！」就這樣駁斥了假想對手的說法。"
+        },
+        {
+          "id": "r09-7-2",
+          "type": "paragraph",
+          "text": "希臘文裡，heaven forbid 這句話是 mē genoi……mē genoito（μὴ γένοιτο），直譯就是「願這事不要發生」。不過，我們實際上碰到的是一句希伯來慣用語，一用希臘文表達，語氣就淡了。"
+        },
+        {
+          "id": "r09-7-3",
+          "type": "paragraph",
+          "text": "幾課以前，我教過大家一個小竅門，有時能幫我們更深入了解新約希臘文字句背後的希伯來思想。辦法就是去看希臘文《七十士譯本》（Septuagint）。這是很早期就從希伯來文聖經，也就是舊約，翻出來的譯本。我們把希臘文跟舊約希伯來文並排比較，就能看出譯者選了哪個希臘字來譯舊約裡某個希伯來字。"
+        },
+        {
+          "id": "r09-7-4",
+          "type": "paragraph",
+          "text": "接著，我們可以仔細查那個希伯來字到底是什麼意思。這就告訴我們，對應的希臘字原意要人怎麼理解。知道了這一點，大致上，無論在舊約還是新約，凡是碰到同一個希臘字，我們都能這樣來理解。"
+        },
+        {
+          "id": "r09-7-5",
+          "type": "paragraph",
+          "text": "在舊約《七十士譯本》裡，譯者就是用 mē genoito 這幾個希臘字來翻譯希伯來語 kalala。Kalala，kalala，這話感情非常強烈，語氣非常重，表達的是極其強烈的否定。舊約裡，kalala 常譯成英文的 a curse on it（讓它受咒詛吧）或 away with it（把它拿走）。"
+        },
+        {
+          "id": "r09-7-6",
+          "type": "paragraph",
+          "text": "所以有些英譯本會說 God forbid 或 heaven forbid，因為這兩種英文說法都表達極強烈的否定。可是，真不好意思告訴大家，實際上「神」（God）、「天」（heaven）、「禁止」（forbid）這幾個字，原文一個也沒有。希臘文裡沒有。譯者只是想讓人看出保羅回答得有多斬釘截鐵。"
+        },
+        {
+          "id": "r09-7-7",
+          "type": "paragraph",
+          "text": "還有一點。在《塔木德》裡，一位拉比不同意另一位拉比提出的前提或作出的宗教裁決時，說這句話是拉比慣用的標準回答。所以我們讀到的，是保羅用大家熟悉的標準拉比方式在辯論。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕的「may genuito」按希臘文 μὴ γένοιτο 標音。字幕反覆作「kalala」，按語境可能指 חָלִילָה（ḥalilah，斷乎不可），正文保留字幕拼法。"
+      ],
+      "timestamp": "16:47–20:28",
+      "en": "So Paul refuts this straw man's suggestion by saying, \"Heaven forbid an answer to the question of whether God has rescended his faithfulness to the covenants that he had made with Israel.\" Now in Greek the term heaven forbid is may genu may genuito literally it translates to let it not be. However, what we're actually dealing with is a Hebrew idiom and it gets watered down when it gets expressed in Greek. Now, I showed you a little trick a few lessons ago to find out how we can in some cases better understand what the Hebrew thought is behind these Greek words of the New Testament. Now the trick is we go to the Greek Septuagent which is a a very early translation of the Hebrew Bible of the Old Testament and then we compare that Greek next to the Hebrew of the Old Testament and we can see which Greek word was chosen to translate a particular Hebrew word in the Old Testament. Next, we can investigate exactly what that Hebrew word meant, which tells us how it was meant for the Greek equivalent word to have been taken. Once we know that, we can apply it generally anywhere we find that same Greek word, Old Testament or New Testament. Now in the Septuagent, the Old Testament, it is the Greek words me genuito that are used to translate the Hebrew expression kalala. Kalala kalala is a very passionate, very strong expression of intense negativity. In the Old Testament, kalala is often translated to English as a curse on it or away with it. This is why you will see some English translations say God forbid or heaven forbid because in English those two terms are intensely negative. But in reality, sorry to tell you, the words God, heaven, and forbid aren't even there. They're not there in the Greek. It is merely an attempt to show just how emphatic of a response that Paul is making. And yet there's one other element. sayingalah is a standard rabbitic response in the Talmud for when one rabbi disagrees with the premise and relig or a religious ruling that another rabbi is established. So what we read is Paul arguing in a familiar standard rabbitical way."
+    },
+    {
+      "id": "8",
+      "title": "我為什麼改變了對第五節的看法",
+      "englishTitle": "Why I changed my mind about verse 5",
+      "blocks": [
+        {
+          "id": "r09-8-1",
+          "type": "paragraph",
+          "text": "第五節把我們捲進一個很有意思的神學漩渦。我先坦白告訴大家，最近的研究使我改變了看法。我以前對這段話所要傳達的意思，理解得跟現在不同。經文這樣說："
+        },
+        {
+          "id": "r09-8-2",
+          "type": "quote",
+          "text": "如果我們的不義凸顯了神的義，我們該怎麼說呢？神向我們發怒，難道祂就不義了嗎？"
+        },
+        {
+          "id": "r09-8-3",
+          "type": "paragraph",
+          "text": "我以前跟大多數聖經註釋家一樣，認為這裡講的神學原則是，人類缺乏公義到了極點，就必然顯出神的義何等深厚。於是保羅說，神向我們發怒，豈不是不義嗎？保羅的回答是：「絕無可能！果真如此，神怎能審判世界呢？」"
+        },
+        {
+          "id": "r09-8-4",
+          "type": "paragraph",
+          "text": "神學上一般都假定，神用我們的不義，用人類的不義，來證明祂自己的義。換個說法，人們通常以為保羅是在說，神多少容許人犯罪，好讓祂有個辦法向世人顯明祂究竟多麼公義。"
+        },
+        {
+          "id": "r09-8-5",
+          "type": "paragraph",
+          "text": "這可以說是相當標準的基督教教義，可是我不接受。因為神若必須容許人作惡，讓罪發生，才能證明祂自己的義，那麼，祂怎能回過頭來又為這些罪懲罰人呢？"
+        },
+        {
+          "id": "r09-8-6",
+          "type": "paragraph",
+          "text": "說到底，照這套神學推理，人類要是不犯罪，神就幾乎沒有辦法證明自己的義了。換個角度想，神的義就得拿人的義來作相對的衡量。這怎麼說都說不通。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "20:28–23:00",
+      "en": "Now verse five enters us into a fascinating theological whirlpool. And I will confess upfront that my recent research has caused me to change my mind on what I used to think this passage was conveying to us. The passage reads, \"Now if our unrighteousness highlights God's righteousness, what should we say? that God is unrighteous to inflict his anger on us. Now, along with most other Bible commentators, I used to believe that what is being said as a theological principle is that it is the extreme nature of humanity's lack of righteousness that necessarily demonstrates God's profound righteousness. Thus says Paul, would God be unrighteous to inflict his anger upon us? To which Paul answers, heaven forbid. If this was true, how could God judge the world? Now, the usual theological assumption is that God uses the unrighteousness of us, of mankind, to prove his own righteousness. Let me say it another way. It's regularly assumed that Paul is saying that God more or less allows people to sin in order that he has a means to show the world just how righteous he is. I mean, this is rather standard Christian doctrine, but I don't buy it because if God had to allow the wicked things to be done for sin to happen in order to prove his own righteousness, then how can he just turn around and punish man for committing the same sins? I mean after all according to this theological rationale if mankind didn't sin then God would have little way to prove his righteousness or in another way of thinking God's righteousness is to be measured relative to man's righteousness none of this works"
+    },
+    {
+      "id": "9",
+      "title": "保羅究竟在否定什麼？",
+      "englishTitle": "What is Paul rejecting?",
+      "blocks": [
+        {
+          "id": "r09-9-1",
+          "type": "paragraph",
+          "text": "在我看來，整個前提從根上就想錯了。這就解釋了，為什麼保羅不同意假想對手的裁決時，會用典型的拉比口吻回答：「絕無可能！」"
+        },
+        {
+          "id": "r09-9-2",
+          "type": "paragraph",
+          "text": "可是，他說「絕無可能」，究竟是針對什麼？他並沒有在回答神向人發怒算不算不義。他說「絕無可能」，針對的是這一整套推理。以為神的義只能按人類犯罪的程度成比例地確立起來，這個想法本身就錯了。"
+        },
+        {
+          "id": "r09-9-3",
+          "type": "paragraph",
+          "text": "他說完「絕無可能」，接著又說，我用自己的話來講，神若非得按人類不忠的程度來衡量自己的信實，祂怎麼能審判世界？這樣一來，衡量神的義就有了一把滑動的尺。人類不義的程度不停地變，那把尺也就跟著不停地移。"
+        },
+        {
+          "id": "r09-9-4",
+          "type": "paragraph",
+          "text": "保羅基本上是在說，以為神的信實必須靠人類的不忠來彰顯，這個念頭荒謬透頂。他說的就是這個意思。"
+        },
+        {
+          "id": "r09-9-5",
+          "type": "paragraph",
+          "text": "接下來第七節，他舉了個例子，讓人看出這有多荒謬。為了快一點，我用自己的話來說。假如我說謊，而我當了騙子，就把神的義抬高了，還記得那把滑動的尺吧？假如因為我說謊，神就得到更多讚譽和尊榮，那麼，我說謊讓神更加榮耀，為什麼我還得當罪人受罰呢？"
+        },
+        {
+          "id": "r09-9-6",
+          "type": "paragraph",
+          "text": "這邏輯夠扭曲吧？可這正是他要反駁的。經文說的正是這個意思。他說：「不，你們想想看。瞧，這樣一來，我犯罪豈不是對神有利嗎？」還有呢，我犯的罪越多，祂得的榮耀就越多。這買賣不是挺划算嗎？"
+        },
+        {
+          "id": "r09-9-7",
+          "type": "paragraph",
+          "text": "我希望你們看得出來，為什麼那套標準的神學教義，說我們的不義就是為了凸顯神的義，根本不可能成立。要維持這套教義，差不多就得把保羅在第七、第八節說的一切都撇開。"
+        },
+        {
+          "id": "r09-9-8",
+          "type": "paragraph",
+          "text": "因為到了第八節，保羅把這套錯誤的推理一路推到它必然導出的結論。他說，假想對手的提議要是真的，那麼，一個好猶太人除了說下面這句話，還能有什麼別的回應呢？"
+        },
+        {
+          "id": "r09-9-9",
+          "type": "quote",
+          "text": "好吧，那我們就作惡，好讓善從中產生。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "23:00–26:13",
+      "en": "I mean to to me the entire premise is just wrong-minded This explains why Paul replies in a typical rabbitic fashion to the straw man's ruling the disagrees with heaven forbid. But what's he saying heaven forbid too? He's not replying to whether God is unrighteous to inflict his anger. Rather, he's saying heaven forbid to this entire line of reasoning. That is, it is a false reasoning to think that God's righteousness can only be established in proportion to mankind's sin sinfulness. And he follows up his heaven forbid response by saying, and I'm paraphrasing, that if God has to measure his faithfulness in proportion to mankind's unfaithfulness, how can he judge the world? I mean, we have a sliding scale of God's righteousness that's forever moving according to the forever moving level of mankind's unrighteousness. Essentially, Paul is saying that the notion that God's faithfulness must be demonstrated by mankind's unfaithfulness is absurd. That's what he's saying. And he goes on to give an example of this absurdity in verse 7 there. He says, just to make it quick, I'll paraphrase. If I lie and by means of me being a liar, this elevates God's righteousness. Remember that sliding scale. And by my lying, God therefore receives even more claim and honor. Then why should I get punished as a sinner for making God even more glorious by my lying? Is that some warp logic? But that's what he's arguing against. That's exactly what the verse says. And he says, \"No, I mean, you think, see say see, isn't it advantageous to God then for me to sin?\" And you know what? Since the more I sin, the more glory he gets, isn't this a good deal? I mean, I hope you're seeing why this standard theological doctrine that indeed our unrighteousness is meant to highlight God's righteousness simply can't be so. And that doctrine pretty much has to ignore everything Paul says in verses seven and 8. Because in verse 8, Paul then takes such faulty reasoning to its logical conclusion. He says that if the star man's suggestion was really true, then what else is a good Jew to do in response, but to say, \"Okay, then let us do evil so that good can come from it.\""
+    },
+    {
+      "id": "10",
+      "title": "我們相信的教義讓世人怎麼看神？",
+      "englishTitle": "How our doctrines reflect on God",
+      "blocks": [
+        {
+          "id": "r09-10-1",
+          "type": "paragraph",
+          "text": "事實上，基督教很大一部分幾百年來一直持守這套教義，說神的義是根據人類的不義確立的。看來，保羅時代許多猶太人也持這個看法。"
+        },
+        {
+          "id": "r09-10-2",
+          "type": "paragraph",
+          "text": "所以他說，我們猶太人當然不會這麼想，也不會彼此說「我們作惡吧，好讓善從中產生」。可是，外邦人確實指控猶太人相信這一套，因為猶太人的傳統認為人的不義確立了神的義。你知道嗎？有些教義，你真的順著它想下去，有時候還真有點古怪。"
+        },
+        {
+          "id": "r09-10-3",
+          "type": "paragraph",
+          "text": "我想在這裡停一下，說幾句話。我們基督徒的教義至關重要。至關重要！這不僅關係到我們相信什麼，也關係到還沒有得救的世人怎麼看我們。"
+        },
+        {
+          "id": "r09-10-4",
+          "type": "paragraph",
+          "text": "從聖經裡我們看到，神一直很在意世人怎麼看我們這些敬拜祂的人，因為這會影響人怎麼看祂。有些教義，我們隨口就告訴別人，自己相信，所以他們也該信。可是我們要是懶得仔細想想，既不查考照邏輯推下去會得出什麼結論，也不問它們是從哪裡來的，我們就只能活在欺騙之中。"
+        },
+        {
+          "id": "r09-10-5",
+          "type": "paragraph",
+          "text": "而且在世人眼中，我們可能顯得刻薄，甚至不可理喻。這一來，世人看神也就覺得祂刻薄、不可理喻。我們剛剛探討的，就是個再好不過的例子。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "26:13–28:26",
+      "en": "In fact, apparently this same doctrine of God's righteousness being established according to humanity's unrighteousness, which much of Christianity has held on to for centuries, is what many Jews held to in Paul's day. And so he says that even though as Jews we certainly don't think or say to one another, let's do do evil so that good can come for it. In fact, the Jews are accused by Gentiles of believing that due to their tradition that man's unrighteousness establishes God's righteousness. You know, when you think these things through sometimes, some of these doctrines, it gets a little weird. I want to pause to say this. Our Christian doctrines are vitally important. Vitally important. They're not just important though to what we believe, but also to how we are perceived by the unsaved world. In scripture, we find that God is always concerned with the worldly perception of us, his worshippers, because it reflects on him. And when we don't bother to think through some of these doctrines that we casually tell others that we believe in so they should too. When we don't examine where they logically lead or ask where they came from, it can only relegate us to living a deception. But it can also make us appear anywhere from mean to irrational to the world. And thus it makes God look mean and irrational to the world. What we just examined is a perfect example of this."
+    },
+    {
+      "id": "11",
+      "title": "「我們猶太人」的處境更好嗎？",
+      "englishTitle": "Are we Jews better off?",
+      "blocks": [
+        {
+          "id": "r09-11-1",
+          "type": "paragraph",
+          "text": "到了第九節，保羅把跟這位假想對手的辯論再往前推一步。他說：「那麼，照這一切看來，我們猶太人的處境更好嗎？」先注意，保羅說的是「我們猶太人」。"
+        },
+        {
+          "id": "r09-11-2",
+          "type": "paragraph",
+          "text": "有些人以為保羅改了宗，因而成了基督徒，而「基督徒」這稱呼向來指的是外邦人。這裡又是一個證據，他沒有改宗。他是信耶書亞的猶太人，不是基督徒。"
+        },
+        {
+          "id": "r09-11-3",
+          "type": "paragraph",
+          "text": "我用自己的話把保羅的問題再說一遍。既然信主的猶太人比信主的外邦人各方面都有優勢，這就表示我們猶太人的處境比在基督裡的外邦弟兄更好嗎？保羅回答假想對手說：「也不盡然。」"
+        },
+        {
+          "id": "r09-11-4",
+          "type": "paragraph",
+          "text": "他先前問「那麼，猶太人有什麼優勢呢？」回答是「各方面都大有好處」。現在他給那個回答加了個限定。各方面都大有好處，卻也不盡然。這優勢有它的限度。限度在哪裡呢？說到底，猶太人跟外邦人一樣，都是罪的奴僕。"
+        },
+        {
+          "id": "r09-11-5",
+          "type": "paragraph",
+          "text": "所以，凡是以為猶太人天生就高人一等，外邦人低人一等的想法，從來都不是神的本意。祂不這樣看。猶太人的優勢在於神給了他們一份殊榮，讓他們中間有祂的律例和誡命，有一片分別出來的土地，還有神特別的保護和引導。"
+        },
+        {
+          "id": "r09-11-6",
+          "type": "paragraph",
+          "text": "猶太人固然有神的妥拉，能指明什麼是罪、什麼不是罪，可是妥拉，也就是律法，沒有能力改變人的生命。罪緊緊扼住人的咽喉，律法沒有能力解除這種控制。所有人都是如此，包括猶太人。"
+        },
+        {
+          "id": "r09-11-7",
+          "type": "paragraph",
+          "text": "再說，猶太人無論多努力遵守律法，神都要一視同仁地審判每一個人，無論猶太人還是外邦人。憑什麼審判？憑他們所做的事。從《羅馬書》開頭我們就一直讀到這一點。憑他們所做的事。所以，猶太人即使努力不犯罪，到了無可避免地犯了罪的時候，他跟沒有律法卻犯了罪的外邦人一樣，都得面對神的忿怒。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "28:26–31:35",
+      "en": "Well, in verse 9, Paul expands on this argument with this straw man. And he says, \"So all this in light, are we Jews better off?\" Now notice first of all that Paul says, \"We Jews.\" To those who think Paul has converted and thus become a Christian, which at all times referred to a Gentile, this is yet another proof. He did not. He is a Jewish believer in Yeshua, not a Christian. I'm going to paraphrase Paul's question. In light of believing Jews having an advantage over believing Gentiles in every way, does that make us Jews better off than our Gentile brothers in Christ? To which Paul answers the straw man, not entirely. So this modifies his answer to then what advantage has the Jew when he said that the advantage was much in every way. Much in every way but not entirely. There are limitations and that limitation is that in the end a Jew is as much a slave to sin as a gentile. Thus, any thought of inherent Jewish superiority over gen over Gentiles, inferior Gentiles, that was never God's intention. It's not his viewpoint. What advantage Jews have is contained in the fact that God has given them the honor of having his laws and commandments in their midst and in having a set aart land and that special protection and guidance of God. So, while the Jews do have God's Torah to show them what sin is and it isn't, the Torah, the law, does not have the power to change people's lives. The law does not have the power to break the strangle hold that sin has upon people. all people including Jews. Further, no matter how hard a Jew might try to obey the law, God is going to judge each person, Jew and Gentile, impartially based on what? What they do. We've been reading this ever since the first words of Romans. what they do. So even though trying not to sin, when a Jew inevitably sins, he's as much liable to God's wrath as a Gentile who doesn't have the law, and he sins."
+    },
+    {
+      "id": "12",
+      "title": "保羅怎樣把幾段經文串在一起",
+      "englishTitle": "A thread of Scripture",
+      "blocks": [
+        {
+          "id": "r09-12-1",
+          "type": "paragraph",
+          "text": "為了支持他的論點，證明猶太人在這方面的處境並不比外邦人好，他開始列出幾段經文，再把它們編在一起，串成一條有條理的思路。"
+        },
+        {
+          "id": "r09-12-2",
+          "type": "list",
+          "items": [
+            "第 10 至 12 節出自《詩篇》14:1–3 和 53:1–3。",
+            "第 13 節是《詩篇》5:10 和 140:4。",
+            "第 14 節是《詩篇》10:7。",
+            "第 15 至 17 節是《以賽亞書》59:7–8、《箴言》11:16。",
+            "第 18 節是《詩篇》36:2。"
+          ]
+        },
+        {
+          "id": "r09-12-3",
+          "type": "paragraph",
+          "text": "這思路是這樣的：沒有人公義，也沒有人仁慈。對神要公義，對人要仁慈。可見沒有人遵守支撐整部妥拉的兩條神的原則："
+        },
+        {
+          "id": "r09-12-4",
+          "type": "quote",
+          "text": "要盡心、盡魂、盡意愛你的神，又要愛鄰舍如同自己。"
+        },
+        {
+          "id": "r09-12-5",
+          "type": "paragraph",
+          "text": "再說，人人都犯罪。就算行為上沒有，言語上也一定有。從喉嚨裡冒上來的，就從嘴裡出來了。每個人的生活裡都有惡，並非只有善，哪怕他自己不這麼想。"
+        },
+        {
+          "id": "r09-12-6",
+          "type": "paragraph",
+          "text": "我跟多少這樣的人談過，真是數都數不清。他們不肯把生命交給彌賽亞，卻堅信自己會上天堂。知道為什麼嗎？因為他們覺得自己基本上是好人。所以，他們根本不覺得自己需要從罪裡被救出來，因為他們看不見自己生活裡有什麼罪。或者，就算犯了罪，也只是小罪。總的算起來，還是功大於過。"
+        },
+        {
+          "id": "r09-12-7",
+          "type": "paragraph",
+          "text": "最後，保羅說，人裡面對主的敬畏不夠，所以也就沒有足夠的智慧看清自己的真面目。當然，保羅顯然不是說人人犯罪的方式完全一樣，甚至嚴重程度也一樣。他的意思是，在這些罪當中，人人至少在一樣或幾樣上跌倒過。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "「10-2」按上下文讀作 10–12。英文字幕列 Proverbs 11:16，照錄為《箴言》11:16。與「腳奔跑去流血」相應的經文可對讀《箴言》1:16。詩篇節號沿用講道所讀。"
+      ],
+      "timestamp": "31:35–34:19",
+      "en": "Now, to back up his premise that Jews are no better off in this respect than Gentiles, he begins to list several Bible passages. Then he weaves them together to form a logical thread. Verses 10-2 are from Psalms 14 1-3 and 53 1-3. Verse 13 is Psalms 510 and 140:4. S verse 14 is Psalm 10:7. Verse 15-17 is Isaiah 597 and8. Proverbs 11:16 verse 18 is Psalm 36:2 the flow is that no one is righteous or kind. Righteous unto God, kind unto his fellow man. So no one is adhering to the two God principles that undergur the entire Torah. Love your God with all your heart, soul, and mind, and love your neighbor as yourself. Further, everyone sins, if not by deed, certainly by their words. What comes up out of their throats exits from their mouths. And everyone has evil in their lifestyle rather than only good, even if they may think otherwise. I mean, I can't tell you the number of people I've spoken to who will not give their life to Messiah, but do firmly believe they're going to heaven. You know why? Because they think they are basically good people. Therefore, they just don't feel the need to be saved from their sins because they see no sin in their lives. Or even though they may sin, it's just small sins. And on balance, their good outweighs their bad. And finally, Paul says that there is not sufficient fear of the Lord within people. Thus, they don't have enough wisdom to see themselves as they really are. Now, obviously, Paul is not suggesting that all people have sinned in exactly the same way or even a level of seriousness, but rather it is that among these sins, all have succumbed to one or more."
+    },
+    {
+      "id": "13",
+      "title": "神吩咐的事做得到嗎？",
+      "englishTitle": "Can the commandments be obeyed?",
+      "blocks": [
+        {
+          "id": "r09-13-1",
+          "type": "paragraph",
+          "text": "講到這裡，我得停一下。許多註釋書正是在這裡說，要遵守神所有的律例和誡命，從來就不可能，現在也不可能。所以，律法從一開始就是一個有缺陷的約。我不同意。"
+        },
+        {
+          "id": "r09-13-2",
+          "type": "paragraph",
+          "text": "在理想情況下，妥拉裡的一切都是能遵守的。你看，人類的問題在於，從實際情況來說，我們裡面作惡的傾向發展得太強了，強到我們無法完全克服。"
+        },
+        {
+          "id": "r09-13-3",
+          "type": "paragraph",
+          "text": "嚴格說來，神所有的道德律我們都能遵守。事實上，在基督作王的一千年裡，我們也確實會遵守。祂要用鐵杖管轄我們。《申命記》30:11–14："
+        },
+        {
+          "id": "r09-13-4",
+          "type": "quote",
+          "text": "我今天吩咐你的這條誡命，對你並不太難，也不是你力所不及的。它不在天上，讓你得問：「誰替我們上天去，把它帶下來給我們，讓我們聽見，好叫我們遵行呢？」"
+        },
+        {
+          "id": "r09-13-5",
+          "type": "quote",
+          "text": "同樣，它也不在海的那一邊，讓你得問：「那麼，誰替我們渡海，把它帶回來給我們，讓我們聽見，好叫我們遵行呢？」恰恰相反，這話離你很近，就在你口裡，甚至就在你心裡。因此，你做得到。"
+        },
+        {
+          "id": "r09-13-6",
+          "type": "paragraph",
+          "text": "神對以色列說了謊嗎？對人類說了謊嗎？還是說，這不過是天上來的啦啦隊，用誇張的話給人打氣，鼓勵人遵守律法，心裡卻一直明知道根本做不到？當然不是。對以色列和所有與以色列聯合的人來說，遵守律法是做得到的，神也期望他們這樣做。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "34:19–36:29",
+      "en": "Now, let me stop here to say that this is the point at which many commentaries say that it was not ever and it is not currently possible to obey all of God's laws and commandments. Thus, the law from its inception was a faulty covenant. I disagree. Ideally, it is possible to obey everything in the Torah. See, the problem for humanity is that from a practical point of view, our evil inclinations are simply too powerfully developed for us to fully overcome them. From a technical standpoint, we can obey all of God's moral laws. And in fact, during the thousand-year reign of Christ, we will. He's going to rule us with an iron rod. Deuteronomy 30 11-14. For this command which I'm giving you today is not too hard for you. It is not beyond your reach. It isn't in the sky so that you need to ask, \"Who will go up to the sky for us to bring it to us and make us hear it so that we can obey it? Likewise, that it isn't beyond the sea. So that you need to ask, \"Well, who crossed the sea for us? Bring it to us and make us hear it so that we can obey it.\" On the contrary, the word is very close to you in your mouth, even in your heart. Therefore, you can do it. Did God lie to Israel or to mankind? Or was this just kind of a hyperbolic heavenly cheerleading to obey the law at all the time knowing it was simply not possible? Of course not. Obedience to the law is possible and expected for Israel and all who join themselves to Israel."
+    },
+    {
+      "id": "14",
+      "title": "法庭上再也無話可說的人",
+      "englishTitle": "Every mouth stopped",
+      "blocks": [
+        {
+          "id": "r09-14-1",
+          "type": "paragraph",
+          "text": "第十九節算是一個總結，要把這一點牢牢釘進我們心裡。無論是生活在律法之內的猶太人，還是生活在非猶太世界裡的外邦人，人人都該承受神的忿怒。"
+        },
+        {
+          "id": "r09-14-2",
+          "type": "paragraph",
+          "text": "「每一張口都被堵住」這句話，描繪的是法庭裡的一個被告。他一直在為自己辯護，可是現在對他不利的證據多到壓倒一切，他再也沒話可說了。對他的指控，項項屬實，毫無疑問。他知道接下來只剩下判決和刑罰，就沉默了。"
+        },
+        {
+          "id": "r09-14-3",
+          "type": "paragraph",
+          "text": "請記得，第三章很大程度上是對猶太人說的，因為那時候的猶太人真心相信，只要是猶太人，就能免受神的審判和忿怒。如果真是這樣，他們也就不大需要福音了。"
+        },
+        {
+          "id": "r09-14-4",
+          "type": "paragraph",
+          "text": "哪兩種人處境最危險？一種是相信自己生活良善、品行端正的外邦人，另一種是相信自己有幸生為猶太人，憑這出身就能免受神忿怒的猶太人。"
+        },
+        {
+          "id": "r09-14-5",
+          "type": "paragraph",
+          "text": "這有點像是保羅版的電視犯罪節目《Scared Straight》。節目把少年犯帶進成人監獄，讓他們嚐嚐真正坐牢是什麼滋味。希望他們離開時嚇得渾身發抖，從此改過自新，永遠不至於真的被關進去。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "36:29–38:20",
+      "en": "Well, verse 19 is kind of a summary. It's meant to hammer home the point that whether living within the law, Jews, or living apart living as part of the non-Jewish world, Gentiles, everyone deserves God's wrath. Every the words every mouth being stopped is meant to depict a defendant in a courtroom who's been pleading his case. But the evidence against him against against him is now so overwhelming. He has nothing left to say. He is guilty as charged. There is no doubt. He knows that nothing is left but the verdict and the punishment. So he goes silent. Now, recall that chapter 3 is being aimed very much at Jews because Jews in this era sincerely believe that simply being a Jew exempted them from God's judgment and wrath. And if that is the case, then they have little need for the gospel. The Gentile who believes he lives a good and moral life and the Jew who believes that his fortunate heritage immunizes him from God's wrath are in the greatest danger. This is sort of Paul's version of that TV crime show called Scared Straight. This is where youthful offenders are taken to an adult penitentiary and given a taste of what true prison life is like. Hopefully, they'll leave so scared and shaken that they'll change their ways and never wind up there for real."
+    },
+    {
+      "id": "15",
+      "title": "律法讓我們看見什麼？",
+      "englishTitle": "What the Law reveals",
+      "blocks": [
+        {
+          "id": "r09-15-1",
+          "type": "paragraph",
+          "text": "接著就到了很有力的第二十節。保羅在這裡說得很清楚，律法的用途是什麼，又不是什麼。首先他說：「沒有人會被算為義。」記得嗎？我現在用 righteous 這個字，當動詞用，算為義。我不再說 justified（稱義）了。不過，如果換成 justified 對你有幫助，你儘管換。"
+        },
+        {
+          "id": "r09-15-2",
+          "type": "paragraph",
+          "text": "沒有人會因為遵守律法就被神算為義。或者，用基督徒的話來講，沒有人會因為順服律法就蒙神稱義。照這樣推下去，自然就要問，為什麼還要行律法呢？"
+        },
+        {
+          "id": "r09-15-3",
+          "type": "paragraph",
+          "text": "因為保羅說，律法讓我們知道什麼是罪。遵行律法，就是做對的事。不遵行律法，就是犯罪。律法讓我們看見，想靠自己的行為在天上得稱為義，那個標準有多高。就算這樣還不夠，因為除了其他一切以外，我們內心深處為什麼要遵行律法，那個態度也很要緊。"
+        },
+        {
+          "id": "r09-15-4",
+          "type": "paragraph",
+          "text": "「因為在祂眼中，沒有一個活人會被算為義。」這句話引自大衛的一首詩，《詩篇》第一四三篇。第一、二節我們讀到："
+        },
+        {
+          "id": "r09-15-5",
+          "type": "quote",
+          "text": "主啊，求你垂聽我的禱告，聽我求你施憐憫的呼聲。求你憑你的信實，按你的公義應允我。不要把你的僕人帶上法庭，因為在你眼中，沒有一個活人會被算為義。"
+        },
+        {
+          "id": "r09-15-6",
+          "type": "paragraph",
+          "text": "看見了嗎？早在基督降生一千年前，大衛王就知道，世上沒有一個活人能憑自己的所作所為被算為義。我們有墮落的本性，有作惡的傾向，周遭這個敗壞的世界又處處讓人進退兩難，所以沒有一個普通人能達到神公義的標準。"
+        },
+        {
+          "id": "r09-15-7",
+          "type": "paragraph",
+          "text": "大衛王有摩西律法。他明白，順服律法永遠是對的，可是神設立律法，並不是為了讓人製造出自己的義來。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "詩篇開頭字幕作「I don't I」，按上下文讀作 Adonai（אֲדֹנָי，主）。"
+      ],
+      "timestamp": "38:20–41:07",
+      "en": "Well, then we come to the powerful verse 20 here. Paul states just what the purpose of the law is and what it is not. First, he says, \"No one will be righteous.\" Remember, I use that now. Righteous. I don't say justified anymore, but you can plug justified in if that helps you. No one will be righteous by God as a result of obeying the law. Or in Christian, no one will be justified by God as a result of obedience to the law. What's the logical conclusion from that? Why do the law? Because says Paul, the law shows us what sin is. To do the law is to do right. To not do the law is to sin. The law reveals just how high that standard is in order for us by our own deeds to achieve heavenly justification. And even that isn't sufficient because in addition to all else, our underlying attitude as to why we do the law matters. the the these words for in his sight no one alive will be considered righteous. This is taken from a psalm of David. Psalm 143. In verses 1 and two we read, I don't I hear my prayer. Listen to my pleas for mercy. In your faithfulness, answer me in your righteousness. Don't bring your servant to trial since in your sight no one alive would be considered righteous. So you see a thousand years before Christ, King David knew that there is no one alive who can be considered righteous based on their works and deeds. Because of our fallen natures, because of our evil inclinations and the impossible circumstances of this corrupt world all around us, God's standard of righteousness cannot be met by any normal human being. King David had the law of Moses and he grasped that while obedience to the law was always the right thing to do, the law was not created in order to manufacture selfrighteousness."
+    },
+    {
+      "id": "16",
+      "title": "人人都要受審判，還有什麼盼望？",
+      "englishTitle": "The one hope",
+      "blocks": [
+        {
+          "id": "r09-16-1",
+          "type": "paragraph",
+          "text": "接下來第二十一、二十二節，保羅為聽眾帶來了一個解答。直到這裡，這個問題一直無解。世上每一個人，無一例外，都要受審判。遵行律法若不足以免去審判，真心努力過良善、有道德的生活也不足以免去審判，那還有什麼盼望？誰還能有什麼盼望呢？"
+        },
+        {
+          "id": "r09-16-2",
+          "type": "paragraph",
+          "text": "保羅的回答是，盼望只有一個，這盼望也只有一種實現的途徑。這條路並非來自遵行妥拉，卻又完全符合妥拉。這條路就是，我們必須由神算為義。我們若信靠彌賽亞耶書亞，就會被算為義，得稱為義。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "41:07–42:19",
+      "en": "Well, then verses 21 and 22 bring Paul's listeners a solution for what up to now has been the unsolvable problem. Everyone in the world without exception is going to be judged. If doing the law will not be enough to forego judgment and if sincerely trying to live a good and moral life won't be enough to forego judgment then one hope. What hope does anybody have? Paul's answer, there is only one hope and it is expressed in only one way and that way does not come from doing the Torah. And yet it is in full conformance to the Torah. And that way is we must be righteous by God. and we will be righteous, justified if we trust Messiah Yeshua."
+    },
+    {
+      "id": "17",
+      "title": "我們的信心和彌賽亞的信實",
+      "englishTitle": "Our faith and Messiah’s faithfulness",
+      "blocks": [
+        {
+          "id": "r09-17-1",
+          "type": "paragraph",
+          "text": "這裡有個重要的神學區別，得分清楚。許多聖經譯本讀起來是這樣，或者說，許多教義把聖經解釋成這樣：救我們的是我們對彌賽亞的信心。也就是說，我們得救與否，多少要看我們的信心有多大。信心越大，得救的機會就越大，在其他方面蒙神喜悅的機會也越大。"
+        },
+        {
+          "id": "r09-17-2",
+          "type": "paragraph",
+          "text": "這段經文說的並不是這個。我們若要被算為義，若要蒙神稱義，就必須信靠彌賽亞自己的信實。"
+        },
+        {
+          "id": "r09-17-3",
+          "type": "paragraph",
+          "text": "彌賽亞的信實從前是完美的，現在也是完美的。你看，照聖經來說，信實總是跟順服神、遵守祂所立的約有關。所以，不忠就是違反一條誡命，或違背約裡的一項條款。說一個人不忠，換句話說，就是他犯了罪。"
+        },
+        {
+          "id": "r09-17-4",
+          "type": "paragraph",
+          "text": "我們人類的信實總有缺陷，並非偶爾才如此。各位，要是我們得靠自己的信心才能得救，那可就麻煩了。我可以信靠神，卻仍舊沒有足夠的信心完全順服祂。我們的信心應付有些情況綽綽有餘，換個情況就不夠了。"
+        },
+        {
+          "id": "r09-17-5",
+          "type": "paragraph",
+          "text": "所以，我們受的教導是，要信靠基督的信實，代替倚靠自己的信心。我們若信靠祂，神就會用耶書亞完美的信實，代替我們不完美的信心。這就是摩西律法裡的獻祭制度為我們描繪的圖畫。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "42:19–44:48",
+      "en": "Now, there's an important theological distinction to be made here. Many Bible versions read or many doctrines interpret the Bible to say that it is our faith in Messiah that saves us. That is our salvation is more or less dependent on our level of faith. The more faith we have, the better our chances not only of salvation but of achieving God's favor in in other ways. That's not what this passage says. Rather, it is that we are if we are to be righteous, if we are to be justified by God, we must place our trust in Messiah's own faithfulness. Messiah's faithfulness was and is perfect. Biblically, you see, faithfulness is always about being obedient to God and to his covenants. So to be unfaithful is to break a commandment or a term of a covenant. To be unfaithful is just another way of saying to sin. Our human faithfulness will always be flawed, not intermittent. If we have to rely on our faith for salvation, we're in trouble, folks. I can trust but still not have sufficient faith to be perfectly obedient to God. Our faith will be sufficient for some circumstances but not for others. So in lie of our faith, we are instructed to trust in Christ's faith. If we trust in him, God will substitute Yeshua's perfect faithfulness for our imperfect faith. That is the picture that the sacrificial system in the law of Moses paints for us."
+    },
+    {
+      "id": "18",
+      "title": "贖罪與獲賜使人得救的義",
+      "englishTitle": "Atonement and saving righteousness",
+      "blocks": [
+        {
+          "id": "r09-18-1",
+          "type": "paragraph",
+          "text": "你看，動物百分之百沒有罪，所以用聖經的話說，可以說牠們有完美的信實。牠們可以代替我們人類這滿了罪和不忠的生命。神出於恩典，會把那隻動物看作已付了贖價，為我們的罪贖罪。"
+        },
+        {
+          "id": "r09-18-2",
+          "type": "paragraph",
+          "text": "可是，罪得贖是一回事，獲賜使人得救的義又是另一回事。這兩樣基督都供應了。然而，真正把義賜給我們的那一位並不是祂。是父伸手下來，把我們算為義，使我們稱義，白白送給我們這份禮物。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "44:48–45:49",
+      "en": "See, animals that are 100% sinless and thus can be said in Bible speak to have perfect faithfulness can be substituted for our human lives that are so full of sin and unfaithfulness. And God in his grace will deem that animal as paying the ransom price for atoning for our sins. But atonement for sins is one thing. Being gifted with a saving righteousness, that's another thing. Christ provides for both. Yet he is not the one who actually bestows righteousness upon us. The father is the one who reaches down to righteousness to justify us as a free gift."
+    },
+    {
+      "id": "19",
+      "title": "基督是律法的「終點」還是「目的」？",
+      "englishTitle": "Christ and the telos of the Law",
+      "blocks": [
+        {
+          "id": "r09-19-1",
+          "type": "paragraph",
+          "text": "在《羅馬書》後面，保羅談到耶書亞的信實，有一句話我們實在得花一點時間看看。《羅馬書》10:4，先別翻過去。第十章第四節是這樣說的。我用《英王欽定本》（King James Version），因為我們聽起來熟悉得多。那裡說："
+        },
+        {
+          "id": "r09-19-2",
+          "type": "quote",
+          "text": "因為基督是律法的終結，使每一個相信的人都得著義。"
+        },
+        {
+          "id": "r09-19-3",
+          "type": "paragraph",
+          "text": "我知道這句話在你們聽來大概是什麼意思。教會裡許多教義就是從這節經文來的，說基督已經為所有相信祂的人終結了律法。也就是說，可以這麼講，我們從信靠律法轉到信靠基督。經文說的不是這個。"
+        },
+        {
+          "id": "r09-19-4",
+          "type": "paragraph",
+          "text": "事實上，只要正確理解 end 這個字簡單的意思，就會發現這跟我們一直在研讀的完全吻合。希臘文是 telos（τέλος）。聽聽希臘文字典怎麼解釋這個字："
+        },
+        {
+          "id": "r09-19-5",
+          "type": "quote",
+          "text": "Telos 是指某種終極目標或目的，含義相當限定，亞里斯多德（Aristotle）等哲學家曾這樣使用它。它是目的論（teleology）這個詞的字根。大致說來，目的論研究事物的目的性，或者說，是從事物所追求的目標、目的或意圖來研究事物。"
+        },
+        {
+          "id": "r09-19-6",
+          "type": "paragraph",
+          "text": "哎呀！所以這個 end 並不是世界末日那個「末日」，也不是道路盡頭那個「盡頭」，更不是說一件事情結束了、完了。這個希臘字根本就不是那個意思。連這個選項都沒有。Telos 指的是目的，是目標。"
+        },
+        {
+          "id": "r09-19-7",
+          "type": "paragraph",
+          "text": "現在，把「目的」這個詞放進去，再讀一遍："
+        },
+        {
+          "id": "r09-19-8",
+          "type": "quote",
+          "text": "因為基督是律法的目的，或者說，是律法的目標，使每一個相信的人都得著義。"
+        },
+        {
+          "id": "r09-19-9",
+          "type": "paragraph",
+          "text": "哇，這麼一來，意思可有點不同了！所以律法的用意是把我們引到基督那裡。基督就是律法的目標。祂為我們提供了一條得著義的路，條件是我們相信祂。這話怎麼解釋都不會是說，基督已經把律法廢掉了。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "第一處引文按講道所讀 KJV 翻譯，第二處是講員代入 purpose 或 goal 後的重讀。字幕「teology」依字義譯為目的論。"
+      ],
+      "timestamp": "45:49–48:37",
+      "en": "Now later on in Romans, Paul makes a statement about Yeshua's faithfulness that we really must take just a moment to examine. In Romans 10:4, don't go there. In Romans 10:4, we read this. Now, I'm going to use the King James version because it's just a lot more familiar to our ears. There it says, \"For Christ is the end of the law for righteousness to everyone that believeth.\" Now, I know what that probably sounds like to you because this verse is the source of much church doctrine that says Christ has ended the law for everyone who believes in him. That is, we transition, if you would, from trust in the law to trust in Christ. That's not what it says. In fact, it falls perfectly in line with what we have been studying when we properly understand the simple meaning of the word end which is telos in Greek. Listen to what the Greek dictionary says that to means. A telos is an end or a purpose in a fairly constrained sense. used by philosophers such as Aristotle. It is the root of the term teology roughly the study of purposiveness or the study of objects with a view to their aims, their purposes or their intentions. Oh my. So this doesn't mean end as in end of the world. It doesn't mean end like an end of the road. It doesn't mean end of the sense that something's over and done. That's not what this Greek word even means. It's not even an option. Telos means it's the purpose. It's the goal. Now, let's reread this verse adding the word purpose. For Christ is the purpose or the goal of the law for righteousness to everyone who believes. Wow. That changes things a little bit. So the law is meant to lead us to Christ. Christ is the goal of the law. He is the one that provides a way for us to attain righteousness provided we believe in him. It's anything but meaning that Christ has done away with the law."
+    },
+    {
+      "id": "20",
+      "title": "妥拉為神所賜的義作見證",
+      "englishTitle": "The Torah bears witness",
+      "blocks": [
+        {
+          "id": "r09-20-1",
+          "type": "paragraph",
+          "text": "在第二十一節，保羅說，妥拉雖然不能供應我們所需要的義，卻為這義作見證。也就是說，聖經把神的救贖計畫呈現在人面前。在保羅的時代，聖經只指舊約。聽聽《耶利米書》23:5–6："
+        },
+        {
+          "id": "r09-20-2",
+          "type": "quote",
+          "text": "主（Adonai）說：「日子將到，我要為大衛興起一根公義的苗裔。祂要作王，凡事亨通，在這地施行公平和公義。祂在位的日子，猶大（Judah）必得救，以色列（Israel）必安然居住。人要給祂起名叫 Adonai Sidenu。」"
+        },
+        {
+          "id": "r09-20-3",
+          "type": "paragraph",
+          "text": "主，神是我們的義。神是我們的義。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "48:37–49:32",
+      "en": "And in verse 21, Paul makes a statement that even though the Torah doesn't provide the righteousness that we need, it is a witness to it. That is the holy scripture in Paul's day that meant only the Old Testament presents the plan of God's redemption. Listen to Jeremiah 23:es 5 and 6. The days are coming, says Adoni, when I will raise a righteous branch for David. He will reign as k as king and succeed. He will do what is just and right in the land. In his days, Judah will be saved. Israel will live in safety. And the name given to him will be Adonai Sidenu. Adonai, God our righteousness. God our righteousness."
+    },
+    {
+      "id": "21",
+      "title": "白白領受，代價由誰付？",
+      "englishTitle": "Who paid the cost?",
+      "blocks": [
+        {
+          "id": "r09-21-1",
+          "type": "paragraph",
+          "text": "保羅繼續講這個主題，一直講到第二十三節。既然是神把義賜給我們，這件事又是在律法以外成就的，那麼，這條得著義的路就既適用於猶太人，也適用於外邦人。"
+        },
+        {
+          "id": "r09-21-2",
+          "type": "paragraph",
+          "text": "為什麼？為什麼會是這樣？因為全人類都坐在同一條漏水的船上。我們全都犯了罪，猶太人和外邦人都是。我們誰也達不到配得神稱許的地步，猶太人和外邦人都是。"
+        },
+        {
+          "id": "r09-21-3",
+          "type": "paragraph",
+          "text": "第二十四節，保羅接下來要說的，是他整個神學的中心，是焦點所在。這從神而來的義，臨到領受它的人，是白白給的。白白的！可是，仍然有代價，只是付代價的不是我們。彌賽亞付了那個代價。祂做了一件事，祂甘願代替我們成為祭物，代替我們成為咒詛。"
+        },
+        {
+          "id": "r09-21-4",
+          "type": "paragraph",
+          "text": "我想，在亞伯拉罕的後裔妥拉課程（Seed of Abraham Torah Class）裡，我們一定要時刻記住這個令人驚歎的事實。我們守聖經所定的節期，按聖經的潔食規定（kosher）飲食，守安息日，藉此順服神。可是，這些沒有一樣是我們的義。沒有一樣！"
+        },
+        {
+          "id": "r09-21-5",
+          "type": "paragraph",
+          "text": "基督是我們得著義的途徑。父神藉著祂，白白地把那義賜給我們。基督是傳遞這義的那一位。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "49:32–51:38",
+      "en": "Paul continues the theme that rolls over into verse 23 that since it is God who gives us righteousness and since this occurs apart from the law then this way to achieve righteousness applies to Jews and Gentiles. Why? Why is that true? Because all humanity is in the same leaky boat. We've all sinned. Jew and Gentile. We all come up short of being able to earn God's praise. Jew and Gentile. Paul's next thought in verse 24 is the center. It's the focus of his entire theology. It is that this righteousness that comes from God comes freely to the one who receives it freely. And yet there is a cost but we don't pay it. Messiah paid that cost through his act, his deed of permitting himself to be a sacrifice and a curse in ourstead. I think it's important in seed of Abraham Torah class to always realize this amazing reality that although we obey God by doing the biblical feasts, eating biblically kosher, observing the Sabbath, none of this is our righteousness. None of it. Christ is the vehicle of our righteousness. And then God the father freely gives us that righteousness through him. Christ is the agent of that righteousness."
+    },
+    {
+      "id": "22",
+      "title": "《死海古卷》中的禱詞",
+      "englishTitle": "A reading from the Dead Sea Scrolls",
+      "blocks": [
+        {
+          "id": "r09-22-1",
+          "type": "paragraph",
+          "text": "我還想把另一件事也納入我們的思考。往後隨著年日過去，這件事會越來越重要。《死海古卷》（Dead Sea Scrolls）的研究成果陸續公布，讓我們看見新約的神學跟愛色尼派（Essenes）的神學關係多麼密切。他們的神學，是從仔細研讀聖經，也就是《塔納赫》、舊約，發展出來的。"
+        },
+        {
+          "id": "r09-22-2",
+          "type": "paragraph",
+          "text": "所以，今天結束以前，我們要讀一小段《死海古卷》，出自所謂的《團體文獻》（Community Document），卷號 1QS。這段話很美，很動人，也是我們每個人都需要聽見的真理。請大家仔細聽。"
+        },
+        {
+          "id": "r09-22-3",
+          "type": "quote",
+          "text": "因為我的義屬於神。我道路的完全、我內心的正直，都在祂手中。因著祂的義，我的悖逆得以塗抹。神的真理是我腳下的磐石，祂的能力扶持我的右手。我的義從祂公義的泉源湧出。"
+        },
+        {
+          "id": "r09-22-4",
+          "type": "quote",
+          "text": "公義的泉源、能力的府庫、榮耀的居所，屬血肉的會眾無分於這一切。神卻已把這些賜給祂所揀選的人，作他們永遠的產業。"
+        },
+        {
+          "id": "r09-22-5",
+          "type": "quote",
+          "text": "人能作自己道路的主人嗎？不能。人不能立定自己的腳步，因為他們的義屬於神。道路的完全出於祂的手。"
+        },
+        {
+          "id": "r09-22-6",
+          "type": "quote",
+          "text": "我若搖搖晃晃，神的憐憫永遠是我的拯救。我若因肉體的罪絆跌，我的義就在神永遠長存的義裡。祂憑憐憫使我得以親近，祂要憑恩惠帶給我公義。祂已按祂真實的公正算我為義，也必以祂無比的良善赦免我的罪孽。"
+        },
+        {
+          "id": "r09-22-7",
+          "type": "paragraph",
+          "text": "這就是表達福音的絕妙方式。愛色尼派似乎把一切都弄明白了。只差一件事，就是耶書亞是彌賽亞。只差這一點，就是他們明知道自己非得從神那裡得著這義不可，卻不知道必須藉著信靠祂才能得著。"
+        },
+        {
+          "id": "r09-22-8",
+          "type": "paragraph",
+          "text": "下星期我們會講完第三章，進入第四章。"
+        },
+        {
+          "id": "r09-22-9",
+          "type": "paragraph",
+          "text": "想聽更多深入研讀聖經的教導，跟湯姆・布拉德福德（Tom Bradford）一同重新發現神的話，今天就上網或透過串流電視收看 Torah Class，也可以下載 Torah Class 行動應用程式。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕「essence」按語境譯為愛色尼派。古卷引文依講道中的英文朗讀翻譯。54:45 起為節目片尾資訊。"
+      ],
+      "timestamp": "51:38–54:58",
+      "en": "But I would also like to embrace something that is going to gain more and more importance as the years go by. The release of the findings of the Dead Sea Scrolls shows the close connection between the theology of the New Testament and the theology of the essence who developed their theology from a careful study of the Holy Scriptures, the Tanakh, the Old Testament. So, we're going to close today with a short reading from the Dead Sea Scrolls from what is called the Community Document Scroll number one QS. It's beautiful. It's poignant and it is the truth that we all need to hear. So, listen closely, please. For to God belongs my righteousness, and the perfection of my way, and the uprightness of my heart is in his hand. By his righteousness are my rebellions blotted out. For God's truth is the rock of my steps, and his power is the stay of my right hand. And from the fountain of his righteousness comes my righteousness. The fountain of righteousness, the reservoir of power, the dwelling place of glory are denied to the assembly of flesh. But God has given those things as an everlasting possession to those whom he has chosen. For is a man the master of his way? No. Mankind cannot establish their steps, for their righteousness belongs to God. From his hand comes perfection of the way. And if I stagger, God's mercies are my salvation forever. And if I stumble because of the sin of the flesh, my righteousness is in the righteousness of God, which exists forever. He has caused me to approach by his mercy and by his favors. He will bring my righteousness. He has righteous me by his true justice and by his immense goodness he will pardon my iniquities. Right there is a wonderful way to express the gospel. The essence seemed to have it absolutely figured out. Everything except that Yeshua was Messiah. Everything except that trust in him is how they had to obtain this righteousness from God that they knew they had to have. We'll finish up chapter 3 next week, get into chapter 4. For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Torah class today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ]
+}
