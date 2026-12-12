@@ -1,0 +1,949 @@
+{
+  "id": "romans-12",
+  "title": "羅馬書第十二課｜關於原罪，大家都弄錯了什麼？",
+  "englishTitle": "Everyone Gets This Wrong About Original Sin · Romans 5:1–12",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-12.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 5:1–12",
+  "sourcePrefix": "romans-12/",
+  "translationFile": "source/romans-12/Romans-12-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "保羅寫信給誰？",
+      "englishTitle": "Who was Paul addressing?",
+      "blocks": [
+        {
+          "id": "r12-1-1",
+          "type": "paragraph",
+          "text": "今天我們研讀羅馬書第五章，先停一停，想想保羅這番話究竟是對誰說的。是對住在羅馬帝國首都羅馬（Rome）的外邦信徒和猶太信徒說的。說得再確切一點，這封信並沒有公開寫給各地所有的信徒。當然，各地信徒碰上同樣的情況，他教導的話都用得上，可是那並非他寫信的本意。"
+        },
+        {
+          "id": "r12-1-2",
+          "type": "paragraph",
+          "text": "這封寫給羅馬人的信，每一段都是給羅馬的猶太信徒和外邦信徒的，不過有些地方特別針對猶太信徒，有時又更針對外邦信徒。猶太信徒聽保羅這麼說，領會可能跟外邦信徒大不相同。為什麼？猶太信徒對猶太教和自己承襲的希伯來傳統有相當深入的認識，所以自己宗教和歷史中許多細微之處，他們都懂，外邦人卻察覺不到。"
+        },
+        {
+          "id": "r12-1-3",
+          "type": "paragraph",
+          "text": "羅馬書裡保羅說的好多話，羅馬的外邦信徒聽了恐怕完全摸不著頭緒。他們唯一的指望，就是有懂得這些事的猶太信徒講給他們聽。"
+        },
+        {
+          "id": "r12-1-4",
+          "type": "paragraph",
+          "text": "說來諷刺，今天的外邦信徒跟保羅時代羅馬的外邦信徒處境一樣。差別在哪裡呢？那時外邦信徒好像還會主動去請教，很樂意讓猶太信徒指點，聽聽他們的見解，好明白聖經。可是今天，其實好幾百年來，情形就不同了。我們外邦信徒通常以為，對猶太教、猶太歷史和文化知道得很少，甚至一無所知，也能讀懂新舊約。老實說，我們看得出這種心態把基督教信仰帶到哪裡去了。"
+        },
+        {
+          "id": "r12-1-5",
+          "type": "paragraph",
+          "text": "所以，讓我們下定決心，先對自己承認，聖經是一部古代希伯來文獻，寫成於希伯來文化不同發展階段的背景中。我們若不花時間去了解他們文化和宗教的細微之處，對聖經裡那些希伯來作者的話究竟是什麼意思，理解就會有偏差，或是不完整。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "中英文小標為編排所加。時間依字幕，末段標至最後一行的起點。英文保留清喉嚨等聲音標記，中文以發言內容為主。原稿部分秒數為 60，段落標題將 09:60 換算為 10:00。經文依課堂朗讀翻譯。"
+      ],
+      "timestamp": "00:03–03:31",
+      "en": "Well, as we study Romans chapter 5 today, we should pause to remember just who Paul is addressing his thoughts to. It is to the Gentile and Jewish believers living in the capital city of the Roman Empire, Rome. And to put a finer point on it, this was not an open letter to all believers everywhere they might live. What he was teaching them certainly could apply to all believers everywhere as the conditions arose, but that was not the intent of the letter. While all sections of his letter to the Romans are meant for both Jewish and Gentile Roman believers, some sections are more carefully aimed at the Jewish believers. Other times more aimed at the Gentile believers. Now, just how Jewish believers might understand what Paul had to say could be quite different from how the Gentile believers perceived it. This is because Jewish believers had a fairly in-depth understanding of Judaism and their own Hebraic heritage. And so they grasped the many nuances of their [clears throat] their religion and their history that would not have been realized by Gentiles. much of what Paul had to say in the book of Romans would have flown over the heads of the gentile believers of Rome. Their only hope was that knowledgeable Jewish believers would explain it to them. You know, it's ironic that today's gentile believers are in the same boat as the Roman gentile believers of Paul's era. The difference is that back then it seems that the gentile believers sought out, they were happy to have the tutoring and insight of Jewish believers to help them understand scripture. But today, for many centuries, actually, that's not the case. Gentile believers usually think that we can understand the Old and New Testaments with little or no knowledge of Judaism or of Jewish history or culture. And if we're honest, we can see where that mindset has led the Christian faith. So let us determine to first admit to ourselves that the Bible is an ancient Hebrew [snorts] document written in the context of various stages of Hebrew culture. and that until we take the time to learn the nuances of their culture and their religion, we're going to have a skewed or an incomplete understanding of what the Hebrew writers of the Bible meant by what they said."
+    },
+    {
+      "id": "2",
+      "title": "亞伯拉罕的後裔",
+      "englishTitle": "Abraham’s descendants",
+      "blocks": [
+        {
+          "id": "r12-2-1",
+          "type": "paragraph",
+          "text": "準備讀第五章之前，請大家回想一下，第四章大半是圍繞亞伯拉罕所作的米德拉什（Midrash，מדרש）。末了，保羅把耶穌（Yeshua）和亞伯拉罕作了比較。"
+        },
+        {
+          "id": "r12-2-2",
+          "type": "paragraph",
+          "text": "保羅的結論是，亞伯拉罕的確是猶太人，說得更準確些，是希伯來人血統上的祖先，同時也是信基督的外邦人屬靈的父。所以外邦信徒跟猶太人一樣，都是名副其實的亞伯拉罕的後裔。只是意義稍有不同，因為這不涉及成為猶太民族的一員。"
+        },
+        {
+          "id": "r12-2-3",
+          "type": "paragraph",
+          "text": "保羅這番話，羅馬的外邦信徒聽了一定興奮極了，羅馬的猶太人聽了，反應可就不同了。有些猶太人對這種說法會百感交集，另一些人光想到這一點就會火冒三丈，激烈反對保羅。"
+        },
+        {
+          "id": "r12-2-4",
+          "type": "paragraph",
+          "text": "我們接下來會看到，第五章合起來看，儘管會加進一些新資料，整章只能看作保羅把一到四章談過、討論過的一切，以及這一切對信徒的意義，作個總結。"
+        },
+        {
+          "id": "r12-2-5",
+          "type": "paragraph",
+          "text": "請翻開聖經，羅馬書第五章。羅馬書第五章。用《猶太人全本聖經》（Complete Jewish Bible）的，請翻到第 1407 頁。1407 頁。請跟著我讀。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "03:31–05:36",
+      "en": "Now, as [clears throat] we get ready to read Romans chapter 5, please recall that chapter 4 was mostly a midrash on Abraham. And it ended with Paul comparing Yeshua to Abraham. Now Paul's conclusion was that while Abraham is indeed the biological father of the Jewish people, more accurately of the Hebrew people, Abraham is also the spiritual father to gentile believers in Christ. Thus, Gentile believers are as much legitimate seed of Abraham as are Jews. Just in slightly different in a slightly different sense because it does not involve membership in the Jewish nation. Paul's words, well, they would have thrilled the gentile believers in Rome, but it would have had a different effect upon the Roman Jews. Some Jews would have had mixed feelings about such a notion. Others would have been downright furious at the thought and disagreed vehemently with Paul. So what we we will see is [clears throat] that Romans chapter 5 when it's taken as a whole can only be taken as a summation of everything that Paul has said and discussed in chapters 1-4 and what it means for believers even though there's going to be some new information added. So open your Bibles to Romans chapter 5. Romans chapter 5. If you have a complete Jewish Bible, it's on page 1407. 1407. Follow along with me, please. >> [clears throat]"
+    },
+    {
+      "id": "3",
+      "title": "朗讀羅馬書 5:1–11",
+      "englishTitle": "Reading Romans 5:1–11",
+      "blocks": [
+        {
+          "id": "r12-3-1",
+          "type": "quote",
+          "text": "所以，我們既因信靠而蒙神算為義，就讓我們藉著我們的主彌賽亞耶穌，繼續與神享有平安（shalom）。我們也藉著祂，憑著我們的信靠，得以進入如今立足其中的這恩典。那麼，讓我們因盼望經歷神的榮耀而誇口吧！"
+        },
+        {
+          "id": "r12-3-2",
+          "type": "quote",
+          "text": "不但如此，連在患難中我們也要誇口，因為知道患難生忍耐，忍耐……呃，忍耐生品格，品格生盼望。這盼望不叫我們失望，因為神對我們的愛，已經藉著賜給我們的聖靈，澆灌在我們心裡。"
+        },
+        {
+          "id": "r12-3-3",
+          "type": "quote",
+          "text": "我們還無能為力的時候，彌賽亞就在適當的時候替不敬虔的人死了。即便為義人捨命也很少見，雖說為一個真正的好人，也許有人有勇氣去死。可是神這樣顯明祂自己對我們的愛，在我們還是罪人的時候，彌賽亞就替我們死了。"
+        },
+        {
+          "id": "r12-3-4",
+          "type": "quote",
+          "text": "如今我們既因祂流血犧牲而被算為義，豈不更要藉著祂從神審判的烈怒中得救嗎？我們作仇敵的時候，尚且藉著神兒子的死與神和好，如今既已和好，豈不更要因祂的生命得救嗎？"
+        },
+        {
+          "id": "r12-3-5",
+          "type": "quote",
+          "text": "我們不只將來要得救，現在就以神為誇耀，因為祂已經藉著我們的主彌賽亞耶穌採取行動，我們也已經藉著祂得著了這和好。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "字幕將聖靈的稱呼記作 ruachesh，隨即有 the Holy Spirit。希伯來語通常寫作 רוּחַ הַקֹּדֶשׁ（Ruach HaKodesh）。"
+      ],
+      "timestamp": "05:36–07:31",
+      "en": ">> So since we have come to be righteous by God on account of our trust, let us continue to have shalom with God through our Lord Yeshua the Messiah. Also through him and on the ground of our trust, we have gained access to this grace in which we stand. So let us boast about the hope of experiencing God's glory. But not only that, let us boast in our troubles because we know that trouble produces endurance. Endurance produ uh endurance produces character. Character produces hope. And this hope does not let us down because God's love for us has already been poured out in our hearts through the ruachesh the Holy Spirit who's been given to us. For while we were still helpless, at the right time, the Messiah died on behalf of ungodly people. Now, it's a rare event when someone gives up his life even for the sake of somebody righteous. Although possibly for a truly good person, one might have the courage to die. But God demonstrates his own love for us in that the Messiah died on our behalf while we were still sinners. Therefore, since we have now come to be considered righteous by means of his bloody sacrificial death, how much more will we be delivered through him from the anger of God's judgment? For if we were reconciled with God through his son's death when we were enemies, how much more will we be delivered by his life now that we're reconciled? And not only will we be delivered in the future, but we are boasting about God right now because he has acted through our Lord Yeshua, the Messiah, through whom we have already received that reconciliation."
+    },
+    {
+      "id": "4",
+      "title": "朗讀羅馬書 5:12–21",
+      "englishTitle": "Reading Romans 5:12–21",
+      "blocks": [
+        {
+          "id": "r12-4-1",
+          "type": "quote",
+          "text": "事情是這樣的。罪藉著一個人進了世界，死又藉著罪進來。就這樣，死遍及全人類，因為人人都犯了罪。在妥拉（Torah，תורה）頒布以前，罪確實已經在世上了，可是沒有妥拉，罪就不算為罪。儘管如此，從亞當到摩西（Moshe），死一直作王，連那些犯罪方式跟亞當違背直接命令不完全一樣的人，也受死管轄。在這一點上，亞當預表了那位要來的。"
+        },
+        {
+          "id": "r12-4-2",
+          "type": "quote",
+          "text": "可是，白白的恩賜跟過犯不一樣。若因一人的過犯，許多人死了，神的恩典，也就是彌賽亞耶穌這一人所施的恩賜，豈不更加洋溢，惠及許多人嗎？"
+        },
+        {
+          "id": "r12-4-3",
+          "type": "quote",
+          "text": "不，白白的恩賜跟一人犯罪所帶來的結果不同。一個罪人引來審判，帶來定罪。白白的恩賜卻在許多過犯之後臨到，帶來無罪的宣判。若因一人的過犯，死就藉著那一人作王，那些領受豐盛恩典，也就是領受被算為義這份恩賜的人，豈不更要藉著彌賽亞耶穌這一人，在生命中作王嗎？"
+        },
+        {
+          "id": "r12-4-4",
+          "type": "quote",
+          "text": "換句話說，正如一次過犯使眾人都被定罪，一次義行也照樣使眾人都被算為義。正如因著……正如因著一人的悖逆，許多人成了罪人，照樣，因著另一人的悖逆，許多人也將成為義人。"
+        },
+        {
+          "id": "r12-4-5",
+          "type": "quote",
+          "text": "妥拉介入，為要使過犯增多。但罪在哪裡增多，恩典就在那裡越發增多。這一切發生，為的是叫恩典也像罪藉著死作王一樣，藉著使人被算為義而作王，好讓他們藉著我們的主彌賽亞耶穌得永生。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "5:16 的 a quiddle 依上下文按 acquittal（宣判無罪）理解。5:19 字幕兩處均為 disobedience，正文照錄為「悖逆」。希臘文後半為 ὑπακοῆς（順服）。僅憑文字無法判定是口誤或轉錄錯誤。"
+      ],
+      "timestamp": "07:31–10:00",
+      "en": "Here's how it works. It was through one individual that sin entered the world and through sin, death. And in this way, death passed through the whole human race in as much as everyone sinned. Sin was indeed present in the world before Torah was given, but sin's not counted as such when there's no Torah. Nevertheless, death ruled from Adam until Moshe, even over those whose sinning was not exactly like Adam's violation of a direct commandment. In this, Adam prefigured the one who was to come. But the free gift is not like the offense. For if because of one man's offense, many died, then how much more has God's grace, that is the gracious gift of one man, Yeshua the Messiah, overflowed to many. No, the free gift is not like what resulted from one man's sinning. For from one sinner came judgment, that brought condemnation. But the free gift came after many offenses, and it brought a quiddle. For if, because of the offense of one man, death ruled through that one man, how much more will those receiving the overflowing grace, that is the gift of being considered righteous, rule in life through the one man, Yeshua, the Messiah. In other words, just as it was through one offense [clears throat] that all people came under condemnation, so also it is through one righteous act that all people come to be considered righteous. For just as though just as through the disobedience of the one man, many were made sinners, so also through the disobedience of the other man, many will be made righteous. And the Torah came into the picture so that the offense would proliferate. But where sin proliferated, grace proliferated even more. All this happened so that just as sin ruled by means of death, so also grace might rule through causing people to be considered righteous, so that they might have eternal life through Yeshua, the Messiah, our Lord."
+    },
+    {
+      "id": "5",
+      "title": "我們常用的詞，到底是什麼意思？",
+      "englishTitle": "What do familiar words mean?",
+      "blocks": [
+        {
+          "id": "r12-5-1",
+          "type": "paragraph",
+          "text": "我跟你們說，這裡頭的神學差不多有兩大卡車那麼多。不好意思。我這會兒正叫人把它卸在後頭呢！"
+        },
+        {
+          "id": "r12-5-2",
+          "type": "paragraph",
+          "text": "我想，你們大多數人跟著「亞伯拉罕的後裔」（Seed of Abraham）的妥拉課程（Torah Class）學習，是想更了解神是誰，想知道祂對我們說的話究竟要傳達什麼。"
+        },
+        {
+          "id": "r12-5-3",
+          "type": "paragraph",
+          "text": "我盼望你們也想更深入了解基督徒之間很常用、甚至天天在用的一些詞和說法。像「罪」、「死」，甚至「藉著基督」（through Christ），比如「我藉著基督，什麼都能做」。"
+        },
+        {
+          "id": "r12-5-4",
+          "type": "paragraph",
+          "text": "我們很少停下來問自己幾個很基本的問題，這些詞到底是什麼意思？我們在教會或會堂裡也同樣很少聽到有人給它們下定義。人家一用，就當我們懂了。"
+        },
+        {
+          "id": "r12-5-5",
+          "type": "paragraph",
+          "text": "結果呢？這些對信仰這麼重要的詞句，信徒只有個模糊的概念。要不就是我們自己有一套理解，卻不知道別的基督徒，或一般不信的人，聽到這些詞想到的可能很不一樣。"
+        },
+        {
+          "id": "r12-5-6",
+          "type": "paragraph",
+          "text": "我們要動手來補……補救這個問題，不過你們得有耐心，得專心。懂得這些聖經用語固然重要，要解釋清楚可不一定容易。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "10:00–12:07",
+      "en": "Now, [clears throat] let me tell you, there's about two truckloads of theology in there. Excuse me. I'm having it dumped right back there right at this very moment. You know, I think the reason that most of you are studying with seed of Abraham Torah class is because you want a better understanding of who God is. You want to know what his word to us is intended to impart. I'm hoping that you are also seeking to better understand certain terms and certain expressions that are in common, if not daily, use among Christians. terms like sin, death, even through Christ, like I can do anything through Christ. You know, we seldom stop and ask ourselves some very basic questions about exactly what those terms mean. And equally seldom do we ever hear them defined in the church or a synagogue setting. The terms are used and then we're expected to know. The result is the believers have a somewhat hazy understanding of those terms and expressions that are so central to our faith or we have our own understanding of their meaning unaware that to other Christians or to the unbelieving population in general those terms can have quite a different meaning. Now, we're going to work on remedi remedying that, but you're going to need to be patient and attentive. As important as understanding these biblical terms is, they are not necessarily easy to explain."
+    },
+    {
+      "id": "6",
+      "title": "與神享有 shalom",
+      "englishTitle": "Shalom with God",
+      "blocks": [
+        {
+          "id": "r12-6-1",
+          "type": "paragraph",
+          "text": "一上來，第一節就看見保羅說，我們的確因信靠神而成了義人。那麼，我們就要藉著我們的主彌賽亞耶穌，維持這份剛得著的、與神之間的平安。"
+        },
+        {
+          "id": "r12-6-2",
+          "type": "paragraph",
+          "text": "我們用的《猶太人全本聖經》用的是 shalom（שָׁלוֹם），代替 peace。英文聖經最常把 shalom 譯作 peace。可是平安，shalom，在聖經裡是什麼意思？"
+        },
+        {
+          "id": "r12-6-3",
+          "type": "paragraph",
+          "text": "通常說跟誰和平相處，在這裡就是跟神和平相處，我們會從軍事的角度去想，敵對結束了，和平了。可是聖經很少談這種和平，尤其從屬靈角度來說。所以我們要把 peace 的意思擴大到整全的安好（well-being），這更接近希伯來人所說的 shalom。"
+        },
+        {
+          "id": "r12-6-4",
+          "type": "paragraph",
+          "text": "第一節的平安不單指停止敵對，也指我們從主領受全人的安好。這種安好唯有神能給，帶給我們持久的安慰，讓我們感到受保護，有保護，有摯愛，重新恢復完整。其中也含有恩典的成分。"
+        },
+        {
+          "id": "r12-6-5",
+          "type": "paragraph",
+          "text": "許多註釋家會爭辯，這裡的平安確實是指神和人停止敵對，因為和平是和好的結果。可是這跟神的性情並不完全吻合。你看，父並不是一位滿懷敵意的神。和好也未必總是發生在仇敵之間。"
+        },
+        {
+          "id": "r12-6-6",
+          "type": "paragraph",
+          "text": "祂愛祂所造的，即使我們不愛祂。祂甚至可能……我們甚至可能敵視祂。不然，你怎麼解釋神為了那些反對祂的人捨了自己的兒子？即使祂懲罰人，所懷的也是公義之心，並無敵意。說到神的忿怒，敵意的成分很少，更多的是悖逆理當承受的後果。"
+        },
+        {
+          "id": "r12-6-7",
+          "type": "paragraph",
+          "text": "法庭上，一個人犯了罪，被判有罪，坐了牢，這哪裡是司法上的敵意？這是罰當其罪。所以，在這個上下文裡，與神有 shalom，與神和平，至少對信徒來說，意思不可能僅止於人和神之間的仇恨結束了。它也一定是說，神使我們為義，稱我們為義時，我們就領受了神所賜的平安，前提是我們一直住在祂裡面。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "12:07–16:15",
+      "en": "[clears throat] Thus, right off the bat in verse one, we see Paul say that we have indeed become righteous by our trust in God. So then we need to maintain our newly found peace with God through our Lord Yeshua, the Messiah. Our complete Jewish Bible uses the word shalom instead of peace. English Bibles most often translate shalom as meaning peace. But what does peace what does shalom mean biblically? Now typically peace with someone in this case peace with God peace with God is thought of in military terms as in peace instead of hostility. However, because that kind of peace is seldom spoken of in in scriptures, especially when speaking from a spiritual aspect, we need to expand the meaning from peace to well-being because that more closely approximates the meaning of the Hebrew concept of shalom. Peace is not meant in verse one as only a sessation of hostilities. It is meant as our receiving overall well-being from the Lord. This is a type of well-being that can only come from God and it gives us a lasting comfort, a sense of protection and protection and devotion, a return to wholeness. It also involves aspects of grace. Now, many commentators will argue that indeed the term peace is meant as a sessation of hostilities between God and man because peace is the result of reconciliation. But that doesn't entirely dovetail very well with the character of God. See, the father is not a hostile God. And reconciliation doesn't always have to be between enemies. He is a God who loves his creatures even when we don't love him. He might even we might even be hostile towards him. Otherwise, how do you account for God giving up his son for the sake of those who are against him? Even when he punishes humans, it's not done with a sense of hostility. It's done with a sense of justice. God's wrath is much less about hostility, much more about the just consequence of rebellion. You know, in a court of law, when a person commits a crime and they're judged guilty and they go to prison, that's not about judicial hostility. It's about proportional justice. Therefore, it cannot be that shalom with God, peace with God in this context mean only that enmity between man and God is over for the believer anyway. It must also mean that upon God righteousing us, justifying us, we receive the divine gift of shalom provided we continue to abide in him."
+    },
+    {
+      "id": "7",
+      "title": "「藉著我們的主」這句簡語",
+      "englishTitle": "Through our Lord",
+      "blocks": [
+        {
+          "id": "r12-7-1",
+          "type": "paragraph",
+          "text": "接著我們聽到，這份與神之間的平安是怎麼來的。注意聽，來了，「藉著我們的主彌賽亞耶穌」。這是什麼意思？"
+        },
+        {
+          "id": "r12-7-2",
+          "type": "paragraph",
+          "text": "「藉著我們的主」是新約裡保羅特別愛用的一種簡略說法。回到羅馬書三章25節，我們讀到，耶穌藉著祂的信實成為我們的施恩座。藉著耶穌的信實。我們已經給信實（faithfulness）下過定義，就是有信心的人實實在在做出來的善工和行為，諸如此類。"
+        },
+        {
+          "id": "r12-7-3",
+          "type": "paragraph",
+          "text": "所以，「藉著我們的主」或「藉著基督」，意思更接近這樣。我們現在得以來到父神面前，是因我們信靠耶穌的完全、祂的工作、祂的行為、祂甘願獻上自己，為我們的罪贖罪。"
+        },
+        {
+          "id": "r12-7-4",
+          "type": "paragraph",
+          "text": "這一長串話實在太難記了，說到我們怎樣得以跟神有和平、有 shalom，講這麼一大串當然也太長了。或許乾脆縮成「藉著我們的主耶穌所做的工作和行為」更好。這就更能表達保羅的意思。藉著我們的彌賽亞耶穌所做的工作和行為。"
+        },
+        {
+          "id": "r12-7-5",
+          "type": "paragraph",
+          "text": "第二節證明我給你們下的這個定義是對的，因為保羅在這裡多告訴我們一點，「藉著耶穌」、「藉著基督」是什麼意思，帶給我們什麼。既然是信靠另一位所做的工作，基督的工作，使我們與神有這份平安，那麼我們唯一該誇口的，就是說出我們多麼盼望經歷神的榮耀。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "16:15–18:43",
+      "en": "But then we are told that this shalom with God happens and here it comes through our Lord Jesus the Messiah. What does that mean? through our Lord is a kind of New Testament shortorthhand that Paul particularly favors. Back in Romans 3:25, we were told that Yeshua is our mercy seat through his faithfulness. Through Yeshua's faithfulness. Now we have already defined faithfulness as the tangible good works and deeds of a person who has faith whatever. So the phrase through our Lord or through Christ more means this. We can now access God the Father by means of our trust in the perfection, the works, the deeds, the willing sacrifice of Yeshua who atoned for our sins. Now, since that's certainly way too many words to remember, certainly to use when speaking about how we obtain our peace, our shalom with God, then perhaps we could just better reduce that down to simply through the works and deeds of our Lord Yeshua. That much better captures Paul's meaning. through the works and deeds of Yeshua, our Messiah. Now, verse two proves this definition that I've given you to be the case because what we have is Paul providing a little more information about what through Yeshua or through Christ means what it provides. And since it is a it is our trust in the works of another the works of Christ that has given us this shalom with God then the only boasting that we ought to do is in the expression of our hope of experiencing God's glory."
+    },
+    {
+      "id": "8",
+      "title": "誇口、歡喜與神的榮耀",
+      "englishTitle": "Boasting and God’s glory",
+      "blocks": [
+        {
+          "id": "r12-8-1",
+          "type": "paragraph",
+          "text": "這裡又有兩個詞得解釋，誇口和神的榮耀。《猶太人全本聖經》在這裡用 boast（誇口），要說這個字選得好，我很懷疑。它要譯的希臘字是 kcomi。許多英文譯本譯成 rejoice 或 exalt。有趣的是，有時甚至譯成 glory。"
+        },
+        {
+          "id": "r12-8-2",
+          "type": "paragraph",
+          "text": "可是我們看到「神的榮耀」（the glory of God）這句話時，譯成「榮耀」的希臘字一向是 doca。Doca。Doca 的意思是光輝，或是崇高的狀態。"
+        },
+        {
+          "id": "r12-8-3",
+          "type": "paragraph",
+          "text": "兩個不同的希臘字，譯成英文 glory 都說得通，可是譯者不願意把這句譯成這樣。"
+        },
+        {
+          "id": "r12-8-4",
+          "type": "quote",
+          "text": "所以，讓我們以盼望經歷神的榮耀為榮吧！（So let us glory about the hope of experiencing God's glory.）"
+        },
+        {
+          "id": "r12-8-5",
+          "type": "paragraph",
+          "text": "聽起來挺怪，也有點讓人糊塗。所以通常會換個句式，把第一個 glory 換成 exalt 或 rejoice。《猶太人全本聖經》選了 boast。我不太喜歡。"
+        },
+        {
+          "id": "r12-8-6",
+          "type": "paragraph",
+          "text": "那麼這裡說我們應當為什麼歡喜呢？為神的榮耀歡喜，意思就是我們應當為神的光輝慶祝，大大歡喜。可是保羅這段話到底要說什麼？神的榮耀是什麼？神的光輝是什麼？"
+        },
+        {
+          "id": "r12-8-7",
+          "type": "paragraph",
+          "text": "保羅講的光輝，並不是人間君王穿戴全套王服時的華美，或他們那份貴族氣派。他說，我們作信徒的，要期待那神聖的光照，使我們的人性完整、完全。這光照唯有置身神面前，沐浴在祂神聖的光輝中才有。"
+        },
+        {
+          "id": "r12-8-8",
+          "type": "paragraph",
+          "text": "你們有誰記得出埃及記裡，摩西在神面前待了很久以後，發生了什麼事？他從西奈山（Mount Si）下來時，真的在發光，或者說得更好些，發出照亮人的光。他臉上放出的光讓百姓又困惑又害怕，摩西只好在以色列人當中時戴上帕子。"
+        },
+        {
+          "id": "r12-8-9",
+          "type": "paragraph",
+          "text": "所以，就人而言，神的榮耀包括恢復人類在亞當失去恩寵以前原有的歸宿。這全都包含在「神的榮耀」這個極大的概念裡。這段經文談到人的復原，甚至會比亞當起初的狀態提升到無可比擬的地步，更像耶穌升天時那種崇高的狀態。將來我們就是那樣。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "羅 5:2 的兩個詞是 καυχώμεθα（詞典形 καυχάομαι）與 δόξης（詞典形 δόξα）。字幕音寫為 kcomi、doca，另作 exalt，可能指 exult（歡欣）。Mount Si 按出埃及記的語境理解為 Mount Sinai。"
+      ],
+      "timestamp": "18:43–22:50",
+      "en": "Now here we have two more terms that need some definition. boasting and God's glory. The Complete Jewish Bible uses the word boast here, and I think that's pretty dubious, calling us a good choice. The Greek word it's attempting to translate is kcomi. Many English versions translate that word as rejoice or exalt. In fact, sometimes it's even translated interestingly as glory. However, when we see the term the glory of God, the Greek word that is translated as glory in that case is always the Greek word doca. Doca. Now, doca means splendor or it means an exalted state. So since we have two different Greek words that can both be legitimately translated into English as glory translators do not want the passage to read. So let us glory about the hope of experiencing God's glory. That sounds odd, a little bit confusing. So they usually choose a different construction and they replace the first glory with the word exalt or rejoice. The complete Jewish Bible chose boast. I don't like that too much. So was used here to say that we should rejoice in what? Rejoice in God's glory means we should celebrate or have great rejoicing in God's splendor. Yet, what is Paul actually getting at in this passage? What is God's glory? What is God's splendor? Paul is not speaking about splendor in the sense of how human kings appear in all their regal clothing. or their aristocratic bearing. He is saying that as believers we are to look forward to that divine illumination of the wholeness, the perfection of our humanity that comes only from the divine radiance of being in God's presence. Do any of you recall the book of Exodus and what happened to Moses after he spent a lot of time in God's presence? He literally radiated light or better illumination when he came down from Mount Si. The radiance emitting from his face so confused and frightened the people that Moses took to wearing a veil when he was around the Israelites. So God's glory in relation to humans involves a recovery of this original destiny of mankind before Adam fell from grace. all wrapped up in this huge concept of God's glory. This passage speaks of the restoration of human beings that will even be immeasurably enhanced beyond the original state of Adam into something that more resembles Yeshua's exalted state as he ascended to heaven. That's what it's going to be like for us."
+    },
+    {
+      "id": "9",
+      "title": "患難真的會生出盼望嗎？",
+      "englishTitle": "Does trouble produce hope?",
+      "blocks": [
+        {
+          "id": "r12-9-1",
+          "type": "paragraph",
+          "text": "可是第三節，保羅說了句叫人不安的話。大家看看，老實說，事情通常不會像他說的那樣發展。他說："
+        },
+        {
+          "id": "r12-9-2",
+          "type": "quote",
+          "text": "我們遇到患難和麻煩，應當歡喜，因為我們知道，他說，我們知道患難生忍耐，忍耐使我們的品格成長，品格成長就生出盼望。"
+        },
+        {
+          "id": "r12-9-3",
+          "type": "paragraph",
+          "text": "真的嗎，各位？一生中碰上大患難的人，到頭來盼望更多的可沒幾個。事實上，約伯是有史以來最敬虔的人之一，等到苦難把他整個人壓垮時，他也放棄了盼望，還把神說錯了。人遭逢大患難，更可能出言攻擊神，甚至離棄祂。"
+        },
+        {
+          "id": "r12-9-4",
+          "type": "paragraph",
+          "text": "這些年我多次去以色列（Israel），遇到好些大屠殺的受害者。有件事讓我個人很難過，我發現我遇到的這些人，大多因為那些恐怖的經歷，已經不再相信神了。"
+        },
+        {
+          "id": "r12-9-5",
+          "type": "paragraph",
+          "text": "當然，保羅談的是那些藉著彌賽亞耶穌的信實，真實而持久地信靠神的人，他們經歷患難會有什麼結果。少了這份信靠，剛才我說的悲慘結局就容易發生得多。可是有了對神的信靠，對一個滿有信心的信徒來說，患難確實會帶來忍耐，忍耐會帶來品格，品格會生出盼望。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "22:50–24:58",
+      "en": "But in verse three, Paul says something troubling. Take a look at it because honestly, what he's saying doesn't usually turn out that way. He says, 'We ought to rejoice in our tribulations and our troubles because we know, he says, well, we know that tribulation produces endurance. Endurance grows our character. Growing character produces hope. Really, folks, not very many who experience great tribulation in their lives wind up with more hope. In fact, Job as one of the godliest men who ever lived gave up hope and he mischaracterized God once his troubles just overwhelmed him. It's more likely for humans who experience great tribulation to speak against God or even to abandon him. You know, a sad revelation for me personally has been that as I've met a number of Holocaust victims over my many years of traveling to Israel, most of them have given up belief in God due to their horrific experiences. Of course, what Paul is speaking about is the outcome of tribulations with those who have a true abiding trust in God through the faithfulness of Messiah Yeshua. Because without that trust, the sad result that I just spoke about is far more likely. But with that trust in God, then indeed for a confident believer, tribulation will achieve endurance. Endurance will achieve character and character will produce hope."
+    },
+    {
+      "id": "10",
+      "title": "保羅盼望的是什麼？",
+      "englishTitle": "What hope does Paul mean?",
+      "blocks": [
+        {
+          "id": "r12-10-1",
+          "type": "paragraph",
+          "text": "現在又有個問題要問你們。保羅說的是什麼盼望？盼望！我的意思是，盼望我們的試煉和患難會逆轉嗎？也許問題會解決，呃，會結束？還是盼望小說、電影裡那種大團圓結局？我太太尤其喜歡，其實我們都想要。"
+        },
+        {
+          "id": "r12-10-2",
+          "type": "paragraph",
+          "text": "在使徒行傳裡，這就是我們先讀那卷書的原因，在使徒行傳裡，保羅每次談到盼望，總跟從死人中復活有關。每一次。沒有理由認為他在這裡另有所指。我們的盼望就是從死人中復活。"
+        },
+        {
+          "id": "r12-10-3",
+          "type": "paragraph",
+          "text": "對人來說，死亡向來是可怕又逃不掉的前景。所以許多文化發展出一整套繁複的死亡崇拜。像埃及人（Egyptians），建了金字塔，裡頭擺滿奢華的物品，供法老在死人之地享用。這當然是異教徒的幻想。"
+        },
+        {
+          "id": "r12-10-4",
+          "type": "paragraph",
+          "text": "可是主神藉著耶穌，這復活盼望的初熟果子，解決了這個難題。祂應許所有的人，所有的人，在某個時候都要從死人中復活。問題是，大多數人復活後要面對作審判官的神，祂要定他們永遠的罪。"
+        },
+        {
+          "id": "r12-10-5",
+          "type": "paragraph",
+          "text": "可是我們這些藉著耶穌的信實信靠神的人，將要復活，進入永生，享有平安。這是信徒所擁有的盼望，別人都沒有，也不可能有。這就是保羅在這裡說的盼望。保羅所說的這種盼望，基本上是信徒一生中一連串事情的最終結果。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "24:58–27:31",
+      "en": "But now here's another question for you. What hope is it that Paul is speaking about? Hope. I mean, is it that our trials and tribulations will be overturned? Maybe it'll be solved, uh, ended, or is it that happy ending that especially my wife, but we all want in novels and in movies? In the book of Acts, it's why we studied it first. In the book of Acts, when Paul spoke about hope, it always had to do with resurrection from the dead. always. And there's no reason to think that he means something different here. Our hope is resurrection from the dead. Death has always been terrifying and an unavoidable prospect for humans. That's why many cultures invented elaborate death cults. cults like the Egyptians who built pyramids, furnished them with lavish items for their pharaohs to enjoy in the land of the dead. This of course was pagan fantasy. But the Lord God solved this dilemma through Yeshua, the first fruits of this hope of resurrection by promising that all humans, all humans are going to be resurrected from the dead at some point in time. The problem is most are going to be resurrected to face God as the judge who's going to condemn them for all eternity. But for those who trust God through Yeshua's faithfulness, we will be resurrected into eternal life and shalom. That is the hope that believers possess that no one else does or can. And that is the hope that Paul is speaking of here. Paul's kind of hope is essentially the end result of a chain of events in the life of a believer."
+    },
+    {
+      "id": "11",
+      "title": "「我們」與「不敬虔的人」",
+      "englishTitle": "We and the ungodly",
+      "blocks": [
+        {
+          "id": "r12-11-1",
+          "type": "paragraph",
+          "text": "請注意第六節，保羅怎麼說我們還無能為力的時候。他說："
+        },
+        {
+          "id": "r12-11-2",
+          "type": "quote",
+          "text": "彌賽亞替不敬虔的人死了。"
+        },
+        {
+          "id": "r12-11-3",
+          "type": "paragraph",
+          "text": "所以保羅把自己也算進去了，這個「我們」還包括所有信徒。在這件事上，他沒有區分猶太信徒和外邦信徒。我們還得注意，他實際上把「我們」和「不敬虔的人」當作同義詞了。這裡藏著一層很深的意思，我們得承認。"
+        },
+        {
+          "id": "r12-11-4",
+          "type": "paragraph",
+          "text": "保羅是在說，相信有神，並不能使我們免於不敬虔。保羅接受基督以前，就信以色列的神。羅馬那些信主的猶太人在接受基督以前，也信以色列的神。我們可以信神，卻仍舊無助、無力、有罪，按保羅的定義，仍舊不敬虔。"
+        },
+        {
+          "id": "r12-11-5",
+          "type": "paragraph",
+          "text": "對保羅來說，不敬虔並不表示你對神連一點信仰都沒有。意思是你的行為證明你不順服祂。就是這個意思。這就叫不敬虔。保羅說，聽起來也許難以置信，偏偏就是這種人，哎呀，這可是古往今來最大的諷刺！彌賽亞就是為這種人死的。"
+        },
+        {
+          "id": "r12-11-6",
+          "type": "paragraph",
+          "text": "這想法我們聽來也許有點激進，可是早在許多年前，保羅的主就說過同樣的話。路加福音五章30到32節："
+        },
+        {
+          "id": "r12-11-7",
+          "type": "quote",
+          "text": "法利賽人（Parshim，Pharisees）和他們的妥拉教師憤憤不平地向祂的門徒抗議說：「你們為什麼跟稅吏、跟罪人一起吃喝？」"
+        },
+        {
+          "id": "r12-11-8",
+          "type": "quote",
+          "text": "回答他們的是耶穌。祂說：「需要醫生的是病人，健康的人用不著。我來不是要召義人，我來是要召罪人離開罪，轉向神。」"
+        },
+        {
+          "id": "r12-11-9",
+          "type": "paragraph",
+          "text": "保羅承認，一個人會為另一個人捨命，聽來實在不大可能，即使身陷危險的是個相當正派的人，是個義人。要是那個好人非常特別，倒還稍微可以想像。"
+        },
+        {
+          "id": "r12-11-10",
+          "type": "paragraph",
+          "text": "可是神讓自己的兒子替罪人死，保羅說，是不敬虔的人，壞人，壞人！神就這樣顯出人間聞所未聞的愛。你看，這就證實了我的主張，神不是一位滿懷敵意的神。我們的神沒有敵意。所以你知道嗎？我們形容祂是怎樣的一位神，真的得非常小心。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "27:31–31:18",
+      "en": "Now, please notice in verse six how Paul speaks of when we were still powerless. The Messiah died on behalf of ungodly people. He says, so Paul's not only including himself, the we includes all believers. He makes no distinction here between Jewish and Gentile believers in this regard. But we must also notice that he essentially makes synonyms of the terms we and ungodly. See, there's something hidden deep here that we need to acknowledge. Paul is saying that belief in God does not keep us from being ungodly. Before Paul accepted Christ, he believed in the God of Israel. Before the believing Jews of Rome accepted Christ, they believed in the God of Israel. We can believe in God and still be helpless, powerless, sinful, and by Paul's definition, ungodly. For Paul, ungodly does not mean that you don't have some level of belief in God. It means that your behavior proves you don't obey him. That's what it means. That's being ungodly. And as unlikely as it might sound, says Paul, this is exactly the kind of people, oh, here's the irony of all time. This is the kind of people that Messiah died for. Now that thought might sound a little bit radical to us except that Paul's masters said the same thing many years earlier in Luke 5 30 through32. Parshim, the Pharisees and their Torah teachers protested indignantly uh against his disciples, saying, \"Why do you eat and drink with tax collectors, with sinners?\" It was Yeshua who answered them. He said, \"The ones who need a doctor aren't the healthy, it's the sick. I've not come to call the righteous. come to call sinners to turn to God from their sins. Paul acknowledges that it sounds entirely unlikely that one person would give up his own life for another even if that person who is in danger is a pretty decent person is righteous. Although it's slightly more imaginable if that good person was very special. But by allowing his own son to die on behalf of sinners, Paul says ungodly people, bad people, bad people. God demonstrated a love that's unheard of among humans. See, this validates my contention that God is not a God of hostility. We don't have a hostile God. So, you know what? We need to be really careful how it is that we characterize him."
+    },
+    {
+      "id": "12",
+      "title": "既已和好，更要得救",
+      "englishTitle": "Reconciled and saved",
+      "blocks": [
+        {
+          "id": "r12-12-1",
+          "type": "paragraph",
+          "text": "有了這個事實，保羅接著就在第九節說了下面這番話。你們看看。我想，解釋這一節，最好借用道格拉斯・穆（Douglas Moo）在羅馬書註釋裡的話。你們一面看著第九節的字句，一面聽聽這番話。"
+        },
+        {
+          "id": "r12-12-2",
+          "type": "quote",
+          "text": "神若已經做了更難的事，使不配的罪人與祂和好，稱他們、稱他們為義，那麼，要祂完成比較容易的事，救那些已經被帶進這種關係裡的人脫離末世的忿怒，我們豈不更能信賴祂嗎？"
+        },
+        {
+          "id": "r12-12-3",
+          "type": "paragraph",
+          "text": "你看，神要救贖邪惡的人類，得捨棄祂那完全的兒子的性命來換他們的命，換我們的命。這是何等浩大的工程！如今祂已經做到了，那當然不用說了，耶穌的死既然是為了拯救，那些因這件了不起的事而受惠的人，就會蒙保護，免受神的忿怒。"
+        },
+        {
+          "id": "r12-12-4",
+          "type": "paragraph",
+          "text": "所以藉基督得贖和得救脫離神的忿怒，是一整套給你的。你們高興吧？哇，我可高興了！有史以來最划算的買一送一！"
+        },
+        {
+          "id": "r12-12-5",
+          "type": "paragraph",
+          "text": "第十節跟第九節平行，顯出神本性中兩個最根本的特徵之一。前幾課我們談過這兩個特徵。"
+        },
+        {
+          "id": "r12-12-6",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "神從無中創造萬有。",
+            "神使生命從死亡中產生。"
+          ]
+        },
+        {
+          "id": "r12-12-7",
+          "type": "paragraph",
+          "text": "這裡保羅強調，神賜給罪人嶄新而永恆的生命，所用的方法就是耶穌的死。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "Douglas Moo 引文按課堂所引英文翻譯，未與註釋書的印刷版本核對。"
+      ],
+      "timestamp": "31:18–33:43",
+      "en": "So, as a result of this fact, Paul says the following in verse 9, take a look at it. I think that verse can be best explained by the words of Douglas Moo in his commentary on Romans. Just listen to this as you kind of look at the words of verse 9. If God has already done the more difficult thing, which is to reconcile and justify and justify unworthy sinners, how much more can he be depended upon to accomplish the easier thing? to save from end times wrath those who have been brought into such a relationship with him. See that is it was a monumental undertaking by God to bring about redemption for evil mankind by giving up his perfect son's life in exchange for theirs in exchange for ours. So now that he's done that, well, it goes without saying that since the purpose for Yeshua's death was to save, well then those who have benefited from that awesome act are going to be protected from God's wrath. So redemption through Christ and being saved from God's wrath comes as a package deal. Aren't you glad? Man, I am best two for one sale in history. Verse 10 now is parallel to verse 9 and it demonstrates one of the two most fundamental characteristics that identifies God's nature. Now, we talked about these characteristics a couple of lessons ago. First, God creates everything from nothing. Characteristic number two, God brings life from the dead. Here Paul emphasizes that the way God brought new and eternal life to sinners was by means of the death of Yeshua."
+    },
+    {
+      "id": "13",
+      "title": "從亞伯拉罕回溯到亞當",
+      "englishTitle": "From Abraham back to Adam",
+      "blocks": [
+        {
+          "id": "r12-13-1",
+          "type": "paragraph",
+          "text": "保羅現在轉到第五章從第12節開始、到第21節結束的這一段。如果說整個第五章是羅馬書一到四章的結論和總結，那麼第五章12到21節就可以說是保羅剛才在1到11節所說的話的結論。"
+        },
+        {
+          "id": "r12-13-2",
+          "type": "paragraph",
+          "text": "這十節，12到21節，把我們帶進了一片神學雷區。真要剖析，恐怕可以花上一個月，不過我們不會這麼做。其中最有爭議的一點，就是這一段觸及神學家所謂的「原罪教義」（doctrine of original sin）。基督教內部對此有好幾種不同的看法，還牽涉到一個更基本的概念，罪是什麼？"
+        },
+        {
+          "id": "r12-13-3",
+          "type": "paragraph",
+          "text": "猶太人的看法截然不同。所以從保羅的日子起，猶太教和基督教在這敏感的問題上就一直有分歧。事實上，到保羅那個年代，猶太教對罪和罪的來源早已有一套相當完整的說法。我敢跟你們說，羅馬有些猶太人讀到信上這一段，很可能就把信放下，再也不讀了。這個話題就是這麼敏感。保羅的話跟猶太教傳統所信的就是這麼格格不入。"
+        },
+        {
+          "id": "r12-13-4",
+          "type": "paragraph",
+          "text": "可是這幾節裡，你聽不到保羅用「猶太人」和「外邦人」這兩個詞。他這番話的範圍涵蓋全世界。保羅談的是整個人類，不作任何區分。人人都只歸在「人」這一類，就像亞伯拉罕還沒被分別出來歸給神以前的世界一樣。"
+        },
+        {
+          "id": "r12-13-5",
+          "type": "paragraph",
+          "text": "再說，保羅剛談過基督的死怎樣為猶太人帶來盼望，這件事怎樣發生在他們還是罪人、壞人、不敬虔的人的時候。現在他開始解釋，同一件事會給全世界帶來什麼好處。為了具體說明，他指出耶穌和亞當之間的一個相似之處。"
+        },
+        {
+          "id": "r12-13-6",
+          "type": "paragraph",
+          "text": "所以，保羅先用亞伯拉罕，現在又用亞當來解釋福音，解釋為什麼需要福音，福音怎樣起作用。誰還說福音是新約才有的新發明呢？"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "33:43–37:10",
+      "en": "Paul now moves to a section of chapter 5. that begins in verse 12, ends in verse 21. [clears throat] Now, while chapter 5 can be said to be as a whole a conclusion and a summation for Romans chapters 1-4, verses 12- 21 of chapter 5 can be said to be a conclusion for what Paul has just said in verses 1- 11. And these 10 verses 12- 21 leads us into a theological minefield that we could probably spend a month dissecting, but we won't. One of the most controversial aspects of this section is that it approaches the subject of what theologians call the doctrine of original sin. And while Christianity has several different viewpoints on this subject, this spills over into the even more basic concept of what is sin. The Jewish viewpoint is altogether different. And so Judaism and Christianity have been at odds on this delicate matter since Paul's day. In fact, since the issue of sin and where it came from was already well formulated within Judaism by Paul's era, I can assure you that when some of the Jews of Rome read this part of the letter, they probably set the letter down and read no further. So sensitive is that subject. So at odds with Paul was Paul's statement against what Judaism traditionally believed. And yet we won't hear Paul using the terms Jews and Gentiles in these verses. Rather the scope of Paul's comments is universal. Paul is dealing with all mankind in general without distinction of any kind. Everyone simply falls under the category of human being the way the world was before Abraham was set apart for God. Now further after speaking about how Christ's death brought hope to the Jewish people and how that occurred while they were even yet sinners, bad people, ungodly people. Paul now begins to explain this positive effect that this same event was going to have on the whole world. And to flesh this out, he points towards a similarity between Yeshua and Adam. So Paul first used Abraham. Now he uses Adam to explain the gospel, why it was needed, how it works. So much for the gospel being a New Testament innovation."
+    },
+    {
+      "id": "14",
+      "title": "一句經文牽動多少問題？",
+      "englishTitle": "The reach of Romans 5:12",
+      "blocks": [
+        {
+          "id": "r12-14-1",
+          "type": "paragraph",
+          "text": "毫無疑問，貫穿這十節的主題是，必須有基督忠信到底、死在十字架上，才能抵消亞當的不忠。當初正是亞當的不忠把人類推進了罪的深淵。所以第12節說："
+        },
+        {
+          "id": "r12-14-2",
+          "type": "quote",
+          "text": "就是那一個人，亞當，把罪帶進這個世界，死也隨著罪來了。"
+        },
+        {
+          "id": "r12-14-3",
+          "type": "paragraph",
+          "text": "罪和死一出現在地上，從那時起就蔓延到每一個人身上。人人都會犯罪，所以人人都會死。"
+        },
+        {
+          "id": "r12-14-4",
+          "type": "paragraph",
+          "text": "這節經文在神學上的含義如此深遠，整本聖經裡恐怕只有創世記一章1節能跟它相比。"
+        },
+        {
+          "id": "r12-14-5",
+          "type": "quote",
+          "text": "起初，神創造天地。"
+        },
+        {
+          "id": "r12-14-6",
+          "type": "paragraph",
+          "text": "妥拉開頭這幾個字的影響無可估量。毫無疑問，這些字確切的意思是什麼，大家會一直爭論到耶穌回來。羅馬書五章12節也一樣，至少基督徒當中是這樣。你看，這一節把我們帶進了原罪教義的範疇。你怎麼解釋這幾個字，跟你怎麼理解救贖有極大的關係。當然也影響我們怎麼理解罪和死起初究竟是怎麼進到這世界來的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "37:10–39:04",
+      "en": "Now, without doubt, the theme that pulls these 10 verses together is that Christ's faithfulness to die on the cross was needed to counteract Adam's unfaithfulness that first sent humanity into the abyss of sin. Thus says verse 12, \"It was that one person, Adam, brought sin into this world, and with sin came death.\" And once sin and death appeared on earth, it propagated itself throughout every human being from that time forth. Everyone would sin, so everyone would die. This verse is so enormous in its theological implications that perhaps the only comparable verse in the Bible is Genesis 1:1. In the beginning, God created the heavens and the earth. The impact of those first words of the Torah is incalculable. And no doubt debate about the precise meaning of those words is going to continue until Yeshua returns. It is that same way with this Romans 5:12, at least it is among Christians. This verse, you see, enters us into the realm of the doctrine of original sin. How one interprets these words has a great deal to do with how a person might understand redemption. And it certainly affects our understanding of how sin and death ever entered this world in the first place."
+    },
+    {
+      "id": "15",
+      "title": "伊甸園裡究竟發生了什麼？",
+      "englishTitle": "What happened in Eden?",
+      "blocks": [
+        {
+          "id": "r12-15-1",
+          "type": "paragraph",
+          "text": "大多數基督徒聽說基督教裡根本沒有一套人人接受的原罪教義，都會大吃一驚。好幾套原罪教義，隨你挑哪一套，跟猶太人對這件事的想法都合不來。兩個不同的世界。"
+        },
+        {
+          "id": "r12-15-2",
+          "type": "paragraph",
+          "text": "我……我主要會借重大衛・斯特恩博士（Dr. David Stern）整理的出色成果，給你們來個《讀者文摘》式的簡明版，解釋各種原罪觀。倒不一定因為他的最好，主要是斯特恩博士解釋得有條有理、簡明扼要，不會鑽得太深，也不會太專門，所以我想很適合我們用。"
+        },
+        {
+          "id": "r12-15-3",
+          "type": "paragraph",
+          "text": "好，希望你們準備好了。就像我開頭提醒過你們的，像我每個星期都提醒你們的，我要你們專心聽這個重要問題。因為無論對猶太教還是基督教來說，亞當在伊甸園（Garden of Eden）裡出了什麼事，幾乎就是信仰最根本的問題了。你相信園子裡實際發生了什麼，會大大影響你怎麼看罪、救贖、死亡和救恩。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "39:04–40:38",
+      "en": "Now, most Christians are caught off guard when they hear that there is no such thing as one universally accepted doctrine of original sin within Christianity. Whichever one of the several original sin doctrines one might choose, it in no way lines up with Jewish thought on the matter. Two different worlds. I'm I'm going to rely mostly on the fine work that Dr. David Stern put together in order to give you kind of a reader digest version of explaining the various views of original sin. Not necessarily because it's the best, but rather because Dr. Stern explains it in an organized and a concise way that doesn't go too deep, doesn't get too technical, and so it's, I think, suitable for our purposes. Now, I hope you're ready. As I warned you at the beginning, as I warn you every week, I want you to focus on this important issue because what happened in the Garden of Eden with Adam, well, that's about as foundational of a faith issue as it gets when it comes to both Judaism and Christianity, depending on what one believes actually happened in the garden. has a significant effect on how we might view sin, redemption, death, and salvation."
+    },
+    {
+      "id": "16",
+      "title": "原初的污穢與罪責",
+      "englishTitle": "Original pollution and original guilt",
+      "blocks": [
+        {
+          "id": "r12-16-1",
+          "type": "paragraph",
+          "text": "所以頭一件事，我們得給幾個詞下定義，大家才有共同的理解。我會拿大家熟悉的福音派基督徒用語和定義作基準。"
+        },
+        {
+          "id": "r12-16-2",
+          "type": "paragraph",
+          "text": "「原罪教義」正如這名稱所說，是一套人訂出來的教義的名稱。在聖經裡找不到「原罪」這個詞。事實上，妥拉一直到創世記第四章才用到「罪」這個字。"
+        },
+        {
+          "id": "r12-16-3",
+          "type": "paragraph",
+          "text": "說到歸於亞當的原罪，它有兩部分。第一部分叫作原初的污穢（original pollution），第二部分叫作原初的罪責（original guilt）。別在這些名稱上太糾結。名字又不是我取的。這是神學家長久以來討論這問題所用的標準術語。"
+        },
+        {
+          "id": "r12-16-4",
+          "type": "paragraph",
+          "text": "原初的污穢，指每個人一出生就身處其中的那種有罪的狀態、那種有罪的境況。人人都有這種有罪的狀態，也就人人都有罪性，叫我們根本不可能忠心跟隨神，做祂眼中看為善、看為對的事。"
+        },
+        {
+          "id": "r12-16-5",
+          "type": "paragraph",
+          "text": "所以定我們眾人罪的，是原初的罪責。正是這原初的罪責，使每個人生來就完全配受神的忿怒，配受死亡。從出生那一秒鐘起就是這樣。我們全都生來有罪。"
+        },
+        {
+          "id": "r12-16-6",
+          "type": "paragraph",
+          "text": "我們可以說嬰兒，說小嬰兒是無辜的。其實他們並不無辜。嬰兒還沒機會在行為上犯罪，可是仍然有罪責。他們背負原初的罪責，因為生來就帶著原初的污穢，這一切都源自亞當。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "40:38–43:18",
+      "en": "So, the first thing we must do is to define some terms so that we're all on the same page. I'm going to define those terms using familiar evangelical Christian words and definitions as a baseline. The doctrine of original sin is exactly that. It is the title of a man-made doctrine. You will not find the words original sin in the Bible. In fact, it isn't until the fourth chapter of Genesis that the word sin is even used in the Torah. As attributed to Adam, original sin consists of two pieces. The first piece is called original pollution. The second piece is called original guilt. Now, don't get too hung up on the titles. I didn't choose them. Rather, they're the standard terms that theologians have long used to deal with this subject. [clears throat] Original pollution refers to that sinful state, sinful condition into which every human being is born. This sinful state of everyone also gives everyone a sinful nature. that makes it utterly impossible for us to follow God faithfully to do what is good and right in his eyes. [clears throat] Therefore, it's original guilt that condemns us all. original guilt is what makes every human being born fully deserving of God's wrath and our death. And this is so from the second we're born, we're all born guilty. Now, we can call infant infants innocent. They're not. Infants have not yet had a chance to commit behavioral sins, [clears throat] but they're still guilty. They're guilty of the original guilt because they were born with the original pollution that all stemmed from Adam."
+    },
+    {
+      "id": "17",
+      "title": "「原」有哪三層意思？",
+      "englishTitle": "Three senses of original",
+      "blocks": [
+        {
+          "id": "r12-17-1",
+          "type": "paragraph",
+          "text": "再問得更基本一點。這些講罪的詞，為什麼都叫作「原初的」（original）？"
+        },
+        {
+          "id": "r12-17-2",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "首先，我們全人類都有同一個最初的根源，亞當。",
+            "第二，之所以說是原初的，也是因為每個人在自己生命的起點，出生時，甚至也許在受孕時，就已經有了污穢和罪責。",
+            "最後，第三，這污穢和罪責，這兩樣東西本身就是起源。它們是我們邪惡傾向和犯罪行為的根本原因，這些傾向和行為最終玷污了我們這個人。"
+          ]
+        },
+        {
+          "id": "r12-17-3",
+          "type": "paragraph",
+          "text": "所以「原初的」一詞，有三種不同卻彼此相輔相成的意思。"
+        },
+        {
+          "id": "r12-17-4",
+          "type": "paragraph",
+          "text": "那麼最初那個罪到底是什麼？標準答案是，亞當受了夏娃的慫恿，這一點我可不會漏掉，亞當吃了分別善惡樹上的禁果。"
+        },
+        {
+          "id": "r12-17-5",
+          "type": "paragraph",
+          "text": "可是這個舉動背後的實質，是站在撒但那邊，背叛神。亞當照著撒但的建議，用自己的意志取代神的旨意。亞當這樣做是出於驕傲、出於不信。他跟撒但懷著一樣的慾望，想把自己提升到跟神同等的地位。"
+        },
+        {
+          "id": "r12-17-6",
+          "type": "paragraph",
+          "text": "從亞當傳給每一個人、神要我們人人為之負責的，就是這個罪，或者說得更好些，就是這種背棄神的傾向。可是同時，我們沒有分擔那個責……我們並不分擔吃禁果的責任。那是亞當一個人做的。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "43:18–45:55",
+      "en": "Now, let's get even more basic. Why are these sin terms called original? Because first of all, we all share the same original root of humanity, Adam. But two, it is also original since pollution and guilt are present in every human at our personal origin, at our birth, perhaps even at our conception. And finally, third, it's original because this pollution and guilt themselves, these two things themselves are the origin. They're the root cause of our evil inclinations and our sinful deeds that ultimately defile us as human persons. So the term original applies in three different but complimentary senses. So what exactly was the original sin? Well, the standard answer is that Adam encouraged by Eve. I'm not going to leave that part out. Adam ate the forbidden fruit from the tree of knowledge of good and evil. However, the underlying essence of that act was siding with Satan and rebelling against God. Just as Satan suggested he do, Adam substituted his own personal will for God's will. Adam did this from pride, from unbelief, and he shared Satan's desire to put himself on the same plane of being as God. It is this sin or perhaps better this bent to apostileize from God which has been passed along to every human from Adam and for which we are all held accountable by God. But at the same time we did not share the respon we do not share the responsibility for eating the forbidden fruit. Only Adam did that."
+    },
+    {
+      "id": "18",
+      "title": "聖經裡「罪」的三種意思",
+      "englishTitle": "Three meanings of sin",
+      "blocks": [
+        {
+          "id": "r12-18-1",
+          "type": "paragraph",
+          "text": "好，再往更基本的地方看。罪是什麼意思？在聖經裡，罪是什麼意思？罪有三個基本意思。"
+        },
+        {
+          "id": "r12-18-2",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "指我們做錯的事、錯誤的行動。我們的不良行為、不道德的念頭、不道德的行動。這就是罪。",
+            "指我們犯罪的傾向。你看，我這裡講的罪，實際上是我們裡面的一種道德缺陷。它催逼我們去選擇明知道在道德上是錯的事。",
+            "罪指的是我們的罪性。意思是我們作為人的本性，一直深入到我們的 DNA，都已經被邪惡敗壞了。"
+          ]
+        },
+        {
+          "id": "r12-18-3",
+          "type": "paragraph",
+          "text": "所以，人人都不可避免地會有邪惡的傾向。既然如此，這些邪惡傾向驅使我們去做的惡事，也就免不了了。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "45:55–47:10",
+      "en": "Now let's see even get more basic. [clears throat] What does sin mean? What does sin mean in the Bible? Sin has three basic meanings. Number one, it refers to our wrong deeds and actions. Our bad behavior, our immoral thoughts, immoral actions. That's sin. Number two, it refers to our sinful inclination. See, that is I'm talking about sin is actually a moral defect in us. It urges us to choose that which we know is morally wrong. And three, sin refers to our sinful natures. That means that our very nature as human beings, right down to our DNA is corrupted with evil. Thus, an evil inclination in all humans is inevitable. And thus so are the evil deeds that are evil inclinations demand that we do."
+    },
+    {
+      "id": "19",
+      "title": "人怎麼承受原罪？死亡又是什麼？",
+      "englishTitle": "Inheritance and death",
+      "blocks": [
+        {
+          "id": "r12-19-1",
+          "type": "paragraph",
+          "text": "那我們大家是怎麼承受這原罪的？靠人類繁衍。你若是亞當的後裔，我看在座的好像全是亞當的後裔，你的基因裡就已經接收了原罪。你生下的孩子，你也會照樣把它傳進他們的基因裡，就這樣一代又一代，永遠傳下去。靠人自己的辦法，這個問題無解。"
+        },
+        {
+          "id": "r12-19-2",
+          "type": "paragraph",
+          "text": "我們承受原罪的後果是什麼？死。所以我們不該把死亡看成、也不該把死亡說成是神所命定的生命自然終點。死亡是不自然的。事實上，那是神的刑罰。"
+        },
+        {
+          "id": "r12-19-3",
+          "type": "paragraph",
+          "text": "可是，死不只指這些身體肉身的死，還包括屬靈的死和永遠的死。屬靈的死就是我們與神隔絕。肉身死亡的那一刻，若我們裡面仍有屬靈的死，就會帶來永遠的死。"
+        },
+        {
+          "id": "r12-19-4",
+          "type": "paragraph",
+          "text": "反過來說，一個人還活著的時候，可能處在屬靈死亡的狀態，卻可以悔改，離開自己的罪，藉著耶穌信靠神。這樣，等到肉身死亡的時候，這個人就不會遭受永遠的死。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "本段以基因和 DNA 說明罪的傳遞，保留課堂中的神學表述，並非遺傳學註解。"
+      ],
+      "timestamp": "47:10–49:01",
+      "en": "Well, so how did we all inherit this original sin? Propagation of the species. If you're a descendant of Adam, think I only see descendants of Adam in here, you have received the original sin in your genes. And so you will transmit the same to the genes of whatever children you spawn and so on and so on forever. There is no fix for this in human terms. What's the consequence of our inheritance of original sin? Death. So death should not be seen, death should not be talked about as the natural God- ordained end of life. Death is unnatural. Matter of fact, it's divine punishment. But death is more than the physical death of these bodies. It also includes spiritual death and eternal death. Spiritual death means our separation from God. Spiritual death that is present in us at the time of our physical death brings on eternal death. On the other hand, a person while still living can be in a state of spiritual death, but can repent, turn from his or her sins, trust in God through Yeshua, and then at his or her physical death, they will not suffer eternal death."
+    },
+    {
+      "id": "20",
+      "title": "基督教內另外六種原罪觀",
+      "englishTitle": "Six more Christian views",
+      "blocks": [
+        {
+          "id": "r12-20-1",
+          "type": "paragraph",
+          "text": "基督教裡還有其他版本的原罪教義。我們不會全部討論，簡單再講六種。你們聽了應該就能體會，基督教在核心信仰上可以分歧到什麼地步。再來六種。頭一種，噢，它們全都有名字，名字可精彩了！"
+        },
+        {
+          "id": "r12-20-2",
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "奧古斯丁說（Augustinian）。我們生來就兼有原初的污穢和原初的罪責。還不止如此，我們也參與了亞當吃禁果的原罪。所以我們死，是因為我們自己確實親自犯了那個最初的罪。好。",
+            "直接歸算說（immediate imputation）。這一說主張，我們有原初的罪責，純粹是因為亞當原初的污穢。可是亞當原初的污穢我們沒有分，他吃禁果的犯罪行為我們也沒有分。不過，我們會死，是因為我們有罪性。",
+            "代表說（federal）。我們生來有原初的污穢，卻沒有原初的罪責，因為我們沒有參與亞當吃禁果的原罪。並不是說我們生來就有罪性，乃是到了能為自己負責的年齡，罪才歸算到我們身上，由神算在我們帳上，因為亞當在伊甸園裡是我們人類的代表。",
+            "敗壞本身不足以定罪說（uncondemnable vitiosity）。我們生來都有的原初污穢，並不因此也叫我們有罪責。亞當吃禁果的罪，當然更不能算在我們頭上。只有做出犯罪的行為，我們在神面前才有罪責。死亡並非罪的結果，而是人壽命的自然終點，神從來就是這樣打算的。",
+            "亞米念派衛理宗說（Armenian Methodist）。人雖然生來身體和智力都已敗壞，卻能選擇另一條路。我們照現在這個樣子，實際上就能順服聖靈。只有當我們順著自己的罪性，進而實際做出犯罪的事，我們在神面前才有罪責。所以人會死，原因不在於亞當把死亡傳給了我們，也不在於那是亞當犯罪所受的刑罰，而在於神把死刑歸算在我們身上。",
+            "伯拉糾說（Pelagian）。人生下來是個無辜的嬰兒，我們從出生起就能順服神。可是四周看到的盡是壞榜樣，結果我們還是做出了犯罪的事。所以我犯罪都是因為你們這些人！這個藉口不錯吧？接著，我們因犯罪而死。我們之所以遭受屬靈和永遠的死，跟亞當做了什麼無關，原因是我們犯罪，人人都在模仿亞當。所以我們跟亞當承受同一個後果，就是死。"
+          ]
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "六種說法按本課的分類及解釋翻譯。第五項字幕為 Armenian Methodist，按神學語境疑指 Arminian Methodist，中文依後者譯出。各項對罪性、歸算和死亡的不同表述依原稿保留。"
+      ],
+      "timestamp": "49:01–53:11",
+      "en": "Now, there's other versions of the doctrine of original sin within Christianity. And we're not going to discuss them all, but briefly, here are six more. This ought to give you some idea just how fractured Christianity can be in its core beliefs. Six more. First, oh, they all have names. Great names. Number one, the Augustinian version. This says we are born with both original pollution and original guilt, but more we are participants in Adam's original sin of eating the forbidden fruit. Therefore, we die because we actually personally sinned the original sin. Okay. Second version, the immediate imputation version. This claims that we have original guilt only because of the original pollution of Adam. But we do not share in Adam's original pollution or in his sinful act of eating the forbidden fruit. We die, however, because we have a sinful nature. The third version is called the federal version. We are born with original pollution but not with original guilt because we did not share in Adam's original sin of eating the forbidden fruit. It is not that we are born with a sinful nature, but rather is it it is at the age of accountability sin becomes imputed to us, reckoned by God upon us because Adam was our human representative in the Garden of Eden. Version number four, the uncondemnable vitiosity version. This says that the original pollution that we're all born with doesn't also make us guilty and that we are certainly not guilty of Adam's sin of eating forbidden fruit. We have guilt before God only when we commit sinful deeds. Death is not the result of sin, but rather it is the natural end of a human life span as always intended by God. And fifth, the Armenian Methodist version. This says that even though a person is born physically and intellectually depraved, we can choose another way. We can actually be obedient to the Holy Spirit as is. We become guilty before God only when we cooperate with our sinful nature and then commit actual sinful deeds. Therefore, death happens not because because death has been passed on to us by Adam and not as the penalty that Adam received for his sin but because the death penalty has been imputed upon us by God. Then we have the Pelagian version. This says that man is born as an innocent infant and that from birth we are able to obey God. However, due to the bad examples we see all around us, we eventually commit sinful deeds. So I sin because of you guys. Nice try, huh? We then die because we sin and we suffer spiritual and eternal death not because of anything Adam did but because we all imitate Adam by our sinning. So we suffer the same consequence as Adam death."
+    },
+    {
+      "id": "21",
+      "title": "猶太教怎麼看原罪？",
+      "englishTitle": "Judaism and original sin",
+      "blocks": [
+        {
+          "id": "r12-21-1",
+          "type": "paragraph",
+          "text": "那麼猶太教對原罪有什麼看法？一般來說，猶太教不接受原罪的教義或概念。猶太教裡沒有原罪這回事。猶太教相信，亞當在園子裡做的事，是亞當一個人的罪，對他數十億的後代毫無影響。"
+        },
+        {
+          "id": "r12-21-2",
+          "type": "paragraph",
+          "text": "猶太人相信自由意志，相信到什麼地步呢？一個猶太人在自己跟誘惑和罪的搏鬥中，能證明自己的倫理操守、道德毅力，就會為此歡喜。事實上，猶太人受教，要把自己看成比自己的邪惡傾向更強。所以，只要真心竭力追求公義，就能完全避免犯罪。"
+        },
+        {
+          "id": "r12-21-3",
+          "type": "paragraph",
+          "text": "所以猶太人的看法是，人受造時本質上是好的，跟亞當一樣，照著神的形象受造。我們的 DNA 裡沒有編進罪性。可是為了給我們自由意志，讓我們自由選擇，每個人生來都有向惡的傾向，也有向善的傾向。要服事哪一個，就由每個人自己選。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "向惡與向善的傾向常分別稱為 יֵצֶר הָרַע（yetzer hara）和 יֵצֶר הַטּוֹב（yetzer hatov）。這裡保留課堂對猶太教的概括，未逐一區分各傳統。"
+      ],
+      "timestamp": "53:11–54:48",
+      "en": "So what does Judaism believe about the original sin? Generally, it does not accept a doctrine or concept of original sin. There is no such thing in Judaism as original sin. Judaism believes that what Adam did in the garden was Adam's sin alone has no bearing on his billions of descendants. Jews believe in free will to the point that a Jew rejoices when he can prove his ethical moral fiber in his personal battle against temptation and sin. In fact, Jews are taught to see themselves as stronger than their evil inclinations. And so they are able to avoid sin altogether if they sincerely strive for righteousness. So the Jewish view is that humans are created essentially good like Adam in the image of God. There is no sin nature woven into our DNA. But in order to give us free will and free choice, then every human is born with an evil inclination and a good inclination. And it's up to every human to choose which one we're going to serve."
+    },
+    {
+      "id": "22",
+      "title": "「罪伏在門口」與該隱的選擇",
+      "englishTitle": "Sin at the door and Cain’s choice",
+      "blocks": [
+        {
+          "id": "r12-22-1",
+          "type": "paragraph",
+          "text": "猶太教用來……猶太教用來否定基督教原罪教義的部分論據，就是我先前告訴你們的，聖經一直到創世記四章7節才用到「罪」這個字。創世記四章1到7節這樣說："
+        },
+        {
+          "id": "r12-22-2",
+          "type": "quote",
+          "text": "那人與他的妻子夏娃（Havah）同房。她懷孕，生下該隱，該隱，說：「我從主（Adoni）得了一個男子。」她又生了該隱的弟弟亞伯（Abel）。亞伯牧羊，該隱耕地。"
+        },
+        {
+          "id": "r12-22-3",
+          "type": "quote",
+          "text": "過了一段日子，該隱把地裡的出產拿來獻給主（Adonai）。亞伯也把羊群中頭生的羊，連同羊的脂油一起獻上。主悅納亞伯和他的供物，卻不悅納該隱和他的供物。該隱非常生氣，沉下臉來。"
+        },
+        {
+          "id": "r12-22-4",
+          "type": "quote",
+          "text": "主對該隱說：「你為什麼生氣？為什麼這麼垂頭喪氣？你若做得好，豈不應當昂首挺胸嗎？你若做得不好，罪就伏在門口。它想要得到你，可是你能制伏它。」"
+        },
+        {
+          "id": "r12-22-5",
+          "type": "paragraph",
+          "text": "注意這幾句話。"
+        },
+        {
+          "id": "r12-22-6",
+          "type": "quote",
+          "text": "罪伏在門口。它想要得到你，可是你能制伏它。"
+        },
+        {
+          "id": "r12-22-7",
+          "type": "paragraph",
+          "text": "所以猶太教當然承認，在行為上犯罪的危險處處潛伏。可是他們認為，人有可能制伏自己的罪，甚至神也期待人這麼做。因此，猶太人不接受有一種原罪把全人類一概擄去、叫人人都被囚禁的觀念。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "創 4:1 字幕為 “The man had sexual relations with Havah's wife.”，字面是「那人與夏娃的妻子同房」。中文按經文人物關係讀作「他的妻子夏娃」。字幕的 Hel、Heavel、Abel 及 Cain、Cayenne 分別統一譯為亞伯、該隱。英文照存。"
+      ],
+      "timestamp": "54:48–56:44",
+      "en": "Now, some of the argument that Judaism, some of the argument that Judaism uses to deny the Christian doctrine of an original sin is, as I told you earlier, the word sin isn't even used in the Bible until Genesis 4:7. Genesis 4 1-7 says this, \"The man had sexual relations with Havah's wife. She conceived, gave birth to Cain, Cain, and said, \"I have acquired a man from Adoni.\" And in addition, she gave birth to his brother Hel Abel. He kept sheep, and while Cain worked the soil. In the course of time, Cain brought an offering to Adonai from the produce of the soil. And Heavel too brought from the firstborn of his sheep, including their fat. Adonai accepted Hel and his offering, but did not accept Cayenne and his offering. And Cayenne was very angry and his face fell. And Adonai said to Cayenne, \"Why are you angry? Why are you so downcast?\" If you're doing what's good, shouldn't you hold your head up high? And if you don't do what's good, sin is crouching at the door. It wants you, but you can rule over it. Notice those words. Sin is crouching at the door. It wants you, but you can rule over it. So, Judaism certainly acknowledges that committing behavioral sins is a danger that lurks around every corner, but they see it as possible, even expected by God, that humans can rule over their sin. Thus, Jews do not accept the idea of an original sin from which all humanity is held universally captive."
+    },
+    {
+      "id": "23",
+      "title": "原罪觀如何影響人對救主的理解？",
+      "englishTitle": "Original sin and the need for a savior",
+      "blocks": [
+        {
+          "id": "r12-23-1",
+          "type": "paragraph",
+          "text": "我繞這一小段路，用意並不是要推薦你們接受某個特定版本或某一套原罪教義，老實說，也無意勸你們放棄哪一種看法。我是想讓你們了解一個主要原因，為什麼要說服猶太人，尤其、尤其是虔誠的猶太人，接受一位救主來替他們償付罪債、救他們脫離罪性，會那麼難。"
+        },
+        {
+          "id": "r12-23-2",
+          "type": "paragraph",
+          "text": "他們相信自己沒有從亞當來的罪性，也相信只要夠努力，就完全有能力不犯罪。所以說到底，他們的命運握在自己手裡。"
+        },
+        {
+          "id": "r12-23-3",
+          "type": "paragraph",
+          "text": "我還有一個目的，就是讓你們看見，我們許多人所理解的保羅那一套原罪觀，並不是基督教裡唯一的一套。所以碰到別的信徒在這問題上跟你意見不同，別驚訝。"
+        },
+        {
+          "id": "r12-23-4",
+          "type": "paragraph",
+          "text": "還有，因為他們的原罪觀，他們怎麼看基督、怎麼看救恩，你也別驚訝。這會隨你對原罪的看法而不同，究竟有原罪、沒有原罪，還是好幾種說法中的哪一種。"
+        },
+        {
+          "id": "r12-23-5",
+          "type": "paragraph",
+          "text": "好，下次我們繼續讀羅馬書第五章。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [],
+      "timestamp": "56:44–58:45",
+      "en": "My point of this little excursion is not to recommend to you a precise version or doctrine of original sin or to dissuade you frankly from any particular view, but rather to acquaint you with one of the major reasons it can be so very difficult to convince especially especially the religious Jew. do to accept a savior to pay for their sins and to save them from their sin natures. They believe they do not have a sin nature stemming from Adam and also that they have every ability to not sin if they work hard enough at it. So their fate is in essence in their own hands. Now my purpose is also to show you that Paul's version of original sin as many of us interpret it is not the only one within Christianity. So don't be surprised when you encounter other believers who disagree with you over this issue. But then also don't be surprised when because of their view of original sin of how they think of Christ and and salvation because it's going to be different depending on your viewpoint of the original sin whether it exists, it doesn't, or it's any one of several. Okay, we'll continue with Romans chapter 5 next time."
+    },
+    {
+      "id": "24",
+      "title": "片尾通告",
+      "englishTitle": "Closing announcement",
+      "blocks": [
+        {
+          "id": "r12-24-1",
+          "type": "paragraph",
+          "text": "想聽更多深入研讀聖經的教導，跟湯姆・布拉德福德（Tom Bradford）一起重新發現神的話，今天就上網或透過串流電視收看 Torah Class，或下載 Torah Class 手機應用程式。"
+        }
+      ],
+      "images": [],
+      "translatorNotes": [
+        "片尾為節目通告。字幕先後寫作 Toraclass 和 Torah class。"
+      ],
+      "timestamp": "58:45–58:56",
+      "en": ">> For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Toraclass today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ]
+}
