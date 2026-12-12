@@ -1,0 +1,900 @@
+{
+  "id": "romans-04",
+  "title": "羅馬書第四課｜義是與神有正確的關係，不是行為良好",
+  "englishTitle": "Righteousness Means Right With God, Not Good Behavior · Romans 1:16–20",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-04.json",
+  "source": "Torah Class",
+  "subtitle": "羅馬書 1:16–20",
+  "sourcePrefix": "romans-04/",
+  "translationFile": "source/romans-04/Romans-04-zh-Hant.md",
+  "sections": [
+    {
+      "id": "1",
+      "title": "全書的主題",
+      "englishTitle": "The theme of Romans",
+      "timestamp": "00:03–02:33",
+      "blocks": [
+        {
+          "id": "r04-1-1",
+          "type": "paragraph",
+          "text": "我們不會每一章都花這麼長的時間。不過，《羅馬書》第一章有太多重要的詞語，太多神所定的原則，我們得慢慢來，仔細釐清這些詞，把這些原則講透。這樣，我們就有好得多的根基，能明白神透過保羅要告訴我們甚麼。"
+        },
+        {
+          "id": "r04-1-2",
+          "type": "paragraph",
+          "text": "今天這堂課，大部分時間我們只看一個字，就是「義」（righteous）。關於這個字，關於它究竟是甚麼意思，今天我要跟你們談的實在太多了，所以就不複習上星期的課了。我只提一點，第16、17節勾勒出第一章，也勾勒出整卷《羅馬書》的主題。"
+        },
+        {
+          "id": "r04-1-3",
+          "type": "paragraph",
+          "text": "保羅在這兩節所說的話，基本上界定了他怎樣理解自己對彌賽亞的信仰，尤其是「義的」（righteous）或「義」（righteousness）這個詞在其中所起的作用。"
+        },
+        {
+          "id": "r04-1-4",
+          "type": "paragraph",
+          "text": "他用來表達信仰理解的好幾個詞，在基督教裡都很常用。可是我想，要是我請在座大多數人解釋一下，恐怕你們會一臉錯愕地看著我，或是全場鴉雀無聲。我不怪你們。大多數聖經學者碰到這些詞就一帶而過，根本沒費心下定義。肯下定義的，彼此也未必同意。"
+        },
+        {
+          "id": "r04-1-5",
+          "type": "paragraph",
+          "text": "我這麼說，是要告訴你們，我們又要讓一條蟲從這罐麻煩的蟲子裡爬出來了。然後我們再小心地把蓋子蓋回去，至少暫時先蓋上。"
+        },
+        {
+          "id": "r04-1-6",
+          "type": "paragraph",
+          "text": "請翻開聖經《羅馬書》第一章。第一章，用《猶太人全本聖經》（Complete Jewish Bible）的，請翻到第1402頁。我們看兩節，第16、17節。請跟我一起看。"
+        }
+      ],
+      "images": [],
+      "en": "Now, while we're not going to spend as long in every chapter, chapter one of Romans has so many important terms and God principles in it that there it's necessary that we go slow and we carefully clarify these terms and flesh out these principles. Then we're going to have a far better basis for understanding what God through Paul is telling us. Now, we're going to spend most of this lesson looking at just one word, righteous. I have so much to say to you today about that term, what it means that we're not going to review last week's lesson except to say that verses 16 and 17 outlines the theme not just for chapter 1, but for the entire book of Romans. what Paul says in those two verses essentially defines his basic understanding of his messianic faith and especially so when it comes to the role of the word righteous or righteousness. Now, while several of the terms he uses to express his faith understanding are commonly used in Christianity, I think if I asked most of you to explain them, I'd get a startled look or dead silence. I don't fault you for that. Most Bible scholars glide right by these terms without bothering to define them. And those scholars who do define those terms don't necessarily agree with one another. So this is my way of saying to you that this is another one of those worms we're going to allow to crawl out from our can of worms before we carefully close that lid back at least for the time being. So open your Bibles to Romans chapter 1. Romans chapter 1, page 1402 if you have a complete Jewish Bible. And we're going to look at two verses, verses 16 and 17. I want you to look at it with me."
+    },
+    {
+      "id": "2",
+      "title": "《猶太人全本聖經》怎樣譯第17節？",
+      "englishTitle": "Reading Romans 1:16–17",
+      "timestamp": "02:33–03:29",
+      "blocks": [
+        {
+          "id": "r04-2-1",
+          "type": "quote",
+          "text": "因為我不以這好消息為恥。這是神大有能力的方法，要把救恩帶給每一個持續信靠的人，尤其是猶太人，也同樣給外邦人。"
+        },
+        {
+          "id": "r04-2-2",
+          "type": "quote",
+          "text": "因為這好消息顯明了神怎樣使人在祂眼中成為義人。從頭到尾，靠的都是信靠。正如《塔納赫》（Tanakh）所說，義人要憑信靠度過他的一生。"
+        },
+        {
+          "id": "r04-2-3",
+          "type": "paragraph",
+          "text": "這裡就有「義」這個字，今天我們要集中來看它。"
+        },
+        {
+          "id": "r04-2-4",
+          "type": "paragraph",
+          "text": "我先說明一下，儘管我很喜歡《猶太人全本聖經》，但第17節處理希臘原文時發揮得太自由，結果譯得不大好，把我們帶錯了方向。等一下我會給你們一個好得多的譯法。我們先稍微繞個彎。"
+        }
+      ],
+      "images": [],
+      "en": "For I am not ashamed of the good news since it is God's powerful means of bringing salvation to everyone who keeps on trusting to the Jew especially, but equally to the Gentile. For in it is revealed how God makes people righteous in his sight. And from beginning to end, it is through trust. As the Tanakh puts it, but the person who is righteous will live his life by trust. There's that word righteous that we're going to focus on today. Now, let me begin by saying that as fond as I am of the complete Jewish Bible, in verse 17, too much liberty has been taken with the original Greek, and it's been it's created kind of a poor translation that that leads us off in the wrong direction. I'm going to give you a much better translation shortly, but let's first take a short detour."
+    },
+    {
+      "id": "3",
+      "title": "有沒有最準確的聖經譯本？",
+      "englishTitle": "Choosing a Bible translation",
+      "timestamp": "03:29–06:47",
+      "blocks": [
+        {
+          "id": "r04-3-1",
+          "type": "paragraph",
+          "text": "以前我跟你們談過聖經版本和翻譯，不過我想還是值得再說一遍。世上沒有一個最好、最準確的聖經版本。沒有。"
+        },
+        {
+          "id": "r04-3-2",
+          "type": "paragraph",
+          "text": "我這樣說，主要是因為我們讀的任何英文版本，除了翻譯，都必然經過編修（redaction）。翻譯的過程本身就使人非這樣做不可。譯者的工作，是要讓說英語的人，或是說譯入語的人，能明白經文在原來語言裡的意思。因此他們得選擇用哪些英文詞。這些選擇，常常有意無意地反映出個人的神學觀點、偏見和文化規範。"
+        },
+        {
+          "id": "r04-3-3",
+          "type": "paragraph",
+          "text": "很抱歉，到頭來，你若想保持……應該說，想得到盡可能準確的聖經譯本，說得更準確些，是聖經版本，就得用原文抄本。當然，真正精通這些語言的學者少之又少。那是全職的工作，之前還得在大學裡受多年的訓練。"
+        },
+        {
+          "id": "r04-3-4",
+          "type": "paragraph",
+          "text": "不過，有些聖經軟體非常好。就算你只懂一點希伯來文或希臘文，也可以藉此了解字義的細微差別，再跟許多英文或其他語文的譯本比較，盡可能找出最恰當的解釋。"
+        },
+        {
+          "id": "r04-3-5",
+          "type": "paragraph",
+          "text": "不斷有人來問我，哪一本聖經最好？還有一個我常聽到的問題，哪一本是直接照字面、一字對一字翻出來的？我告訴你們，真要那麼譯，英文聽起來會怪得幾乎沒人懂。希伯來文和希臘文的文法結構，在英文裡找不到精確的一對一對應。"
+        },
+        {
+          "id": "r04-3-6",
+          "type": "paragraph",
+          "text": "說到新約，還有更重要的一點。那些希臘字的背後，這一點太重要了，那些希臘字的背後，是希伯來作者的希伯來思維。他們要表達的是自己希伯來信仰的事。可是，像保羅那樣，作者通常是寫信給散居各地（Diaspora）說希臘語的人，所以沒法用自己的希伯來語表達。為甚麼？收信的人看不懂。"
+        }
+      ],
+      "images": [],
+      "en": "Now, although I've discussed Bible versions and Bible translations with you before, it probably makes sense for me to say it again. There is no such thing as the one best most accurate Bible version doesn't exist. And the main reason I say this is because any version that we read in English is more than a translation. It is necessarily a redaction due to the translation process. A translator's job is to make the meaning of the scriptures in their original language understandable to English speakers or whatever language they're translating into. Therefore, they must make choices about what English words to use. And often those choices consciously or unconsciously reflect personal theological viewpoints, biases, cultural norms. I'm sorry but in the end if you want to maintain uh rather if you want to obtain the most accurate possible Bible translation or Bible version rather you have to use the original language manuscripts of course very few people are true language scholars it's a full-time vocation preceded by many years of university preparation but there are some wonderful Bible programs that allow people with only limited Hebrew or Greek knowledge to learn the nuances of those words so that they can compare them against the many English or other Bible translations to try to reach the best possible interpretation. I feel a neverending stream of requests from folks to advise them of the best Bible or the one that is a direct, this is the other one I get, word for word literal translation. And I'm here to tell you that such a thing would sound so odd in English that it would be near to impossible to make sense of it. The grammatical structures of Hebrew and Greek don't have precise onetoone English equivalents. But even more as concerns the New Testament behind those Greek words and this is so important. Behind those Greek words are the Hebrew thought patterns of their Hebrew authors who were attempting to express themselves about their Hebrew religion. But because as in Paul's case, the writers were usually sending their letters to Greek speakers in the diaspora, they couldn't use their Hebrew language to express themselves. Why? The recipients wouldn't be able to read it."
+    },
+    {
+      "id": "4",
+      "title": "螺帽甚麼時候才會高興？",
+      "englishTitle": "When is the nut happy?",
+      "timestamp": "06:47–09:12",
+      "blocks": [
+        {
+          "id": "r04-4-1",
+          "type": "paragraph",
+          "text": "我有幸到世界各地旅行。我可以告訴你們，即便別的國家有人英語說得相當好，我們西方人常用的許多字詞，在他們聽來意思也不一樣。因為我們用的字詞，跟我們自己的文化有直接關係。"
+        },
+        {
+          "id": "r04-4-2",
+          "type": "paragraph",
+          "text": "光是會說一門外語，絲毫不能保證你了解以那種語言為母語的社會。比方說，就算我會講西班牙語，當然也不表示我了解墨西哥（Mexico）的文化，或波多黎各（Puerto Rico）、西班牙（Spain）、阿根廷（Argentina）的文化。"
+        },
+        {
+          "id": "r04-4-3",
+          "type": "paragraph",
+          "text": "有個再好不過的例子，我特別愛講。幾年前，我給一個孫兒買了件書寫玩具。當然得自己組裝。哪裡製造的呢？還用問嗎？中國（China）。所以英文組裝說明是會英文的中國人寫的。一切都很順利，直到我讀到下面這一句。"
+        },
+        {
+          "id": "r04-4-4",
+          "type": "quote",
+          "text": "把螺栓穿過輪轂，然後把螺帽擰緊，直到它高興為止（until it’s happy）。"
+        },
+        {
+          "id": "r04-4-5",
+          "type": "paragraph",
+          "text": "高興？我怎麼知道螺帽甚麼時候高興？在英語裡，happy 專門用來表達情緒。看來在中國文化裡，意思有點不同，甚至可以用在沒有生命的東西上。它比較接近讓某樣東西，或許也可以是某個人，處在對的位置上，或是彼此配合、運作順暢。"
+        }
+      ],
+      "images": [],
+      "en": "Now, as one who has been privileged to travel extensively internationally, I can tell you that even if someone in another country is able to speak English well enough, many of the words and terms we use in our western vocabulary mean something different to them. And that's because the terms and the words that we use have a direct relationship to our particular culture. Merely speaking, a foreign language in no way assumes any understanding whatsoever of the societies in which that is their native language. I mean, just because I might be able to speak Spanish certainly doesn't mean I have any understanding of Mexican culture or of the cultures of Puerto Rico or Spain or Argentina. I mean, one of the best examples of this that I delight in retelling is that several years ago, I purchased a writing toy for one of my grandchildren. It of course required assembly and it was made in where else? China. So the English English assembly instructions were written by Englishspeaking Chinese. Everything was going along well until I read the following instruction. Insert bolt through the wheel hub and tighten the nut until it's happy. happy. How am I supposed to know when the nut's happy? In English, the term happy is reserved as an expression of emotion. Apparently in Chinese culture it carries a little different meaning. It can even be extended to inanimate objects. It more means to make something or maybe someone right or functioning in harmony."
+    },
+    {
+      "id": "5",
+      "title": "我為甚麼用這個譯本？",
+      "englishTitle": "Why I use the CJB",
+      "timestamp": "09:12–11:22",
+      "blocks": [
+        {
+          "id": "r04-5-1",
+          "type": "paragraph",
+          "text": "所以，單是英語就有幾十種聖經版本，原因在於個別譯者或聖經編輯委員會怎樣選擇給某些希臘字或希伯來字下定義。幾乎所有譯者都受某個宗派的牽制，自然會選最能支持自己神學信念的字眼。相信我，有些聖經甚至是無神論者翻譯的。你也許很驚訝，但這是真的。"
+        },
+        {
+          "id": "r04-5-2",
+          "type": "paragraph",
+          "text": "《猶太人全本聖經》也不例外。那我為甚麼用它？因為朗讀起來非常流暢，又穿插了一些希伯來語詞和名字，不斷提醒我們，從《創世記》到《啟示錄》，聖經是一部希伯來文獻。這就是我用它的原因。"
+        },
+        {
+          "id": "r04-5-3",
+          "type": "paragraph",
+          "text": "它是很有用的工具，可是要研讀聖經，它算不上最好。對大多數研讀神話語的人來說，最好的辦法是同時用幾個譯本，把它當作其中之一。"
+        },
+        {
+          "id": "r04-5-4",
+          "type": "paragraph",
+          "text": "單從翻譯技術來看，《英王欽定本》（King James Version，KJV）算是比較好的。問題是它用的是五百年前人們講的古老英語。《猶太人全本聖經》……我是說《英王欽定本》，裡頭許多英文字在當年的意思，跟今天使用現代英語的我們所理解的很不一樣。"
+        },
+        {
+          "id": "r04-5-5",
+          "type": "paragraph",
+          "text": "有一個譯本我勸大家避開，就是《新國際版》（NIV）。它明顯帶著特定目的，會增刪字詞、片語，甚至經節的一部分，好確保它那套人本主義的世界觀得到宣揚。"
+        }
+      ],
+      "images": [],
+      "en": "So the reason for the existence of the scores of different Bible versions in English alone has to do with what choices a particular Bible translator or board of Bible editors made about how to define certain Greek or Hebrew words. And since almost all translators are beholden to one denomination or another, they quite naturally use words that best uphold their theological beliefs. And believe me, some Bibles are translated by atheists. That may come as a surprise, but it's true. The complete Jewish Bible is no different. So why do I use it? because it reads so well when spoken out loud and because it inserts some words and names in Hebrew to constantly remind us the Bible is a Hebrew document from Genesis to Revelation. That's why I use it. Now, although it's a helpful tool, the complete Jewish Bible is not the greatest study Bible. The best solution for most students of God's word is to use a variety of Bibles with the complete Jewish Bible is just one of them. On paper, one of the better technical translations is the King James version, but the problem with it is that it uses an antiquated dialect of English that was spoken 500 years ago. And so many of the English words used in the complete rather the King James version had a very different meaning then it does for us who use modern English. There is one translation that I encourage people to avoid. The NIV. It is clearly an agenda-driven Bible that will add or delete words and phrases and portions of verses to asssure that its particular humanistic worldview is put forward."
+    },
+    {
+      "id": "6",
+      "title": "神的義，還是人的義？",
+      "englishTitle": "Whose righteousness?",
+      "timestamp": "11:22–13:27",
+      "blocks": [
+        {
+          "id": "r04-6-1",
+          "type": "paragraph",
+          "text": "好，回到引起這一番討論的《羅馬書》十一章17節。甚麼譯法比《猶太人全本聖經》更好、更準確？《英語標準版》（English Standard Version，ESV）就有。許多我們熟悉的英文聖經也大致這樣說。"
+        },
+        {
+          "id": "r04-6-2",
+          "type": "paragraph",
+          "text": "「因為」……請仔細聽。"
+        },
+        {
+          "id": "r04-6-3",
+          "type": "quote",
+          "text": "因為神的義正在這福音上顯明出來，從信到信（from faith to faith）。如經上所記，義人必因信而活。"
+        },
+        {
+          "id": "r04-6-4",
+          "type": "paragraph",
+          "text": "還記得我們的《猶太人全本聖經》怎樣翻同一節嗎？它譯作這樣。"
+        },
+        {
+          "id": "r04-6-5",
+          "type": "quote",
+          "text": "因為這好消息顯明了神怎樣使人在祂眼中成為義人。"
+        },
+        {
+          "id": "r04-6-6",
+          "type": "paragraph",
+          "text": "聽出兩者有多大的差別嗎？ESV 講的是神的義（the righteousness of God），《猶太人全本聖經》講的是人的義。我知道它採取這種譯法是想表達甚麼，可是它不夠忠於原文，結果把一件對信徒極其重要的事弄模糊了。"
+        },
+        {
+          "id": "r04-6-7",
+          "type": "paragraph",
+          "text": "對猶太教和基督教來說，恐怕再沒有哪個字比「義」更根本了。如果我們不知道神要我們怎樣理解這個詞，我們對信仰的認識就有個相當大的缺口，甚至我們跟祂的關係也可能有這樣的缺口。"
+        },
+        {
+          "id": "r04-6-8",
+          "type": "paragraph",
+          "text": "那麼，甚麼是神的義？這是甚麼意思？神的義究竟是甚麼？先別急著回答。一般來說，「義」是甚麼意思？"
+        }
+      ],
+      "images": [],
+      "en": "So with that, what is the better and more accurate translation? We started all this Romans 11:17 than the complete Jewish Bible. We find it in the English Standard Version, the ESV, and it is spoken essentially this same way in many other familiar English Bible versions. For, and listen carefully to this, for in it the righteousness of God is revealed from faith to faith, as it is written, the righteous shall live by faith. Now remember how our complete Jewish Bible translated the same verse. It translates to that for in it is revealed how God makes people righteous in his sight. Did you hear the substantial difference between those two? The ESV speaks of the righteousness of God. The complete Jewish Bible speaks of the righteousness of people. Now I know what the rather where the complete Jewish Bible is trying to go with this approach but it is not true enough to the original language. So it muddles the picture on a matter of extreme importance to believers. There is probably no word that means fundamentally more to Judaism and to Christianity than the word righteous. And if we don't know how God intends for us to understand that term, then we have a pretty major hole in the understanding of our faith perhaps in our relationship with him. So what is the righteousness of God? What does that mean? What is God's righteousness? But even before we answer that, what does righteous mean in a generic sense?"
+    },
+    {
+      "id": "7",
+      "title": "希臘字背後的希伯來思維",
+      "englishTitle": "Behind the Greek words",
+      "timestamp": "13:27–15:36",
+      "blocks": [
+        {
+          "id": "r04-7-1",
+          "type": "paragraph",
+          "text": "我先把答案告訴你們。一點也不奇怪，答案就在《妥拉》（Torah）。事實上，要找對「義」這個關鍵詞最好的解釋，就到《出埃及記》去找。等一下我會多講一點。"
+        },
+        {
+          "id": "r04-7-2",
+          "type": "paragraph",
+          "text": "不過，要有根據地理解聖經裡「義的」和「義」是甚麼意思，讓這份理解真正有用，我們得先上一堂很短的希臘文和希伯來文課。真正的語言學者，我對他們的敬佩實在難以言表，先請他們見諒。我會講得淺白一點，讓沒受過語言學訓練的人也能懂。"
+        },
+        {
+          "id": "r04-7-3",
+          "type": "paragraph",
+          "text": "在新約裡，英文 righteous 和它的各種形式，例如 righteousness，都是從希臘字「decu deu」譯來的。「duo」本身也有幾種變化，像「doime」，還有另外幾種，不過基本的字根意義都相同。英文譯者說，「du」這個字的根本意思，用英語說就是 righteous。好，這很簡單。"
+        },
+        {
+          "id": "r04-7-4",
+          "type": "paragraph",
+          "text": "可是我們現在看的這段經文，《羅馬書》十一章17節，怎麼會選中「decay」這個希臘字呢？看來是保羅選的。我想他知道自己在做甚麼。我一直主張，保羅在著作裡表達的，無一例外都是希伯來人的思維方式。因此我們得知道，這個字在希伯來社會裡是甚麼意思。"
+        }
+      ],
+      "images": [],
+      "en": "I'm going to tell you upfront that the answer to that question, not surprisingly, is found in the Torah. In fact, the best explanation of the critical term righteous can be found in the book of Exodus. Now, I'll tell you a bit more about that momentarily, but first, in order to come to an informed and useful understanding of what righteous and righteousness mean in our Bibles, we need a very brief lesson in Greek and in Hebrew. With apologies to true language scholars whom I admire beyond words, I'm going to explain this in easier terms that non- language scholars can understand. as we find it in the New Testament. The English word righteous and its variations such as righteousness, these are a translation of the Greek word decu deu. Now, duo has a few variations of itself as well, such as doime, and then there's a couple more, but they all have the same basic root meaning. English translators say that in English, the root meaning of that word du is righteous. Okay, simple enough. However, how did the Greek word decay get chosen for this particular passage that we're looking at? Romans 11:17 in our case, it seems Paul chose it. I'd say he knows what he's doing. My contention is that without fail Paul is always expressing Hebrew thought patterns in his writings. So we need to understand what this word meant within a Hebrew society."
+    },
+    {
+      "id": "8",
+      "title": "把兩種文本並排來讀",
+      "englishTitle": "The Septuagint as a Rosetta Stone",
+      "timestamp": "15:36–18:49",
+      "blocks": [
+        {
+          "id": "r04-8-1",
+          "type": "paragraph",
+          "text": "就拿第17節來說，我有辦法證明自己的主張嗎？幸好，在基督降生二百五十多年前，希伯來聖經《塔納赫》，也就是我們所說的舊約，已經譯成希臘文。這個譯本叫《七十士譯本》（Septuagint）。"
+        },
+        {
+          "id": "r04-8-2",
+          "type": "paragraph",
+          "text": "從一份非常古老的文獻《亞里斯提亞書信》（Letter of Aristeas），我們知道這項翻譯工程是在埃及的亞歷山大城（Alexandria, Egypt）進行的。那裡有極龐大的猶太人口，將近一百萬。信中說，耶路撒冷（Jerusalem）聖殿裡幾位學問最好的祭司奉派前往亞歷山大城，為這項工作提供希伯來聖經卷軸，並親自參與翻譯，好盡可能忠於原意。當然我們知道，翻譯總有不完善之處，精確度多少會有損失。"
+        },
+        {
+          "id": "r04-8-3",
+          "type": "paragraph",
+          "text": "所以，只要把《七十士譯本》的希臘文跟希伯來聖經逐字對照，應該就能清楚看出，那些古代希伯來學者選了哪個希臘字來翻某個希伯來字。把兩本並排放著就行了。"
+        },
+        {
+          "id": "r04-8-4",
+          "type": "paragraph",
+          "text": "這樣一比，要是在同樣用希臘文寫的新約裡，發現相似的上下文用的正是《七十士譯本》裡那個希臘字，我們手裡就等於有了一塊聖經的羅塞塔石碑（Rosetta Stone）。有個來自過去的聲音告訴我們，古人從希伯來語言和文化的角度想表達甚麼，又怎樣把那個意思帶進截然不同的語言和文化裡。"
+        },
+        {
+          "id": "r04-8-5",
+          "type": "paragraph",
+          "text": "換個說法，我們有辦法從舊約希伯來人的角度，弄清楚新約作者想傳達甚麼。我們發現，《七十士譯本》最初的執筆者和譯者選了希臘字「diku」，直接翻譯希伯來語的「sedc」。"
+        },
+        {
+          "id": "r04-8-6",
+          "type": "paragraph",
+          "text": "所以，要真正明白新約的「義」是甚麼意思，我們得研究舊約裡的希伯來字「zedc」。這樣才會明白保羅這個希伯來人，按他自幼熟悉的希伯來思維，心裡想的是甚麼。希望你們跟得上。對信徒來說，仔細探究「義」這個詞本來要表達的正確意思，實在太重要了。"
+        }
+      ],
+      "images": [],
+      "en": "So in this particular case of verse 17, is there a way for me to prove my contention? Fortunately, more than 250 years before Christ was born, the Hebrew Bible, the Tanakh, what we call the Old Testament, was translated into Greek. That translation is called the Septuagent. Now, we know from a very ancient document called the letter of Aristas that this translation project took place in Alexandria, Egypt, where there was an enormous Jewish population of almost a million. And the letter tells us that some of the Jerusalem temples finest scholarly priests were sent to Alexandria to supply Hebrew Bible scrolls for the effort and to participate in the translation process so that it would remain as true as possible to the original intent. Now understanding that there will always be imperfections and some loss of precision in translations. Therefore, when we compare the word for word Greek of the Septuagent to the word for word Hebrew Bible, we should be able to see then exactly which Greek word those ancient Hebrew scholars chose to to translate any particular Hebrew word. just hold them side by side. And when we do that, we find that the same Greek word from the Septuagent used in a similar context in the New Testament, also written in Greek. Then we have ourselves kind of a biblical Rosetta Stone. A voice from the past is telling us what the ancients meant to convey from a Hebrew language and cultural viewpoint and then how to carry it across to an entirely different language and culture. Or in another sense, we have a means to find out from an Old Testament Hebrew perspective what the New Testament writer is attempting to convey to us. And what we find is that the Greek word diku was the word chosen by the original writers and translators of the septu septuagen to directly translate the Hebrew term sedc. Therefore, if we want to truly know what do righteous means in the New Testament, we need to study the Hebrew word zedc in the Old Testament. That way, we will understand what the Hebrew Paul had in mind in his native Hebrew thought pattern. Now, I hope you're following me because it's critical for believers to explore the proper and intended meaning of the term righteous."
+    },
+    {
+      "id": "9",
+      "title": "人與神的關係和人的行為",
+      "englishTitle": "Righteousness in human life",
+      "timestamp": "18:49–21:57",
+      "blocks": [
+        {
+          "id": "r04-9-1",
+          "type": "paragraph",
+          "text": "首先得明白，「義的」或「義」（sedc）用在神身上，也就是說神的義，跟用在人身上，說我的義、你的義，意思很不一樣。"
+        },
+        {
+          "id": "r04-9-2",
+          "type": "paragraph",
+          "text": "用在人身上倒很容易明白。「義」（zedc）可以指一個人跟神的關係是對的（right with God）。換句話說，義是我們盼望在主面前有的身分。它也可以指做對的事（doing what is right），形容一個人採取的行動或所表現的行為合宜。"
+        },
+        {
+          "id": "r04-9-3",
+          "type": "paragraph",
+          "text": "這樣一來，「義」這個字也就跟「約」（covenant）的觀念直接相連。我告訴你們是怎麼連起來的。約是一份協議，可以是口頭的，也可以是書面的，雙方同意去做某些事，或是按彼此約定的方式行事。"
+        },
+        {
+          "id": "r04-9-4",
+          "type": "paragraph",
+          "text": "所以從約的角度，按希伯來人的世界觀，做對的事就是照神吩咐的去做。神在哪裡告訴我們甚麼該做、甚麼不該做？就在摩西之約裡，就是律法。"
+        },
+        {
+          "id": "r04-9-5",
+          "type": "paragraph",
+          "text": "「義」也可以指倫理上的正當。我們待人接物，有對有錯，有公平也有不公平。它還可以用來說一個人大體上符合神已經讓人知道的標準和規條。"
+        },
+        {
+          "id": "r04-9-6",
+          "type": "paragraph",
+          "text": "在希伯來文化裡，有一種人很仔細地遵守神與以色列（Israel）所立之約的條款，也就是摩西律法，大家覺得他非常虔誠。日常用語裡有個稱呼，這樣的人叫作「zodic」，意思就是「義人」。Zodic。注意看，「Zadicc」和「Sedc」出於同一個字根。"
+        },
+        {
+          "id": "r04-9-7",
+          "type": "paragraph",
+          "text": "所以我們要弄清楚保羅不得不用希臘字「du」來說「義」時，腦海裡浮現的是甚麼，就得把這一切都考慮進去。"
+        },
+        {
+          "id": "r04-9-8",
+          "type": "paragraph",
+          "text": "反過來說，聖經裡「不義」（unrighteous）這個詞只用來說人，從來不用來說神。通常是說一個人行事不合道德。好，剛才談的是人的義。說到神的義，就複雜多了。"
+        }
+      ],
+      "images": [],
+      "en": "Now the first thing is to understand is that righteous or righteousness sedc as it applies to God that is God's righteousness is quite different from how it applies to humans my righteousness your righteousness. [clears throat] Now as it applies to humans it's pretty straightforward. Righteousness zedc can indicate a person who is right with God. That is righteousness is our desired status before the Lord or it can also mean doing what is right. It describes a proper action or behavior. Thus, the word righteous also has a direct connection to the concept of covenant. Let me tell you how. A covenant is a document whether it's oral or written in which two parties agree to do certain things or to behave in certain agree ways. Therefore, from a covenant perspective, doing what is right from the Hebrew worldview means to do what God says to do. And where does God tell us what to do and what not to do? The covenant of Moses, the law. Righteous can also mean right in an ethical sense. right versus wrong, fair versus unfair as as we deal with our fellow man. And it can mean right in the sense of a person being in general conformity with God's known standards and rules. Now in Hebrew culture there was an everyday term for a person who was considered to be very pious because they ver they carefully followed the terms of God's covenant with Israel the law of Moses. This person was called a zodic which means righteous one. Zodic. Now notice how Zadicc and Sedc they come from the same root. So all of this comes into play when we're ascertaining what Paul was envisioning when he had to use the Greek term du righteous. Now conversely the term unrighteous is only ever used in the Bible to speak of a human and never of God. And usually it is meant to convey the idea of a person being unethical. Now righteousness is con that was righteousness as concerns humans. Righteousness as concerns God is more complex."
+    },
+    {
+      "id": "10",
+      "title": "救恩、守約與審判",
+      "englishTitle": "Salvation, covenant and judgment",
+      "timestamp": "21:57–25:12",
+      "blocks": [
+        {
+          "id": "r04-10-1",
+          "type": "paragraph",
+          "text": "《七十士譯本》有幾處大家熟悉的經文，把「du」，就是「義」，用在神身上，能幫助我們明白甚麼是神的義。譬如，大衛在《詩篇》51篇14節這樣禱告。"
+        },
+        {
+          "id": "r04-10-2",
+          "type": "quote",
+          "text": "神啊，拯救我的神啊，求你救我脫離那些要取我性命的人。我的舌頭要因你的義歡呼。"
+        },
+        {
+          "id": "r04-10-3",
+          "type": "paragraph",
+          "text": "《以賽亞書》46章13節裡，我們又聽到這樣的話。"
+        },
+        {
+          "id": "r04-10-4",
+          "type": "quote",
+          "text": "我使我的義臨近，我的救恩必不遲延。"
+        },
+        {
+          "id": "r04-10-5",
+          "type": "paragraph",
+          "text": "這兩處和其他好幾處經文這樣用「義」，就把救恩和義放在平行的位置上。這是非常關鍵的一點，我要再說一遍。就神而言，救恩和義是平行的用語。"
+        },
+        {
+          "id": "r04-10-6",
+          "type": "paragraph",
+          "text": "所以從一個角度說，神自己的義就是祂為敬拜祂的人出手干預，施行拯救。按聖經的說法，敬拜祂的人一向就是祂的立約子民。現在我們看見救恩、義和約之間那種內在的聯繫了。"
+        },
+        {
+          "id": "r04-10-7",
+          "type": "paragraph",
+          "text": "在希伯來思維裡，我們是這樣看的。不過，你們大概開始看出來了，換成希臘人的思維，或是到了說英語的文化裡，這層意思未必傳得過去。於是有些重要的信仰原則，我們就漏掉了很要緊的一層理解。"
+        },
+        {
+          "id": "r04-10-8",
+          "type": "paragraph",
+          "text": "《詩篇》31篇讓我們看見神的義稍有不同的一面。第1節這樣說。"
+        },
+        {
+          "id": "r04-10-9",
+          "type": "quote",
+          "text": "求你按你的義搭救我，領我出去。"
+        },
+        {
+          "id": "r04-10-10",
+          "type": "paragraph",
+          "text": "這裡神的義，看來是指神對自己給子民的應許信實。祂應許要作他們的拯救者，救他們脫離患難和危險。"
+        },
+        {
+          "id": "r04-10-11",
+          "type": "paragraph",
+          "text": "《詩篇》50篇又突出了神的義很有意思的另一面。第6節說。"
+        },
+        {
+          "id": "r04-10-12",
+          "type": "quote",
+          "text": "諸天宣告祂的義，因為神自己就是審判者。"
+        },
+        {
+          "id": "r04-10-13",
+          "type": "paragraph",
+          "text": "這節之後，第50篇繼續講以色列已經走迷了路。神呼召她悔改，否則她就得面對神的忿怒。這裡我們看見神的義跟祂的公正（justice）密不可分，祂是至高的審判者。凡忠於祂與以色列所立之約的人，祂要憐憫、搭救他們。對那些不忠的人，祂要懲罰，甚至棄絕他們。唯有神能作這個裁決。"
+        }
+      ],
+      "images": [],
+      "en": "A couple of well-known places where du righteous is used in a septuagent as it applies to God sheds some light on how we're to understand what God's righteousness is. For instance, in Psalm 51:14, David says in a prayer, \"Deliver me from those who seek my blood, oh God, the God of my salvation. My tongue will rejoice in your righteousness.\" In Isaiah 46:13, we hear this. I bring near my righteousness and my salvation will not delay. So righteousness used in these two instances and in several other instances makes salvation and righteousness parallel terms. That's a very key understanding. So I want to say it again. as concerns God, salvation and righteousness are parallel terms. So in one sense, God's personal righteousness is his saving intervention for the sake of those who worship him. And those who worship him are in biblical terms always his covenant people. So now we see this organic connection develop between salvation, righteousness, and covenant. Well, that's how we see it in Hebrew thought. However, as you're probably starting to see, it doesn't always translate over to Greek thought or to English-speaking cultures. So, we lose an important understanding of some important faith principles. Psalm 31 gives us a slightly different aspect of God's righteousness. In verse one, we read, \"In your righteousness, deliver me and lead me out.\" So here, God's righteousness seems to indicate God's faithfulness to the promise he's made to his people that [snorts] he will be their deliverer from trouble and from danger. Another interesting aspect of God's righteousness is highlighted in Psalm 50. In verse six, we hear, \"The heavens declare his righteousness for God himself is judge. Following this verse, the subject of Psalm 50 continues and it is that Israel's gone astray. She's being called to repent or face God's wrath. So we see here that God's righteousness is all wrapped up in his justice of which he is the supreme judge. He will show mercy and deliver those who are faithful to his covenant with Israel, but he will punish and even reject those who are not. God is the sole judge of this determination."
+    },
+    {
+      "id": "11",
+      "title": "第17節「神的義」的三層意思",
+      "englishTitle": "Three senses of God’s righteousness",
+      "timestamp": "25:12–27:39",
+      "blocks": [
+        {
+          "id": "r04-11-1",
+          "type": "paragraph",
+          "text": "那麼，第17節保羅說「神的義」（God’s righteousness，或 the righteousness of God），是甚麼意思？他有三層意思。"
+        },
+        {
+          "id": "r04-11-2",
+          "type": "list",
+          "ordered": false,
+          "items": [
+            "第一，這是神本身的神聖屬性。祂行事永遠正確，永遠公正。",
+            "第二，這是在描述神的作為。祂在人裡面建立正直，也懲罰行錯事的人。",
+            "第三，這是在說神怎樣把原本在祂面前處於錯誤地位的人，帶到在祂面前處於正確地位的整個過程。基督徒有個詞來說這件事，叫作「得救」（being saved）。"
+          ]
+        },
+        {
+          "id": "r04-11-3",
+          "type": "paragraph",
+          "text": "在我看來，神的義包含這三方面。神的義有這麼多不同的面向，交會在同一點上，那就是救恩。"
+        },
+        {
+          "id": "r04-11-4",
+          "type": "paragraph",
+          "text": "所以，歸根究柢，在保羅的神學裡，神的義就是祂願意拯救人的心意（his saving will）。整本聖經裡，無論在哪裡，只要看見「神的義」這個說法，不管英文用哪一種說法，意思就是祂願意拯救自己子民的心意。"
+        },
+        {
+          "id": "r04-11-5",
+          "type": "paragraph",
+          "text": "我不想在這裡陷得太深。不過我要讓你們知道，這裡頭還有許多可談的，在《出埃及記》21章可以找到。我們還沒討論神的公正跟神的義有甚麼關係。那是很重要的一面，單這一點就值得下很深的功夫去研究。"
+        },
+        {
+          "id": "r04-11-6",
+          "type": "paragraph",
+          "text": "你若想了解得更完整，請上網去研讀 Torah Class 的《出埃及記》第21章課程。那裡談到公正和義，以及兩者怎樣彼此相連。我們再往前走一步。"
+        }
+      ],
+      "images": [],
+      "en": "So then what does Paul mean by God's righteousness or the righteousness of God in verse 17? He means it in three senses. first as a divine attribute of God such that he will always do right and be just. Second, it's a description of God's activity of establishing right within humans but also punishing those who are wrong. And third, speaking of God's process of moving humans who are in a position of wrong into a position being right before him. Christians would call this, we have a term for this, call it being saved. I see God's righteousness embodying all three of these attributes. The common point of intersection and all of these various aspect of God's righteousness is salvation. So the bottom line is this. In Paul's theology, God's righteousness is his saving will towards people anywhere and everywhere in holy scripture that we see the term God's righteousness or the righteousness of God. It means his saving will towards his people. I don't want to get bogged down here. I want you to know though that there is a lot more to that and it can be found in Exodus 21. We've not discussed the important aspect of God's justice in relation to God's righteousness and because it's a pretty serious study all in itself. But if you want to understand this in a much more complete way, go online to study the Torah class lesson for Exodus chapter 21. >> [clears throat] >> There justice and righteousness are discussed in how they relate to one another. But let's take this a step further."
+    },
+    {
+      "id": "12",
+      "title": "福音、神的大能、救恩、神的義",
+      "englishTitle": "Four closely related terms",
+      "timestamp": "27:39–29:46",
+      "blocks": [
+        {
+          "id": "r04-12-1",
+          "type": "paragraph",
+          "text": "我們看第16、17節，會發現裡面用了四個關鍵的片語或詞。就是福音、神的大能、救恩和神的義。"
+        },
+        {
+          "id": "r04-12-2",
+          "type": "paragraph",
+          "text": "福音，神的大能，救恩，神的義。對保羅來說，在希伯來思維裡，這些詞的意思大致相當。神的大能指向救恩。神的大能……啊，這裡請聽清楚。神的大能是一股真實存在的力量。"
+        },
+        {
+          "id": "r04-12-3",
+          "type": "paragraph",
+          "text": "它雖然看不見，磁力也看不見，重力也看不見，可是我們確實知道它們存在。神的大能豈止是一種理想，豈止是一個念頭！救恩是藉著神的大能成就的。也就是說，救恩是藉著一股神聖的力量成就的。"
+        },
+        {
+          "id": "r04-12-4",
+          "type": "paragraph",
+          "text": "神的義表達了祂願意救你的心意。福音的精髓，唯獨在神拯救人的大能中才找得到，也唯獨在其中才顯明出來。"
+        },
+        {
+          "id": "r04-12-5",
+          "type": "paragraph",
+          "text": "這幾個詞各自細微的含義，我們現在先不往深處談。接下去研讀《羅馬書》，暫時只要明白，對保羅來說，福音、神的大能、救恩和神的義緊緊相連，就夠了。這幾個詞差一點就可以互換，還不到完全能互換的地步，卻很接近了。"
+        }
+      ],
+      "images": [],
+      "en": "When we look at verses 16 and 17, we see four key phrases or terms that are used. The terms are the gospel, the power of God, salvation, and God's righteousness. The gospel, the power of God, salvation, and God's righteousness. Now, to Paul and in [clears throat] Hebrew thought, all these terms are roughly equivalent. The power of God refers to salvation. The power of God, oh, hear me on this. The power of God is an actual force. Even though it's invisible, but so is magnetism and so is gravity. We sure know it exists. It's not simply an ideal. It's not a thought. Salvation happens by the power of God. That is salvation happens by a divine force. God's righteousness expresses his will to save you. And the essence of the gospel is contained and manifested only in the power of God to save. We're not going to delve any deeper into the nuances of each of these terms for now. For the time being, it's enough to understand as we go forward in our study of Romans that to Paul, the terms gospel, power of God, salvation, and God's righteousness are tightly interconnected. They are terms that are not quite but almost interchangeable."
+    },
+    {
+      "id": "13",
+      "title": "義人必因信而活",
+      "englishTitle": "The righteous shall live by faith",
+      "timestamp": "29:46–34:04",
+      "blocks": [
+        {
+          "id": "r04-13-1",
+          "type": "paragraph",
+          "text": "第17節最後幾個字是「義人必因信而活」。哎呀，這句話我們聽過多少次了！義人必因信而活。你知道這句話從哪裡來嗎？《哈巴谷書》2章4節。這是舊約的說法。"
+        },
+        {
+          "id": "r04-13-2",
+          "type": "paragraph",
+          "text": "各種英文譯本表達保羅這句話的方式略有不同。《英王欽定本》翻《哈巴谷書》這一節時比較貼近字面，讀起來是這樣的。"
+        },
+        {
+          "id": "r04-13-3",
+          "type": "quote",
+          "text": "看哪，那自高的人，心在他裡面並不正直。惟有公義的人，公義的人必因他的信而活。"
+        },
+        {
+          "id": "r04-13-4",
+          "type": "paragraph",
+          "text": "請留意，《猶太人全本聖經》裡我們讀到「義人」（the righteous）必因信而活。可是保羅所引用的《哈巴谷書》，在《英王欽定本》裡卻說「公義的人」（the just）必因信而活。"
+        },
+        {
+          "id": "r04-13-5",
+          "type": "paragraph",
+          "text": "《哈巴谷書》是希伯來聖經的一部分，屬於舊約，是用希伯來文寫的。我們去查那個譯成 just 或 righteous 的字，猜猜希伯來文是哪個字？Zadic。Zodic，就是我們一直在研究的那個字。Zodic 是甚麼意思？就是義人。一個很虔誠的人，一個義人。"
+        },
+        {
+          "id": "r04-13-6",
+          "type": "paragraph",
+          "text": "幾分鐘前我們談過，這是希伯來語裡很常用的詞，指格外公義、熱心的猶太人，就是大家都知道他們一絲不苟地遵守摩西律法的那些人。"
+        },
+        {
+          "id": "r04-13-7",
+          "type": "paragraph",
+          "text": "所以，《羅馬書》1章17節這句話雖然以希臘文傳到我們手上，卻是直接引用舊約。我們自然確切知道保羅的意思。他想到的是一個 Zodic，一個殷勤遵守摩西律法的人。因此，恰當的讀法應當是這樣。"
+        },
+        {
+          "id": "r04-13-8",
+          "type": "quote",
+          "text": "而那義人必因他的信而活。"
+        },
+        {
+          "id": "r04-13-9",
+          "type": "paragraph",
+          "text": "再留意一件事。哈巴谷是先知，跟先知耶利米同時代。他生活和說預言的時候，還在主前六百年巴比倫之擄（Babylonian exile）以前。所以保羅說義人們，這裡用的是複數，說義人們憑信而活，意指信靠以色列的神。這個想法絕對不是新約才發明的。"
+        },
+        {
+          "id": "r04-13-10",
+          "type": "paragraph",
+          "text": "再往前看，哈巴谷基本上是在引用《創世記》，引用《妥拉》。《創世記》15章6節說。"
+        },
+        {
+          "id": "r04-13-11",
+          "type": "quote",
+          "text": "他，亞伯蘭，信了主（Adonai），主就把這算為他的義。"
+        },
+        {
+          "id": "r04-13-12",
+          "type": "paragraph",
+          "text": "同一個意思。這條希伯來思想的脈絡從亞伯拉罕開始，幾百年後哈巴谷接過來，換個說法表達。現在保羅在《羅馬書》解釋信徒跟神的關係，尤其是涉及基督的那一面，就把同一個思想直接帶到他自己的時代。"
+        },
+        {
+          "id": "r04-13-13",
+          "type": "paragraph",
+          "text": "所以讀《羅馬書》，我們得按它在舊約裡原有的希伯來含義來理解。別試著為了迎合希臘人或外邦基督徒的觀點，重新給它下定義。"
+        }
+      ],
+      "images": [],
+      "en": "Well, the final words of verse 17 are the righteous will live by faith. Oh, we've heard that many, many times. The righteous will live by faith. You know where that phrase came from? Bakok 24. It's an Old Testament expression. Various English translations have slightly different ways of expressing what Paul said. The King James version has a more literal translation of this verse from Habakook and it reads like this. Behold, his soul which is lifted up is not upright in him, but the just, the just shall live by his faith. Now, notice in the complete Jewish Bible where we have the words, the righteous will live by faith. But in the King James version of a of of Habakok that Paul quotes, the words are, \"The just shall live by faith.\" Now, since Habachuk is part of the Hebrew Bible, it's part of the Old Testament and it's written in Hebrew, then we see that when we look up that word that's being translated as just or righteous, guess what that Hebrew word is? Zadic. Zodic, a word we've been studying. What does Zodic mean? It means righteous one. A very pious person, a righteous one. We discussed this term a few minutes ago and it's commonly used Hebrew term. It refers to an especially righteous and zealous Jew. Those who who are are known to follow the law of Moses scrupulously. So naturally, even though this verse is given to us in Greek in Romans 1:17, nonetheless, it's a direct quote from the Old Testament. So we know exactly what Paul meant. He was picturing a Zodic, a person who diligently follows the law of Moses. Thus we should properly have it read and the righteous one will live by his faith. Notice something else. Habbak was a prophet. He was a contemporary of the prophet Jeremiah. He lived and prophesied before the Babylonian exile of 600 BC. So Paul's thought that the righteous ones sought a king and it's plural that the righteous ones live by faith implying faith in the God of Israel. This is in no way a New Testament invention. Even more, Habakook, he was essentially quoting from Genesis, from the Torah, Genesis 15:6. He Aram believed in Adai and he credited it to him as righteousness. Same thought. So the exact same strand of Hebrew thought that began with Abraham picked up and rephrased hundreds of years later by Habachok is now directly brought forward to Paul's day in the book of Romans as Paul explains the believer's relationship with God especially as it concerns Christ. And we need to understand it in Romans in its original Old Testament Hebrew terms, not try to redefine it for a Greek or Gentile Christian viewpoint."
+    },
+    {
+      "id": "14",
+      "title": "不接受福音的人怎麼樣？",
+      "englishTitle": "What about those who reject the gospel?",
+      "timestamp": "34:04–37:47",
+      "blocks": [
+        {
+          "id": "r04-14-1",
+          "type": "paragraph",
+          "text": "我們繼續。保羅現在開始仔細探討一個問題。這問題問得很好。耶舒亞（Yeshua）的福音若是神的大能，要救那些相信、有信心的人，那麼，不接受福音的人又怎麼樣呢？他的簡短回答是，他們要承受神的忿怒。"
+        },
+        {
+          "id": "r04-14-2",
+          "type": "paragraph",
+          "text": "在許多會眾當中，神的忿怒差不多成了禁忌話題。他們的理由是，耶穌不可能同時既是愛又是忿怒。既然神就是愛，而據說我們又全都是新約信徒，以耶穌作我們新的神，那麼神的忿怒就必然已經成了過去。全都結束了，過去了。舊約的神滿了忿怒，新約的神就只有滿滿的愛。"
+        },
+        {
+          "id": "r04-14-3",
+          "type": "paragraph",
+          "text": "保羅在第18節戳穿了這個荒唐透頂的說法。我還要說一點。保羅所表達的是，同一個福音，同一股拯救人的神的大能，也使神的忿怒從天上臨到不義的人。"
+        },
+        {
+          "id": "r04-14-4",
+          "type": "paragraph",
+          "text": "為甚麼？因為福音首先是公正的。它是公正的。想想看，一件事如果連甚麼是錯的行為、甚麼是對的行為都沒界定，也不區分，怎麼能算公正？如果做錯了沒有後果，做對了也沒有祝福，又怎麼能算公正？"
+        },
+        {
+          "id": "r04-14-5",
+          "type": "paragraph",
+          "text": "那麼，對和錯的定義從哪裡來？寫在哪裡，好叫我們知道呢？就在《妥拉》裡。具體地說，就在摩西律法裡。使徒約翰也同意這一點。他在《約翰一書》3章4節說。"
+        },
+        {
+          "id": "r04-14-6",
+          "type": "quote",
+          "text": "凡持續犯罪的，就是在違背妥拉。的確，罪就是違背妥拉。"
+        },
+        {
+          "id": "r04-14-7",
+          "type": "paragraph",
+          "text": "或者，照《英王欽定本》的說法。"
+        },
+        {
+          "id": "r04-14-8",
+          "type": "quote",
+          "text": "凡犯罪的，也違背律法，因為罪就是違背律法。"
+        },
+        {
+          "id": "r04-14-9",
+          "type": "paragraph",
+          "text": "請注意，使徒約翰在新約裡給罪下的定義，就是違背律法，違背摩西律法，跟舊約給罪下的定義完全相同。基督為我們錯誤的行為付代價。至於我們做對的事，祂根本不需要付甚麼，甚麼代價也不必付。"
+        },
+        {
+          "id": "r04-14-10",
+          "type": "paragraph",
+          "text": "所以我們又一次看見，保羅和約翰都把福音跟摩西之約緊緊連在一起。"
+        }
+      ],
+      "images": [],
+      "en": "Let's move on. Paul now begins to flesh out this question. Pretty good question. If the gospel of Yeshua is the power of God for salvation for those who have and believe and have faith, then what of those who do not accept the gospel? The short answer, he says they receive God's wrath. God's wrath is not far from being a taboo subject in many congregations. The rationale is that Jesus can't be love and wrath at the same time. Therefore, since God is love and since we are supposedly all New Testament believers with Jesus as our new God, then divine wrath has to be a thing of the past. It's all over, done with. The Old Testament God was full of wrath. The New Testament God is only full of love. So Paul makes a liar out of that absurd absurd position in verse 18. I want to say this as well. Paul is expressing that the same gospel, the same power of God that saves also produces God's wrath from heaven for the unrighteous. Why is that? Because the gospel is above all else just. It's just. I mean, how can anything be considered just if there is no distinction between or definition of wrong behavior versus right behavior? And if there's no consequence for wrong behavior or blessing for right behavior, how can it be just? So where does the definition of right and wrong come from? Where is it written? So we can know what it is in the Torah. The law of Moses specifically. The Apostle John agrees with that. In 1 John 3:4 he says, \"Everyone who keeps sinning is violating Torah.\" Indeed, sin is violation of Torah. Or as the King James version puts it, whosoever committh sin transgresseth also the law, for the sin is, for sin is the transgression of the law. Notice that the Apostle John's New Testament definition of sin, which is violating the law, the law of Moses, is precisely the same as the Old Testament definition of sin. Christ pays the price for our wrong behavior but he has no need to pay for anything anything has no need to pay anything for our right behavior. So once again this tight connection between the gospel and the covenant of Moses is made by both Paul and John."
+    },
+    {
+      "id": "15",
+      "title": "從天上顯明的忿怒",
+      "englishTitle": "Reading Romans 1:18–20",
+      "timestamp": "37:47–38:49",
+      "blocks": [
+        {
+          "id": "r04-15-1",
+          "type": "paragraph",
+          "text": "我們再讀《羅馬書》幾節經文。請再把聖經翻到《羅馬書》第一章。只讀第18到20節，第1402頁。"
+        },
+        {
+          "id": "r04-15-2",
+          "type": "quote",
+          "text": "從天上顯明出來的，是神的忿怒，針對人一切的不敬虔和邪惡。他們在邪惡中不斷壓制真理。"
+        },
+        {
+          "id": "r04-15-3",
+          "type": "quote",
+          "text": "因為有關神、人所能知道的事，在他們眼前清清楚楚，神已經向他們顯明了。"
+        },
+        {
+          "id": "r04-15-4",
+          "type": "quote",
+          "text": "自從宇宙受造以來，神那看不見的特質，就是祂永恆的大能和神性，人一直都看得清清楚楚，因為藉著祂所造的，就能明白。因此，他們無可推諉。"
+        }
+      ],
+      "images": [],
+      "en": "Let's read just a couple more verses in Romans. Open up your Bibles again to Romans 1. We're just going to read verses 18- 20 page 1402. What is revealed is God's anger from heaven against all the godlessness and wickedness of people who in their wickedness keep suppressing the truth. Because what is known about God is plain to them since God has made it plain to them. For ever since the creation of the universe, his invisible qualities, both his eternal power and his divine nature have been clearly seen because they can be understood from what he has made. Therefore, they have no excuse."
+    },
+    {
+      "id": "16",
+      "title": "誰在壓制真理？",
+      "englishTitle": "Suppressing the truth",
+      "timestamp": "38:49–41:11",
+      "blocks": [
+        {
+          "id": "r04-16-1",
+          "type": "paragraph",
+          "text": "請注意，《羅馬書》1章18節說，壓制真理是不敬虔、不義的人所做的錯事之一。甚麼是真理？神的話就是真理。神的諸約、神的福音都是真理。"
+        },
+        {
+          "id": "r04-16-2",
+          "type": "paragraph",
+          "text": "在以色列，講出福音的真理簡直形同犯罪，甚至可能坐牢。如果你是信主的猶太人，想移居以色列，以色列政府會想盡辦法不讓你進來，除非你在一位拉比面前聲明放棄福音，由他出具證明。"
+        },
+        {
+          "id": "r04-16-3",
+          "type": "paragraph",
+          "text": "為免我們見樹不見林，別忘了保羅這封信，我們正在研讀的這一切，是寫給住在羅馬城（Rome）的信徒的。他們當中許多是外邦人，許多是猶太人。保羅告訴他們，羅馬那些拒絕相信、又使猶太信徒日子難過的猶太人，自己正是神發怒的對象。"
+        },
+        {
+          "id": "r04-16-4",
+          "type": "paragraph",
+          "text": "為甚麼？這一點為甚麼重要？因為當時猶太教教導人，只要有猶太血統，就足以在神面前蒙悅納。"
+        },
+        {
+          "id": "r04-16-5",
+          "type": "paragraph",
+          "text": "保羅還說，你要是不知道神是誰，那是因為你不想知道。神已經藉著祂那令人敬畏的創造，向你顯明祂是誰。從某些方面說，單憑這一點就該夠了。所以別怪神。你承受祂的忿怒嗎？要怪就怪自己。明白嗎？"
+        }
+      ],
+      "images": [],
+      "en": "Notice that in Romans 1:18 that suppressing the truth is one of those wrong behaviors that the ungodly and the unrighteous do. What is truth? God's word is the truth. God's covenants, God's gospel are the truth. It is virtually a crime with possible jail time involved for telling the truth of the gospel in Israel. If you are a believing Jew who wants to immigrate to Israel, every effort will be made by the Israeli government to prevent you from coming unless you will renounce the gospel in front of a rabbi who will certify it so that we don't lose the forest because of the trees. Remember that Paul is writing this letter. everything we're studying here to Roman believers in the city of Rome. Many are Gentiles. Many are Jews. And he is telling them that the Jews of Rome who refuse to believe and who make being a Jewish believer difficult are themselves the targets of God's wrath. Why? Why is this important? Because Judaism taught then that simply having a Jewish heritage was enough to be in goodstead with God. Paul also says that if you don't know who God is, it's because you don't want to. God has shown you who he is in the awesomeness of his creation. Some ways that itself ought to suffice. So don't blame God. Do you receive his wrath? Blame yourself."
+    },
+    {
+      "id": "17",
+      "title": "問題是誰才是神",
+      "englishTitle": "Who is God?",
+      "timestamp": "41:11–45:12",
+      "blocks": [
+        {
+          "id": "r04-17-1",
+          "type": "paragraph",
+          "text": "據我了解，沒有證據顯示那個時代有無神論。事實上，從歷史上看，無神論似乎是個新現象，是十八世紀在歐洲（Europe）受啟蒙運動哲學家影響才興起的。"
+        },
+        {
+          "id": "r04-17-2",
+          "type": "paragraph",
+          "text": "所以我們讀第19節，看見神已經向每一個人顯明祂自己，這並不是說聖經時代的人得決定到底有沒有神這回事。當時的問題是，誰才是神？"
+        },
+        {
+          "id": "r04-17-3",
+          "type": "paragraph",
+          "text": "還有一件事我要說清楚。宇宙和一切存在的事物，無論看得見、看不見，都是聖經所說的神造的。這創造，說起來也不過就是神旨意的表達。誰要是反駁說這一切並非出於這位神，他就抓住了一個騙局不放，結果在其他幾乎所有關乎神的事上，他也會受騙。"
+        },
+        {
+          "id": "r04-17-4",
+          "type": "paragraph",
+          "text": "每當我聽到一個基督徒說他不接受創造的記載，說創造並非出於神，而是自然界產生的，我就很懷疑他所說自己已經得救的話。"
+        },
+        {
+          "id": "r04-17-5",
+          "type": "paragraph",
+          "text": "如果神說，證明祂存在的首要證據就是祂的創造，而你不相信神創造萬有，那你就是拒絕了神存在的首要證據。這推理用不著多麼嚴密。我實在想不通，這怎麼可能跟得救同時並存？"
+        },
+        {
+          "id": "r04-17-6",
+          "type": "paragraph",
+          "text": "要是創造對你來說都不是真理，你為甚麼會相信福音？依我說，你根本沒法信。你只是欺騙自己，讓自己相信已經得救了。"
+        },
+        {
+          "id": "r04-17-7",
+          "type": "paragraph",
+          "text": "保羅更進一步說，實際上神的存在對每一個人都是顯而易見的，連不義的人也包括在內。所以，一個否認神的人，其實是主動下功夫讓自己不信神，因為證據實在太清楚、太有力了。哎呀，要不信還真得費一番力氣！"
+        },
+        {
+          "id": "r04-17-8",
+          "type": "paragraph",
+          "text": "我年輕的時候，對保羅這句話嗤之以鼻。可是年紀越大，我越看出這話千真萬確。"
+        },
+        {
+          "id": "r04-17-9",
+          "type": "paragraph",
+          "text": "保羅在第20節繼續論證不信的人沒有任何藉口，根據的依舊是創造本身這個事實。讓我用自己的話說說。保羅的意思是，神的大能雖然看不見，這大能所成就的結果，就是宇宙，卻很容易看見。任何有理性的人都不可能相信，宇宙就這樣碰巧出現了，沒有任何事物或任何一位使它出現。"
+        },
+        {
+          "id": "r04-17-10",
+          "type": "paragraph",
+          "text": "所以我們走出屋外，舉目四望，眼前所見就是任何人要知道神存在所需要的全部證據，甚至還可以知道祂有哪些特質。"
+        }
+      ],
+      "images": [],
+      "en": "Understood? I rather understand there's there is no evidence of atheism in these times. As a matter of fact, it seems that historically atheism is a new phenomenon that began in Europe in the 1700s as a result of the enlightenment philosophers. So when we read in verse 19 that God has made himself known to everyone, it doesn't mean that people in the Bible days were making a decision as to whether there was such a thing as a God. The issue was who is God? Let me make something else plain. Anyone who argues against creation as a product of the God of the Bible, a universe and everything that exists, seen and unseen, that is a creation that is a little more than an expression of God's will, then that person has taken hold of a deception that will leave them deceived about almost everything else that involves God. When I hear of a Christian who says they do not accept the creation story, that creation was not of God, but rather it was something from the natural realm, I have serious concerns about their claim of salvation. If God says that the prime evidence of him is his creation and you don't believe in a divine creation, then you are rejecting the prime evidence of God. That's not very stringent logic. I mean, how that can possibly coexist with salvation, I can't fathom. If to you creation is not the truth, why would you believe in the gospel? I say you can't. Rather, you have deceived yourself to believe that you're saved. Even more, Paul says that in reality, God's existence is evident to everyone. And that even includes the unrighteous. So what a denier of God is doing is actively working at not believing in God because the evidence is so clear and powerful. Man, it takes a real effort not to believe. You know, as a young person, I scoffed at this statement of Paul, but the older I get, the more I see the absolute truth of it. Paul continues his argument against any excuse for non-believers in verse 20 and continues to base it on the reality of creation itself. Let me paraphrase. Paul says that although the power of God is invisible, the result of what that power has wrought, the universe easily seen. No reasonable person can believe that the universe just happened without there being something or someone who made it happen. Thus, what we can see as we step outside, we look all around us is all the proof that anyone needs to know that God exists, even what some of his qualities are."
+    },
+    {
+      "id": "18",
+      "title": "諸天述說神的榮耀",
+      "englishTitle": "The heavens declare God’s glory",
+      "timestamp": "45:12–47:08",
+      "blocks": [
+        {
+          "id": "r04-18-1",
+          "type": "paragraph",
+          "text": "聽聽大衛這首美麗的詩開頭怎麼說。《詩篇》19篇，我只讀前七節。"
+        },
+        {
+          "id": "r04-18-2",
+          "type": "quote",
+          "text": "交給領唱者。大衛的詩。"
+        },
+        {
+          "id": "r04-18-3",
+          "type": "quote",
+          "text": "諸天述說神的榮耀，穹蒼訴說祂雙手的工作。"
+        },
+        {
+          "id": "r04-18-4",
+          "type": "quote",
+          "text": "日復一日，發出言語。夜復一夜，顯明知識。"
+        },
+        {
+          "id": "r04-18-5",
+          "type": "quote",
+          "text": "沒有言語，沒有一句話，也聽不見它們的聲音。"
+        },
+        {
+          "id": "r04-18-6",
+          "type": "quote",
+          "text": "它們的準繩卻通遍全地，它們的話傳到世界的盡頭。神在其中為太陽搭了一座帳棚。"
+        },
+        {
+          "id": "r04-18-7",
+          "type": "quote",
+          "text": "太陽出來，好像新郎走出洞房，又如運動健兒，歡歡喜喜地要跑他的賽程。"
+        },
+        {
+          "id": "r04-18-8",
+          "type": "quote",
+          "text": "它從天的這邊升起，繞行到天的另一邊，沒有甚麼能躲過它的熱力。"
+        },
+        {
+          "id": "r04-18-9",
+          "type": "paragraph",
+          "text": "受造萬有是神的真理，跟神的話是神的真理，這兩件事完全一樣。否認創造就是否認神的話。"
+        },
+        {
+          "id": "r04-18-10",
+          "type": "paragraph",
+          "text": "還有一點同樣重要，我們得明白，對聖經的真理，光是理智上贊同還不夠。我們要信靠，也要順服。從神的角度看，罪就是否認、拒絕或悖逆祂神聖的真理。"
+        },
+        {
+          "id": "r04-18-11",
+          "type": "paragraph",
+          "text": "還有好多話要說。下星期我們繼續研讀《羅馬書》第一章。"
+        }
+      ],
+      "images": [],
+      "en": "Listen to the beginning of this beautiful psalm of David. Psalm 19. Just going to read the first seven verses. For the leader, a psalm of David. The heavens declare the glory of God. The dome of the sky speaks the work of his hands. Every day it utters speech. Every night it reveals knowledge. Without speech, without a word, without their voices being heard. Their line goes out through all the earth. Their words to the end of the world. In them he places a tent for the sun. It comes out like a bridegroom from the bridal chamber with delight like an athlete to run his race. It rises at one side of the sky. It circles around to the other and nothing can escape its heat. The creation of God's truth is every bit as much the same thing as God's word being God's truth. To deny the creation is to deny the word of God. But equally important to grasp is that the biblical truth is not merely something to which our intellects agree. It is something that we are to have faith in and we are to obey. From God's perspective, sin is a denial, a rejection or a rebellion against his divine truth. There's so much more that needs to be said as we continue with Romans chapter 1 next week."
+    },
+    {
+      "id": "19",
+      "title": "片尾廣播",
+      "englishTitle": "Closing announcement",
+      "timestamp": "47:08–47:20",
+      "blocks": [
+        {
+          "id": "r04-19-1",
+          "type": "paragraph",
+          "text": "想聽更多扎實研讀聖經的教導，和湯姆・布萊德福德（Tom Bradford）一起重新發現神的話，今天就請上網造訪 Torah Class，透過串流電視收看，或下載 Torah Class 手機應用程式。"
+        }
+      ],
+      "images": [],
+      "en": ">> For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Torah Class today on the web, streaming TV, or download the Torah class mobile app."
+    }
+  ],
+  "editorNote": "譯者補註（非原講道正文）｜小標與分段為編排所加。依字幕翻譯，合併口吃及重複起音，經文照講道引述翻譯。47:20 為末句字幕起點。未附音訊，無法確認疑處是口誤或轉錄錯誤。",
+  "notes": [
+    "08:22 前原稿作 writing toy，照譯「書寫玩具」。依輪轂語境，也可能是 riding toy（騎乘玩具）。",
+    "11:22、14:22 以後兩處字幕作 Romans 11:17，依朗讀內容及後文應指羅馬書 1:17。",
+    "14:22–21:57 保留 decu deu、doime、sedc 等不一致的轉錄拼法。下表提供經文查考用詞，並非逐音還原。",
+    "29:46–34:04 依上下文將 Bakok 24、sought a king、Aram、Adai 分別理解為哈巴谷書 2:4、צַדִּיקִים（tzaddikim，義人複數）、亞伯蘭、Adonai。",
+    "38:49–45:12 以色列法律與移民、無神論歷史及得救判斷均為講道中的主張，未作獨立查證。",
+    "45:12 詩篇十九篇把題記算作第一節。末段 The creation of God’s truth 語法不清，按後句平行意思譯出。"
+  ],
+  "glossary": [
+    [
+      "righteousness",
+      "δικαιοσύνη · dikaiosynē",
+      "義（羅 1:17）"
+    ],
+    [
+      "righteous",
+      "δίκαιος · dikaios",
+      "義的、義人"
+    ],
+    [
+      "faith",
+      "πίστις · pistis",
+      "信、信靠"
+    ],
+    [
+      "righteousness",
+      "צֶדֶק · tsedeq",
+      "公義"
+    ],
+    [
+      "righteous one",
+      "צַדִּיק · tzaddik",
+      "義人（哈 2:4）"
+    ],
+    [
+      "Torah",
+      "תּוֹרָה · Torah",
+      "妥拉、教導、律法"
+    ]
+  ],
+  "footer": ""
+}
