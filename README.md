@@ -1,6 +1,6 @@
 # 講道研讀室 / Sermon Library
 Buildless bilingual PWA. Deploy the dist/ directory on an HTTPS static host.
-Add future sermons as separate JSON files matching dist/data/paul-two-diasporas.json and register them in dist/data/catalog.json. Add images and SVG diagrams to dist/assets, original and cleaned source transcripts to dist/source. Update the service worker cache version and precache array for offline access.
+Add future sermons as separate JSON files matching dist/data/paul-two-diasporas.json and register them in dist/data/catalog.json. Add images and SVG diagrams to dist/assets, original and cleaned source transcripts to dist/source. Bump CACHE in dist/sw.js when publishing app or catalog changes. Sermons are cached only when opened. For edits to an existing sermon, change its catalog file URL (for example, data/romans-03.json?v=2) so readers get the revision. Keep the opened-sermons cache name consistent in app.js and sw.js.
 The first sermon uses original supplied English transcript text, excluding timecodes in reading mode. Original timestamped source is archived separately. Chinese translation is section-aligned. Historical claims are attributed to the speaker. Original chat photo URLs were not available; labeled local SVG image placeholders preserve placement.
 
 Image placeholders now show the JSON suggestedFilename field. Upload matching files under dist/assets/<sermon-id>/, update src and set placeholder to false, and refresh the service worker cache.

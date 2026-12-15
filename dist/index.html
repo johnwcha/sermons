@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#563b26"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="icon" href="assets/icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="style.css"><title>講道研讀室 · Sermon Library</title></head><body><header><button id="menu" aria-label="章節目錄">☰</button><a class="brand" href="./">講道研讀室 <small>SERMON LIBRARY</small></a><div class="controls"><button id="settingsOpen" aria-haspopup="dialog">⚙ 設定</button></div></header>
+<!doctype html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#563b26"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="apple-touch-icon" href="assets/icon-192.png"><link rel="icon" href="assets/icon-192.png"><link rel="manifest" href="manifest.webmanifest"><link rel="preload" href="data/catalog.json" as="fetch" crossorigin><link rel="stylesheet" href="style.css"><title>講道研讀室 · Sermon Library</title></head><body><header><button id="menu" aria-label="章節目錄">☰</button><a class="brand" href="./">講道研讀室 <small>SERMON LIBRARY</small></a><div class="controls"><button id="listen" disabled aria-controls="player">▷ 朗讀</button><button id="settingsOpen" aria-haspopup="dialog">⚙ 設定</button></div></header>
 <dialog id="settings" aria-labelledby="settingsTitle"><div class="prefs">
 <form method="dialog"><button>‹ 返回閱讀</button></form>
 <h1 id="settingsTitle">閱讀設定</h1>
@@ -6,9 +6,27 @@
 <div class="pref"><h3>字體大小</h3><div class="step"><button id="minus" aria-label="縮小字體">A−</button><output id="size"></output><button id="plus" aria-label="放大字體">A+</button></div>
 <p id="sample">起初，神創造天地。<br>In the beginning God created the heavens and the earth.</p></div>
 <div class="pref"><button id="theme" role="switch" aria-label="夜間模式">夜間模式 <span></span></button></div>
+<div class="pref" id="speechPrefs">
+<h3>朗讀設定 · Listen</h3>
+<label id="orderRow">雙語朗讀順序 · Bilingual playback
+<select id="order"><option value="zh,en">中文 → English</option><option value="en,zh">English → 中文</option><option value="zh">只讀中文</option><option value="en">English only</option></select></label>
+<label>中文語音 · Chinese<select id="voice-zh"></select></label>
+<label>英文語音 · English<select id="voice-en"></select></label>
+<label>語速 · Speed <output id="rateLabel"></output><input type="range" id="rate" min=".5" max="2" step=".1"></label>
+<label><input type="checkbox" id="follow">自動捲動 · Auto-scroll</label>
+<label><input type="checkbox" id="markText">反白段落 · Highlight paragraph</label>
+<label><input type="checkbox" id="advance">自動播放下一章 · Next chapter</label>
+<label><input type="checkbox" id="remember">記住朗讀位置 · Save position</label>
+<button id="previewVoice">試聽 · Preview</button>
+<p role="status" id="voiceNote"></p>
+</div>
 <button id="install" hidden>安裝 App</button></div></dialog><div class="shell"><aside id="sidebar">
 <div class="switcher seg"><button id="chapters" aria-pressed="true">本篇章節</button><button id="library" aria-pressed="false">全部講道</button></div>
 <div id="browse" hidden></div>
 <div id="outline"><strong id="current"></strong>
 <input id="search" type="search" aria-label="搜尋本篇中英文" placeholder="搜尋本篇中英文…">
-<div id="scrollList"><div id="results" aria-live="polite"></div><nav id="toc" aria-label="章節"></nav></div></div></aside><div id="shade"></div><main><div class="hero"><span class="eyebrow">TORAH CLASS · BILINGUAL SERMON</span><h1 id="title">為什麼保羅如此難以理解？</h1><p id="subtitle"></p><p id="englishTitle" class="english-title"></p><div id="speaker"></div></div><article id="content" aria-live="polite">載入講道中…</article><footer>講道研讀室 · 原文與翻譯並讀</footer></main></div><script src="app.js" defer></script></body></html>
+<div id="scrollList"><div id="results" aria-live="polite"></div><nav id="toc" aria-label="章節"></nav></div></div></aside><div id="shade"></div><main><div class="hero"><span class="eyebrow">TORAH CLASS · BILINGUAL SERMON</span><h1 id="title">為什麼保羅如此難以理解？</h1><p id="subtitle"></p><p id="englishTitle" class="english-title"></p><div id="speaker"></div></div><article id="content" aria-live="polite">載入講道中…</article><footer>講道研讀室 · 原文與翻譯並讀</footer></main></div><div id="player" hidden role="region" aria-label="朗讀 Listen">
+<div class="soundRow"><span id="track" role="status"></span><button id="dismiss" aria-label="停止 Stop">×</button></div>
+<div class="soundRow" id="transport"><button id="previous" aria-label="上一章 Previous chapter">|◀</button><button id="toggle"></button><button id="next" aria-label="下一章 Next chapter">▶|</button><button id="speed" aria-label="語速 Speed"></button></div>
+<button id="resumeAt" hidden></button></div>
+<script src="app.js" defer></script><script src="listen.js" defer></script></body></html>
