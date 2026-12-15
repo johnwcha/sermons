@@ -1,0 +1,958 @@
+{
+  "id": "romans-19",
+  "title": "羅馬書第十九課｜你以為沒有甚麼能使你與神的愛隔絕嗎？聖經究竟怎麼說？",
+  "englishTitle": "You Think Nothing Can Separate You? Here's What Scripture Actually Says · Romans 8:18–39",
+  "speaker": "Tom Bradford",
+  "file": "data/romans-19.json",
+  "source": "Torah Class",
+  "sourcePrefix": "romans-19/",
+  "translationFile": "source/romans-19/Romans-19-zh-Hant.md",
+  "subtitle": "羅馬書 8:18–39",
+  "sections": [
+    {
+      "id": "1",
+      "title": "今天與將來的身分",
+      "englishTitle": "Our standing now and in the future",
+      "start": "00:03",
+      "end": "04:10",
+      "timestamp": "00:03–04:10",
+      "en": "Last week in Romans chapter 8, we concluded by discussing the status of believers before God during our lifetimes. We also discussed that Yeshua as recorded in Matthew chapter 5 explained how he [snorts] will determine our status in the future during his reign over the millennial kingdom. That is what will be our position in the kingdom of heaven on earth once it has been fully realized and what are the criteria for determining that status. Christ defined it in terms of our assignment to one of two basic groups that he labeled as the greatest and the least. If one strove to obey the law of Moses and taught others to do so, he says, \"You will be made part of the group called the greatest.\" If one determined not to obey the law of Moses and taught others that the law is irrelevant to them, then you will be assigned to the group called the least. But since that is for the future after Christ returns, what dis what determines your status before God in the here and now? Now, I'm not speaking of saved versus not saved. but rather of our status before God as believers. And while this is not nearly as cut and dried as Yeshua explained it regarding future times, it is clear that as a worshipper of Yeshua, we can harbor one of two possible attitudes and therefore have one of two possible relationships with uh before God during our lifetimes. one in which we are seen as a servant, the other in which we are seen as a son. Each of these are a good status. But just as with Yeshua's definition of status in his millennial kingdom in Matthew 5, so we see a hierarchy of lesser and greater status for believers in the here and now. Now in the world of the first century AD, especially within Judaism, there was a distinct understanding of the inherent advantages of a son over a servant. A servant was essentially a slave and a slave usually obeyed his master out of fear. A servant was always being subservient to his master, afraid of the consequences if he didn't obey. On the other hand, a son is family. He loved his father. His father loved him. And so the son wanted to please his father and then obeyed out of love and out of gratitude. However, biblically and within Judaism, there was a class of people called servants of God. Another class literally called sons of God. Both a servant of God and a son of God were of high and preferred status. Nonetheless, a servant of God was a lower status than a son of God. Thus the attended privileges were different. The pattern for the difference between the two classes was established and it can be demonstrated within the pattern of the Levites, the tribe of Levy.",
+      "images": [],
+      "translatorNotes": [
+        "段題為編排所加，時間按字幕起點，片尾標至最後一行。口吃與重起句合併，保留有意的重複。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-1-1",
+          "type": "paragraph",
+          "text": "上星期研讀《羅馬書》第八章，結束時我們談到，信徒在有生之年，在神面前有甚麼身分。我們也談到，照《馬太福音》第五章的記載，耶舒亞（Yeshua）解釋了祂〔吸了一下鼻子〕將來統治千禧年國度時，會怎樣決定我們的身分。也就是說，當天國在地上完全實現時，我們在其中會居甚麼地位？決定這地位的標準又是甚麼？"
+        },
+        {
+          "id": "r19-1-2",
+          "type": "paragraph",
+          "text": "基督說，這要看我們被分到兩大群體中的哪一群。祂稱一群為「最大的」，另一群為「最小的」。一個人若努力遵守摩西律法，也教人這樣做，祂說："
+        },
+        {
+          "id": "r19-1-3",
+          "type": "quote",
+          "text": "你會被列在稱為「最大的」那一群裡。"
+        },
+        {
+          "id": "r19-1-4",
+          "type": "paragraph",
+          "text": "一個人若決意不遵守摩西律法，還教人說律法跟他們毫無關係，那麼你就會被列在稱為「最小的」那一群裡。"
+        },
+        {
+          "id": "r19-1-5",
+          "type": "paragraph",
+          "text": "可是，那是將來基督回來以後的事。那麼，此時此刻，甚麼決定你在神面前的身分呢？我談的是我們身為信徒在神面前的身分。至於得救了沒有，那是另一個問題。"
+        },
+        {
+          "id": "r19-1-6",
+          "type": "paragraph",
+          "text": "這件事雖然不像耶舒亞談到將來時說得那麼一清二楚，有一點卻很明白。我們敬拜耶舒亞的人可以懷著兩種態度中的一種，因此在有生之年，我們跟神也會有兩種關係中的一種。在一種關係裡，我們被看作僕人，在另一種裡，我們被看作兒子。兩種身分都好。可是，就像《馬太福音》第五章耶舒亞界定祂千禧年國度裡的身分那樣，我們看見信徒今天的地位也有高低之分。"
+        },
+        {
+          "id": "r19-1-7",
+          "type": "paragraph",
+          "text": "在公元第一世紀的世界裡，尤其在猶太教中，大家都很清楚兒子比僕人先天多了哪些好處。僕人基本上就是奴隸，奴隸聽主人的話通常是因為害怕。僕人在主人面前總是低聲下氣，怕不聽話會有甚麼後果。兒子呢，兒子是自家人。他愛父親，父親也愛他。所以兒子想討父親歡心，出於愛和感激而順服。"
+        },
+        {
+          "id": "r19-1-8",
+          "type": "paragraph",
+          "text": "不過，在聖經裡，也在猶太教裡，有一類人叫「神的僕人」，另一類人就真的叫「神的兒子」。作神的僕人和作神的兒子，都是很高、很受看重的身分。儘管如此，神的僕人比神的兒子地位低，隨身分而來的特權也就不同。這兩類人有何分別，早已立下了模式，從利未人，也就是利未（Levi）支派的例子，就能看得出來。"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "title": "利未人與繼承權",
+      "englishTitle": "The Levites and inheritance",
+      "start": "04:10",
+      "end": "06:39",
+      "timestamp": "04:10–06:39",
+      "en": "Now the Levites were set apart from the other tribes of Israel at Mount Si in order to be servants for God. They were God's designated priests. And interestingly, we find out that there could be no land inheritance for Levite priests for God's servants. No land inheritance. In fact, from Mount Si onward, they were not considered as part of Israel in the sense of having the same advantages and rights that all the other tribes of Jacob held. The most important advantage the Levites lost in the bargain was the right of inheritance. Listen to Deuteronomy 18:1. the kona kohhanim, the priests who are Levites and indeed the whole tribe of Levy is not to have a share or an inheritance with Israel. Instead, their support will come from the food offered by fire to Adonai and from whatever else becomes his. They will have no inheritance with their brothers because Adonai is their inheritance. So the servants of God, the Levite priests would receive only a spiritual inheritance but not an earthly inheritance. However, in Israelite culture among all tribes other than Levy, the sons of a father had inheritance rights with the firstborn receiving an extra allotment. So following the pattern, sons of God will receive both heavenly and earthly benefits because they are legal heirs. Servants have no legal rights to land and property and so will get primarily heavenly benefits. If you had a choice, if you had a choice, which would you rather be before God, a servant or a son? Not a hard choice, is it?",
+      "images": [],
+      "translatorNotes": [
+        "Mount Si、Levy、kona kohhanim 按語境譯作西奈山、利未、祭司（כֹּהֲנִים，kohanim）。引文延至申 18:2。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-2-1",
+          "type": "paragraph",
+          "text": "利未人在西奈山（Mount Sinai）從以色列（Israel）其他各支派中被分別出來，為要作神的僕人。他們是神指派的祭司。有意思的是，我們發現利未祭司，也就是神的僕人，不能繼承土地。沒有土地可繼承！事實上，從西奈山起，就享有雅各其他各支派所有的同等待遇和權利而言，他們已經不算在以色列之內了。在這樣的安排下，利未人失去的最大好處就是繼承權。聽聽《申命記》十八章一節："
+        },
+        {
+          "id": "r19-2-2",
+          "type": "quote",
+          "text": "祭司（kohanim），也就是作祭司的利未人，其實是利未全支派，都不可在以色列中有分、有產業。他們的生計要靠獻給阿多奈（Adonai）的火祭食物，以及其他歸祂所有的東西。他們在弟兄中沒有產業，因為阿多奈就是他們的產業。"
+        },
+        {
+          "id": "r19-2-3",
+          "type": "paragraph",
+          "text": "所以，神的僕人、利未祭司只會得到屬靈的產業，得不到地上的產業。然而，在以色列人的文化中，除了利未支派，其他各支派裡，父親的兒子都有繼承權，長子還多得一分。照這個模式，神的兒子既是合法的繼承人，天上和地上的福分都能享有。僕人對土地和財物沒有法定的繼承權，所以他們得到的主要是天上的福分。"
+        },
+        {
+          "id": "r19-2-4",
+          "type": "paragraph",
+          "text": "要是你可以選，要是你可以選，你寧願在神面前作僕人，還是作兒子？這不難選，對吧？"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "title": "有聖靈，也讓聖靈引導",
+      "englishTitle": "Having the Spirit and being led",
+      "start": "06:39",
+      "end": "11:10",
+      "timestamp": "06:39–11:10",
+      "en": "Interestingly, Paul explains that with the advent of Yeshua, he has given us all a choice. In Romans 8:14, Paul said, \"All who are led by God's spirit are sons of God.\" So since all believers are given God's Holy Spirit upon their trust in Yeshua, then why aren't we all given the status as God's sons? Now first I want to say that essentially from a a a spiritual perspective sun status is available for the taking. But as believers we have to trust God that we actually are sons and then respond accordingly. Otherwise, if we do not apprehend our position as sons, then we will be seen as servants due to that lack of faith, due to that lack of trust. The key words in that verse from 8:14 are led by. We must be led by God's spirit, not just have God's spirit. Now, Paul has spent the last few paragraphs explaining this frustrating conundrum that believers face. We live with both God's spirit and the spirit of an evil inclination living side by side within us. So, we find ourselves constantly being pulled in opposite directions. I mean that is at times we disobey God and sin even though we know better. The law is written on our hearts. Thus as believers we have the challenge of more or less retraining ourselves. We must learn to be led by God's spirit rather than to be led by the spirit of our evil inclination, the spirit of our former master. Such a thing is an ongoing process. It requires determination. It requires perseverance. Thus, just as it is obvious that any clearthinking believer ought to strive to be greatest rather than least in the kingdom of heaven, even though either way we will still be members of the king of kingdom of heaven in good standing. We also ought to strive to be sons of God rather than servants of God. Even though both are good things, both indicate we are redeemed. See, the irony is that we ought not to strive for the higher statuses, son and and greatest purely because it benefits us. Rather, the benefit should come as a natural outcome of wanting to please God by obeying him. Seeking a greater status is the wrong motive for obedience. Frankly, we rather taint the outcome if our main purpose for striving to obey God is what we get for ourselves in return. Such a wrong attitude is at the heart of what propels that prosperity doctrine of our day. Thus concludes Paul. Since because of Christ, there is no condemnation, there's no death sentence for those who trust Messiah Yeshua, then we should set fear on the shelf. We should not take on the attitude of a servant who obeys his master out of fear. Rather, we should take on the attitude of a son who obeys his master out of love.",
+      "images": [],
+      "translatorNotes": [
+        "sun status 按上下文讀為 son status。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-3-1",
+          "type": "paragraph",
+          "text": "有意思的是，保羅解釋，耶舒亞來了，祂給了我們每一個人選擇的機會。保羅在《羅馬書》八章十四節說："
+        },
+        {
+          "id": "r19-3-2",
+          "type": "quote",
+          "text": "凡受神的靈引導的，都是神的兒子。"
+        },
+        {
+          "id": "r19-3-3",
+          "type": "paragraph",
+          "text": "既然所有信徒一信靠耶舒亞，神就把祂的聖靈賜給他們，為甚麼我們沒有人人都獲得神兒子的身分呢？"
+        },
+        {
+          "id": "r19-3-4",
+          "type": "paragraph",
+          "text": "首先我要說，基本上，從屬靈的角度看，兒子的身分就擺在那裡，等我們去領受。但我們作信徒的得信得過神，相信自己確實是兒子，然後活出相稱的回應。否則，我們若沒有把握住自己作兒子的地位，就會因為缺少那份信心、那份信靠，而被看作僕人。"
+        },
+        {
+          "id": "r19-3-5",
+          "type": "paragraph",
+          "text": "八章十四節的關鍵字眼是「受……引導」（led by）。我們得受神的靈引導，單單有神的靈還不夠。保羅花了前面幾段話，解釋信徒面對的這個叫人沮喪的兩難。我們裡面同時住著神的靈和邪惡傾向的靈，兩者並存。所以我們發覺自己老是被往相反的方向拉扯。我的意思是，有時候我們明知不該，卻仍然違背神、犯了罪。律法已經寫在我們心上了。"
+        },
+        {
+          "id": "r19-3-6",
+          "type": "paragraph",
+          "text": "因此，我們作信徒的面對一個挑戰，可以說得重新訓練自己。我們要學習讓神的靈引導，別再讓那邪惡傾向的靈，也就是我們從前那位主人的靈引導。這是個持續的過程，需要決心，需要毅力。"
+        },
+        {
+          "id": "r19-3-7",
+          "type": "paragraph",
+          "text": "很明顯，凡是頭腦清楚的信徒，都該努力在天國裡作最大的，不甘於作最小的，儘管無論是哪一種，我們在天國裡仍然都是身分受到認可的成員。同樣，我們也該努力作神的兒子，別只滿足於作神的僕人。雖然兩者都好，兩者都表明我們已蒙救贖。"
+        },
+        {
+          "id": "r19-3-8",
+          "type": "paragraph",
+          "text": "你看，弔詭的是，我們追求「兒子」和「最大的」這些較高的身分，動機可不能單單是自己有好處可得。這些好處應該是我們一心想藉著順服討神喜悅，自然而然帶來的結果。為了追求更高的地位而順服，動機就錯了。坦白說，要是我們努力順服神，主要圖的是自己能得到甚麼回報，連結果也給我們弄得不純了。今天推動那套成功神學（prosperity doctrine）的，核心正是這種錯誤的態度。"
+        },
+        {
+          "id": "r19-3-9",
+          "type": "paragraph",
+          "text": "所以保羅下了結論。既然因著基督，信靠彌賽亞耶舒亞的人就不被定罪，不會被判死刑，我們就該把恐懼擱到一旁。我們別抱著僕人那種因害怕而聽從主人的態度。我們該抱著兒子的態度，因愛而聽從主人。"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "title": "重讀《羅馬書》8:18–39",
+      "englishTitle": "Reading Romans 8:18–39",
+      "start": "11:10",
+      "end": "15:29",
+      "timestamp": "11:10–15:29",
+      "en": "So, let's reread a portion of Romans chapter 8 today. Romans chapter 8, we'll start at verse 18. If you have a complete Jewish Bible, is page 14:10. Romans chapter 8, beginning with verse 18. I don't think the sufferings we're going through now are even worth comparing with the glory that will be revealed to us in the future. The creation waits eagerly for the sons of God to be revealed. For the creation was made subject to frustration, not willingly, but because of the one who subjected it. But it was given a reliable hope that it too would be set free from its bondage to decay and would enjoy the freedom accompanying the glory that God's children will have. We know that until now the whole creation has been groaning as with the pains of childbirth. Not only it, but we ourselves who have the first fruits of the spirit. We grown inwardly as we continue waiting eagerly eagerly to be made sons. That is to have our whole bodies redeemed and set free. It was in this hope that we are saved. But if we see what hope what we hope for, it isn't hope. After all, who hopes for what he already sees? But if we continue hoping for something we don't see, then we still wait eagerly for it with perseverance. Similarly, the Spirit helps us in our weakness. For we don't know how to pray the way we should. But the Spirit himself pleads on our behalf with groanings too deep for words. And the one who searches hearts knows exactly what the Spirit is thinking because his pleadings for God's people accord with God's will. Furthermore, we know that God causes everything to work together for the good of those who love God and are called in accordance with his purpose. Because those who form, those whom he knew in advance, he also determined in advance, would be conformed to the pattern of his son, so that he might be the firstborn among many brothers. And those whom he thus determined in advance, he also called. And those whom he called, he also caused to be considered righteous. and those whom he caused to be considered righteous, he also glorified. What then are we to say to these things? Well, if God is for us, who can be against us? He who did not spare even his own son, but gave him up on behalf of us all. Is it possible that having given us his son, he would not give us everything else, too? So who will bring a charge against God's chosen people? Certainly not God. It's the one he is the one who causes them to be considered righteous who punishes them. Certainly not the Messiah Yeshua who died and more than that has been raised is at the right hand of God and is actually pleading on our behalf. Who will separate us from the love of Messiah? trouble, hardship, persecution or hunger, poverty, danger, war. As the Tanakh puts it, for your sake we are being put to death all day long. We are considered sheep to be slaughtered. No, in all these things we are super conquerors through the one who has loved us. For I am convinced that neither death nor life, angels nor other heavenly rulers, neither what exists nor what is coming, neither powers above, powers below, nor any other created thing, will be able to separate us from the love of God which comes to us through the Messiah Yeshua, our Lord.",
+      "images": [],
+      "translatorNotes": [
+        "頁碼原作 14:10。讀經按口述翻譯，grown 按 groan 理解。第 33–34 節依問答語氣重斷句。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-4-1",
+          "type": "paragraph",
+          "text": "今天我們來重讀《羅馬書》第八章的一部分。《羅馬書》第八章，我們從十八節開始。手上有《猶太新舊約全書》（Complete Jewish Bible）的，請翻到第 1410 頁。《羅馬書》第八章，從十八節開始。"
+        },
+        {
+          "id": "r19-4-2",
+          "type": "quote",
+          "text": "我想，我們現在所受的苦，跟將來要向我們顯明的榮耀相比，連提都不值得。受造界正熱切等候神的眾子顯露出來。受造界被置於挫敗之下，並非出於自願，是由於那使它落在這種境況下的那一位。然而，它也得到了一個可靠的盼望，就是它也要從朽壞的奴役中獲得釋放，享受神的兒女得榮耀時所享有的自由。"
+        },
+        {
+          "id": "r19-4-3",
+          "type": "quote",
+          "text": "我們知道，直到如今，整個受造界一直在呻吟，好像經歷分娩的陣痛。不只受造界，就連我們這些有聖靈初熟果子的人，心裡也在呻吟，繼續熱切地、熱切地等候得著兒子的名分，就是我們整個身體都蒙救贖、得釋放。"
+        },
+        {
+          "id": "r19-4-4",
+          "type": "quote",
+          "text": "我們得救時，懷著的就是這盼望。可是，我們若看得見所盼望的，那就算不上盼望了。畢竟，誰會盼望自己已經看見的東西呢？但我們若繼續盼望那看不見的，就仍會堅忍地熱切等候。"
+        },
+        {
+          "id": "r19-4-5",
+          "type": "quote",
+          "text": "同樣，聖靈也在我們軟弱時幫助我們。我們不知道該怎樣禱告才合宜，聖靈卻親自用言語無法表達的深切歎息替我們懇求。那察看人心的，完全知道聖靈的心意，因為祂為神子民的懇求符合神的旨意。"
+        },
+        {
+          "id": "r19-4-6",
+          "type": "quote",
+          "text": "再者，我們知道，神使萬事一同效力，叫那些愛神、照祂旨意蒙召的人得益處。因為那些祂預先認識的人，祂也預先決定，要使他們照著祂兒子的樣式被塑造，好讓祂的兒子在許多弟兄中作長子。祂這樣預先定下的人，祂也召了來。祂所召來的人，祂也使他們被算為義。祂使之被算為義的人，祂也使他們得了榮耀。"
+        },
+        {
+          "id": "r19-4-7",
+          "type": "quote",
+          "text": "那麼，對這些事我們要說甚麼呢？神若站在我們這一邊，誰能敵擋我們？祂連自己的兒子都沒有留下，為我們眾人把祂交了出去。既然連兒子都賜給我們了，難道還會不把其餘的一切也賜給我們嗎？"
+        },
+        {
+          "id": "r19-4-8",
+          "type": "quote",
+          "text": "那麼，誰要控告神所揀選的子民？當然不會是神！使他們被算為義的正是祂。誰要懲罰他們？當然不會是彌賽亞耶舒亞！祂死了，更重要的是，祂已經復活，現今在神的右邊，還親自為我們懇求。"
+        },
+        {
+          "id": "r19-4-9",
+          "type": "quote",
+          "text": "誰能使我們與彌賽亞的愛隔絕？患難、困苦、迫害、飢餓、貧窮、危險、戰爭嗎？正如《塔納赫》（Tanakh）所說：「為了你的緣故，我們終日被置於死地，人把我們看作待宰的羊。」"
+        },
+        {
+          "id": "r19-4-10",
+          "type": "quote",
+          "text": "不！在這一切事上，藉著那位愛我們的主，我們都得勝有餘。因為我深信，無論是死、是生，是天使、是天上其他掌權者，是現在存在的、是將要來的，是上面的權勢、是下面的權勢，還是任何其他受造之物，都不能使我們與神的愛隔絕。這愛是藉著我們的主彌賽亞耶舒亞臨到我們的。"
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "title": "保羅所說的苦是甚麼？",
+      "englishTitle": "What sufferings does Paul mean?",
+      "start": "15:29",
+      "end": "17:48",
+      "timestamp": "15:29–17:48",
+      "en": "Paul speaks of the sufferings that we are enduring. Does he mean to indicate some sort of tribulation, hard times, persecution maybe, perhaps? But the context of the dialogue more seems to be about suffering with the dilemma of having God's spirit within us and yet retaining remnants of our old nature that pull at us and frustrate us as we strive to behave and think as God wants us to but we fail. And he probably also means suffering in the sense of personal identity with our suffering servant Yeshua. And that we are willing to take on the hurt and the pain of others in order to show mercy and to tell them of God's love for them. See, as of the time of Paul's writing this letter to the Romans, which is some years before his journey to Rome when he was a prisoner, there was no organized persecution of Jews going on in the Roman Empire. Yes, in some areas there was bigotry against Jews, as there always has been and always will be against various races and ethnic groups. However, the Roman Empire operated on the premise of religious tolerance and cultural diversity to a point. And in fact, it is recorded that Jews were given special dispensation by the Roman government because some elements of their religion were quite demanded. The evidence is that neither the traditional Jews nor the gentile and Jewish followers of Christ were being systematically persecuted at this time as they soon would be under Nero. So, we probably shouldn't think of Paul's reference to suffering as any kind of dangerous tribulation going on beyond some non-believing Jews giving Paul and other believing Jo Jews a pretty hard time occasionally.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-5-1",
+          "type": "paragraph",
+          "text": "保羅談到我們正在忍受的苦。他指的是某種災難嗎？艱難的日子？也許是迫害？有可能。不過，從這段談話的上下文看，他說的苦似乎更多是處在這個兩難裡的苦。我們裡面有神的靈，卻又殘留著舊本性。那些殘餘的東西拉扯著我們。我們努力按神的心意行事、思想，卻又做不到，真叫人灰心。"
+        },
+        {
+          "id": "r19-5-2",
+          "type": "paragraph",
+          "text": "他大概也指另一種苦，就是我們親自認同那位為我們受苦的僕人耶舒亞，甘願把別人的傷痛擔在自己身上，為要向他們施憐憫，告訴他們神多麼愛他們。"
+        },
+        {
+          "id": "r19-5-3",
+          "type": "paragraph",
+          "text": "要知道，保羅寫這封信給羅馬（Rome）的信徒時，離他以囚犯身分前往羅馬還有好幾年。那時羅馬帝國（Roman Empire）境內並沒有針對猶太人、有組織的迫害。沒錯，有些地方對猶太人存有偏見，就像對各種種族和族群的偏見，向來都有，將來也總會有。然而，羅馬帝國運作的前提，是在一定限度內包容不同宗教和多元文化。事實上，有記載說，因為猶太教有些規定要求很嚴，羅馬政府還給了猶太人特別豁免。"
+        },
+        {
+          "id": "r19-5-4",
+          "type": "paragraph",
+          "text": "證據顯示，當時無論是傳統猶太人，還是跟隨基督的外邦人和猶太人，都還沒有遭到後來不久尼祿（Nero）治下那種有系統的迫害。所以，除了一些不信的猶太人偶爾讓保羅和其他信主的猶太人吃足苦頭以外，我們大概不該把保羅說的受苦，想成當時正在發生甚麼危及性命的災難。"
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "title": "迫在眉睫的末期與將來的榮耀",
+      "englishTitle": "An imminent end and future glory",
+      "start": "17:48",
+      "end": "21:25",
+      "timestamp": "17:48–21:25",
+      "en": "Now, there's a couple of things we must always keep in mind as we read any letter from Paul. First of all, while Paul believed in an end times that involved the return of Christ, he did not see it as something in the far future. Rather, he thought it was imminent, virtually something that could and likely would happen within his lifetime. This is why he had such a great urgency to evangelize. It's why in Romans chapter nine, we'll see him express a willingness to forsake even his own salvation in exchange for bringing Israel in general to salvation. Now, this of course is an expression of his passion, not something that was possible in reality. Now, the second thing is that Paul's understanding of what glory means. Glory as it pertains to the future of believers in the world to come is grounded upon the notion of endurance of sufferings and persecutions as proof of faithfulness to Yeshua. This notion is very much the same perspective that the essence held the writers of the Dead Sea Scrolls and it is expressed in terms they used to refer to themselves. They called themselves the Essence did terms like poor in spirit, poppers of grace, desperate of justification among many others. These were common terms found in the Dead Sea Scrolls to express the essence determination that suffering was the lot of those who sought righteousness as they waited for their deliverance from the sons of darkness. With the translation and the release of the Dead Sea Scrolls, it is clearer than ever that there was great agreement and interaction between the Essence and Yeshua. And no doubt Paul was keenly aware of their views, some of which integrated quite well with the beliefs of the Pharisees, which he was one. Now what interests me most about this verse is this statement that will event that we will eventually be heirs to a glory that will be revealed in the future. That is the reward for our perseverance of our current state of spiritual conundrum that comes because of our firm trust in Yeshua will be revealed at a later time in the future in the world to come. Haba. And the reality is that to this day, we really don't know what our heavenly future looks like. Although there's no end of speculation from the pulpit and from books, we simply must we must have faith that the general characterization of our future with Christ will be as wonderful as promised, greater than anything that's even possible on this earth as it stands today.",
+      "images": [],
+      "translatorNotes": [
+        "essence、poppers 依語境讀為 Essenes、paupers。Haba 指來世（עוֹלָם הַבָּא，olam ha-ba）。歷史判斷照錄講道。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-6-1",
+          "type": "paragraph",
+          "text": "讀保羅任何一封信時，有兩件事我們都得牢記。"
+        },
+        {
+          "id": "r19-6-2",
+          "type": "paragraph",
+          "text": "第一，保羅相信末期會有基督再來這件事，他可沒把它看成遙遠將來的事。他認為這事迫在眉睫，簡直可以說，在他有生之年就可能發生，而且很可能真的會發生。這就是他傳福音那麼迫切的原因。也是為甚麼到了《羅馬書》第九章，我們會看見他表示，為了換取以色列全體得救，他甚至甘願放棄自己的救恩。當然，這是他滿腔熱情的流露，實際上不可能這樣交換。"
+        },
+        {
+          "id": "r19-6-3",
+          "type": "paragraph",
+          "text": "第二，是保羅怎樣理解「榮耀」（glory）。說到信徒在來世的前途，他對榮耀的理解有一個根基，就是忍受苦難和迫害，藉此證明自己忠於耶舒亞。"
+        },
+        {
+          "id": "r19-6-4",
+          "type": "paragraph",
+          "text": "這個觀念跟愛色尼派（Essenes），也就是《死海古卷》（Dead Sea Scrolls）的作者所持的看法非常相近。從他們用來稱呼自己的字眼就看得出來。愛色尼派怎麼自稱呢？「靈裡貧窮的人」、「靠恩典過活的窮人」、「迫切渴求稱義的人」，還有許多別的稱呼。這些都是《死海古卷》裡常見的用語，表達了愛色尼派的一種確信。追求公義的人在等候蒙拯救、脫離黑暗之子時，受苦就是他們的分。"
+        },
+        {
+          "id": "r19-6-5",
+          "type": "paragraph",
+          "text": "隨著《死海古卷》翻譯出來並且公開，我們比以往任何時候都看得更清楚，愛色尼派和耶舒亞之間有許多共識，也有許多交流。毫無疑問，保羅十分熟悉他們的見解，其中有些跟法利賽人的信念非常合得來，而保羅自己就是法利賽人。"
+        },
+        {
+          "id": "r19-6-6",
+          "type": "paragraph",
+          "text": "這一節最使我感興趣的，是它說我們終究要承受一份將來才會顯明的榮耀。也就是說，我們因堅定信靠耶舒亞而陷入眼前這種屬靈的兩難，仍然堅忍到底，所得的賞賜要等到日後，在來世（Haba）才會顯明。"
+        },
+        {
+          "id": "r19-6-7",
+          "type": "paragraph",
+          "text": "說實在的，直到今天，我們並不知道自己在天上的將來是甚麼樣子。講臺上也好，書裡也好，猜測多得沒完沒了。我們就是得有信心，相信神為我們描繪的那幅與基督同在的前景，真會像祂應許的那樣美好，遠超過今天地上所能有的任何事物。"
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "title": "受造界在等候誰？",
+      "englishTitle": "Creation waits for the sons of God",
+      "start": "21:25",
+      "end": "25:05",
+      "timestamp": "21:25–25:05",
+      "en": "Now verse 19 is a bit difficult to deal with because Paul speaks of the creation. He he he speaks of it as kind of a living entity of some sort. I think what is really happening is that he is speaking of the creation in grammar terms that we call personification. That is things that are not human are spoken of as though they had human characteristics. That's personification. So when Paul speaks of the creation, it's my opinion that he's referring to everything in existence that is not human. Plants, animals, rocks, the oceans, the stars in the sky, so on. And that [clears throat] all of these things that God created are frustrated. Why? Humans have ruined everything. Humans have ruined everything. And they know, the creation knows a restoration is is coming. and they're growing weary of waiting for it. Again, these terms like frustrated and waiting are not meant to be taken literally. These are words of emotion applied to nonhuman things. Personification. The creation also seems to know that God's work towards the redemption of his creation is predicated upon the revelation of the sons of God. Who are the sons of God? We are believers. The appearance of believers in the Messiah Yeshua is the signal to the creation that restoration has begun. So folks, even though you may have never thought of yourselves in this way, you yourselves as believers are a sign that God is in active process of restoring his creation to its original perfection and even greater. Now why is the creation in such an anxious state? Because as Paul says in verse 21, it's decaying. It's decaying. Its condition worsens. It decays more hour by hour. This decaying was not supposed to have happened to the creation. It's a result of Adam's arrogance and sin. And further says Paul, the same freedom from death that God's children, another synonym for sons of God or for believers, have now attained, this is also going to happen for the creation in general at the appropriate time. In other words, when the creation is redeemed, it will stop decaying. it'll be saved from death.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-7-1",
+          "type": "paragraph",
+          "text": "第十九節有點難處理。保羅談到受造界（creation），說得好像它是某種有生命的個體。我想，其實他談論受造界時，用的是我們在語文上稱為「擬人法」（personification）的手法。也就是說，把人以外的事物說得好像具備人的特徵。這就是擬人法。"
+        },
+        {
+          "id": "r19-7-2",
+          "type": "paragraph",
+          "text": "所以在我看來，保羅說「受造界」時，指的是人以外一切存在的事物。植物、動物、岩石、海洋、天上的星星，等等。而〔清喉嚨〕神所造的這一切都感到挫折。為甚麼？人把一切都弄糟了。人把一切都弄糟了！它們知道，受造界知道，復原的日子要來了，可是等得越來越累了。再說一次，「感到挫折」、「等候」這些字眼不能照字面解。這是把表達人類情感的字眼用在非人的事物上。擬人法。"
+        },
+        {
+          "id": "r19-7-3",
+          "type": "paragraph",
+          "text": "受造界似乎還知道，神要救贖祂所造的一切，這工作有個先決條件，就是神的眾子要顯露出來。誰是神的眾子？就是我們這些信徒。信靠彌賽亞耶舒亞的人一出現，對受造界就是一個信號，復原已經開始了。"
+        },
+        {
+          "id": "r19-7-4",
+          "type": "paragraph",
+          "text": "所以，各位，儘管你也許從來沒這樣看過自己，你們這些信徒本身就是一個記號，表明神正積極地使祂所造的一切恢復到起初完美的狀態，甚至比起初更美好。"
+        },
+        {
+          "id": "r19-7-5",
+          "type": "paragraph",
+          "text": "受造界為甚麼這麼焦急呢？因為正如保羅在二十一節說的，它正在朽壞。它正在朽壞！狀況越來越糟，每過一個鐘頭就多朽壞一點。受造界本來不該經歷這種朽壞。這是亞當的狂妄和罪造成的。"
+        },
+        {
+          "id": "r19-7-6",
+          "type": "paragraph",
+          "text": "保羅還說，神的兒女已經得到的那份脫離死亡的自由，到了適當的時候，整個受造界也會得到。「神的兒女」是「神的眾子」或「信徒」的另一個同義稱呼。換句話說，受造界蒙救贖時，就不再朽壞了。它要蒙拯救，脫離死亡。"
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "title": "分娩的陣痛",
+      "englishTitle": "Birth pains",
+      "start": "25:05",
+      "end": "25:49",
+      "timestamp": "25:05–25:49",
+      "en": "Now suffering birth pains is mentioned as describing the condition of the creation. Now the illustration of birth pains was a common one in Judaism. It was generally used to describe the sufferings of the creation as it awaited the beginning of the messianic age, the rule of Messiah and what was loosely called the entrance into into the world to come. So Paul is not inventing anything new here. The term birth painans he uses was not only common, it was meant in Judaism precisely in the same context he means it in this passage. It was an end times expression.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-8-1",
+          "type": "paragraph",
+          "text": "這裡提到分娩的陣痛，用來形容受造界的處境。在猶太教裡，分娩的陣痛是個常見的比喻。通常用來形容受造界在等候彌賽亞時代開始、彌賽亞掌權，以及籠統所謂「進入來世」時所受的苦。"
+        },
+        {
+          "id": "r19-8-2",
+          "type": "paragraph",
+          "text": "所以，保羅在這裡沒有發明甚麼新東西。他用的「產痛」（birth pains）這個說法很常見，而且在猶太教裡，這個說法所用的語境，恰恰就是保羅在這段話裡所指的語境。這是一個談論末期的用語。"
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "title": "有初熟的果子，等候身體得贖",
+      "englishTitle": "Firstfruits and bodily redemption",
+      "start": "25:49",
+      "end": "29:18",
+      "timestamp": "25:49–29:18",
+      "en": "Verse 23 then says a mouthful. First, it is said that we have the first fruits of the spirit. Now, a Jewish believer would have well understood that reference. Likely few Gentile believers would have. First, let me comment that the words are not that we are the first fruits of the spirit, but rather we have the first fruits of the spirit. Let's consider this statement from the Jewish cultural perspective. Even the diaspora Jews were well aware of Bikim, the festival of first fruits, also known as Shabowote, which although known as the feast of weeks was actually a second first fruits festival. Bikarim concerned the barley harvest. Shaveot the wheat harvest that came some weeks later. And in both cases, the first fruits is the sign that the harvest is ripening and soon it will be time for the reaping. And as used here, first fruits is a metaphor. That is simply another way of saying that believers having the first fruits of the spirit are the sign or the pledge that harvesting time is at hand. In Judaism, first fruits and harvesting are symbolic of redemption. But in verse 23, Paul also expands on his assertion of believers as being sons of God. He says that since we are the first fruits of the spirit, we grown inwardly as we're waiting to be made sons of God. And then he defines the phrase being made sons of God as having our entire bodies redeemed and set free. This goes back to what we discussed earlier. Becoming a son of God is more of a process than an event. In fact, redemption is a process. Little about it is an all at once event. It is similar to the concept of the kingdom of God. Yeshua said that with the coming of John the Baptist, the kingdom of God has arrived on earth. It is here now. And yet it in no way is fully manifested. It's in its infancy. The kingdom of God then and even today is but a fraction of what it will eventually become. So even though we can be called sons of God today as believers, we have a long way to go before all the privileges and honors and manifestations of what it means to be sons of God are fully realized. We are currently experiencing but the tip of the tip of the iceberg.",
+      "images": [],
+      "translatorNotes": [
+        "Bikim／Bikarim 和 Shabowote／Shaveot 按語境作 בִּכּוּרִים（Bikkurim）、שָׁבוּעוֹת（Shavuot）。原稿先說 also known as，隨後區分兩次收成。前文強調 have，後文改說 are，兩處照譯。初熟果子為 ἀπαρχή（aparchē），兒子的名分為 υἱοθεσία（huiothesia）。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-9-1",
+          "type": "paragraph",
+          "text": "第二十三節這一句話，裡頭的意思可多了。首先，經文說我們有聖靈初熟的果子（first fruits of the Spirit）。猶太信徒一聽就明白這指的是甚麼。外邦信徒恐怕很少有人明白。先讓我指出，這裡的措辭是我們「有」聖靈初熟的果子，並沒有說我們「是」聖靈初熟的果子。"
+        },
+        {
+          "id": "r19-9-2",
+          "type": "paragraph",
+          "text": "讓我們從猶太文化的角度想想這句話。連散居各地的猶太人都很熟悉初熟節（Bikkurim），又稱七七節（Shavuot）。後者雖然叫作「七七節」（Feast of Weeks），實際上是第二個初熟節。初熟節關乎大麥的收成，七七節關乎幾個星期後小麥的收成。兩次都是一樣，初熟的果子是個記號，表明莊稼正在成熟，很快就要收割了。"
+        },
+        {
+          "id": "r19-9-3",
+          "type": "paragraph",
+          "text": "這裡的「初熟果子」是個比喻。換個說法，有聖靈初熟果子的信徒，就是收割的時候近了的記號，或說保證。在猶太教裡，初熟果子和收割都象徵救贖。"
+        },
+        {
+          "id": "r19-9-4",
+          "type": "paragraph",
+          "text": "不過，第二十三節裡，保羅也進一步說明他先前所說信徒是神兒子的意思。他說，既然我們是聖靈初熟的果子，我們就在心裡呻吟，等候成為神的兒子。接著，他給「成為神的兒子」這句話下了定義，就是我們整個身體蒙救贖、得釋放。"
+        },
+        {
+          "id": "r19-9-5",
+          "type": "paragraph",
+          "text": "這就回到我們先前談過的事。成為神的兒子，與其說是一次發生的事，更像是一個過程。其實救贖也是一個過程，其中很少有哪一部分是一下子全完成的。這和神國的概念相似。耶舒亞說，隨著施洗約翰來到，神的國已經臨到地上。現在就在這裡。可是離完全顯明還遠得很，還在嬰兒期。無論當時，甚至今天，神的國都只顯出了它最終面貌的一小部分。"
+        },
+        {
+          "id": "r19-9-6",
+          "type": "paragraph",
+          "text": "所以，儘管今天我們作信徒的已經可以稱為神的兒子，離作神兒子所包含的一切特權、尊榮和各方面的彰顯都完全實現，還有很長的路要走。我們現在經歷的，只是冰山一角的那麼一點尖端。"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "title": "盼望成真的那一天",
+      "englishTitle": "When hope becomes reality",
+      "start": "29:18",
+      "end": "30:19",
+      "timestamp": "29:18–30:19",
+      "en": "Now in verse 24, Paul explains [clears throat] that is the it is the hope for this full completeness of becoming sons of God that we wait for such great expectation. And it is our salvation that's what gives us reason for this hope. But he ends this verse by having us remember that as of now, our hope remains fully faith-based. Yet, from a philosophical viewpoint, we can't call what we call hope once it comes to its fullest realization. Then it's not hope anymore. So, we ought to rejoice in our hope just as we will rejoice when it's no longer hope, but it's reality.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-10-1",
+          "type": "paragraph",
+          "text": "到了第二十四節，保羅解釋〔清喉嚨〕，我們這麼熱切等候的，就是盼望作神兒子的身分能夠完完全全實現。使我們有理由懷著這盼望的，就是我們所得的救恩。"
+        },
+        {
+          "id": "r19-10-2",
+          "type": "paragraph",
+          "text": "但這一節結尾，他提醒我們，眼下我們的盼望仍然完全以信心為基礎。從哲學的角度看，今天我們稱為盼望的東西，一旦完全實現，就不能再叫盼望了。到那時就不再是盼望了。所以，我們現在應當因盼望而歡喜，正如將來當盼望成了現實，我們也會歡喜一樣。"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "信主以後，難處就結束了嗎？",
+      "englishTitle": "Does faith end our troubles?",
+      "start": "30:19",
+      "end": "31:54",
+      "timestamp": "30:19–31:54",
+      "en": "Now, it's always been interesting to me that some elements of Christianity want to paint a a a rosy picture of what life becomes when we finally believe. The idea more or less being that once we come to faith, our troubles are over. And if we do have trouble, it's because we just don't have enough faith. In other words, struggles and failures and woes in our life indicate a believer of little faith. None of this matches what scripture tells us. And the brutally frank Paul is regularly warning believers and seekers, by the way, that coming to faith in Christ brings with it obligations, duties, suffering, not utopia. Thus, our waiting for our hope to be fully realized is going to need a lot of perseverance. And because we are still not perfected and especially our fleshly bodies are not perfected, we are full of weaknesses. And that makes persevering all the harder. But Paul says the Holy Spirit of God is fully aware of this and he's here to help.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-11-1",
+          "type": "paragraph",
+          "text": "有件事一直讓我覺得很有意思。基督教裡有些人想把我們終於信主以後的生活描繪得一片美好。大致的意思是，我們一信主，麻煩就都結束了。萬一還有麻煩，就是我們信心不夠。換句話說，生活中的掙扎、失敗、愁苦，都說明這個信徒是個小信的人。"
+        },
+        {
+          "id": "r19-11-2",
+          "type": "paragraph",
+          "text": "這些話沒有一句符合聖經所告訴我們的。保羅說話直率得近乎刺耳，他經常警告信徒，順便說一句，也警告尋求的人，信靠基督帶來的是義務、責任、苦難，可沒有甚麼人間樂園。所以，要等到我們的盼望完全實現，得有很大的毅力。"
+        },
+        {
+          "id": "r19-11-3",
+          "type": "paragraph",
+          "text": "我們還沒有達到完全，尤其是肉身還沒有達到完全，所以我們滿了軟弱。這使得堅持下去更難了。可是保羅說，神的聖靈完全知道這一點，祂就在這裡幫助我們。"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "title": "神應許了甚麼？聖靈怎樣幫助我們？",
+      "englishTitle": "God’s promises and the Spirit’s help",
+      "start": "31:54",
+      "end": "34:43",
+      "timestamp": "31:54–34:43",
+      "en": "Now, I bring this up because it is among my pet peeves that some Christian leaders think that God and the Christian life must presented be presented to their congregations as super appealing as a sort of divine welfare system. It just fixes all of our problems for us, fulfills all of our dreams. My peeve is is that not only is that not true, but especially when immature new believers buy into this lie and the harshness of life comes along to dash this false hope, they fall away from the faith, blaming God or maybe even renouncing Christ altogether. So, let me be clear. Any hope we have is not in our daily happiness. It's not in getting that job we want, the perfect spouse we seek. Not even in finally getting that 70in 4K flat screen smart TV with a Never mind. Okay, that's a lot. Our true hope is more future than present. Our salvation has secured our eternal future, not our temporal present. Oh, without doubt. I mean there is no doubt life is so very much better in the present with God than without him. We can go to him in prayer. He will offer us comfort. He will give us peace in impossible circumstances. He is a God who will heal us, protect us in many instances, give us guidance and wisdom when we choose to listen to him. That's always a problem, isn't it? In fact, Paul says that often we don't know how to pray. So, God will even help us with that. The Holy Spirit living in us knows our needs. He knows our sufferings. He knows our longings. He will pray for us in the proper worship and prayer the way the way it ought to be way all of our prayers ought to be in God's will.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-12-1",
+          "type": "paragraph",
+          "text": "我提起這件事，是因為有件事我特別受不了。有些基督教領袖認為，向會眾介紹神和基督徒生活，一定得說得格外誘人，彷彿有一套神提供的福利制度，替我們解決一切難題，實現所有夢想。"
+        },
+        {
+          "id": "r19-12-2",
+          "type": "paragraph",
+          "text": "叫我受不了的是，這話本身就不真實，更糟的是，尤其那些還不成熟、剛信主的人，一旦信了這個謊言，等到生活的殘酷粉碎了這個虛假的盼望，他們就離棄信仰，埋怨神，甚至可能乾脆否認基督。"
+        },
+        {
+          "id": "r19-12-3",
+          "type": "paragraph",
+          "text": "所以，讓我說清楚。我們的盼望並不寄託在天天過得開心，也不寄託在得到那份想要的工作、找到那位苦苦尋覓的完美配偶，甚至也不在終於買到那臺七十吋的 4K 平面智慧電視，還配有……算了，不說了。好吧，那可真不少。"
+        },
+        {
+          "id": "r19-12-4",
+          "type": "paragraph",
+          "text": "我們真正的盼望，更多在將來，眼前倒是其次。救恩所保障的是我們永恆的將來，並沒有保障我們短暫的現在。噢，毫無疑問，我是說，一點疑問也沒有，今天有神的日子，確實比沒有祂好得太多了。"
+        },
+        {
+          "id": "r19-12-5",
+          "type": "paragraph",
+          "text": "我們可以到祂面前禱告。祂會安慰我們，在看來毫無辦法的處境中賜我們平安。祂是會醫治我們的神，許多時候也會保護我們。我們肯聽祂的時候，祂會給我們指引和智慧。肯不肯聽，這老是個問題，對吧？"
+        },
+        {
+          "id": "r19-12-6",
+          "type": "paragraph",
+          "text": "其實，保羅說，我們常常連怎樣禱告都不知道。所以，連這件事神也會幫我們。住在我們裡面的聖靈知道我們的需要，知道我們的苦楚，知道我們的渴望。祂會替我們禱告，以合宜的方式敬拜、禱告，照著應有的方式，也就是我們一切禱告都該有的方式，合乎神的旨意。"
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "title": "蒙救贖的人活在尚未蒙救贖的宇宙裡",
+      "englishTitle": "Redeemed people in an unredeemed universe",
+      "start": "34:43",
+      "end": "36:40",
+      "timestamp": "34:43–36:40",
+      "en": "And as you think about what I've just said, what God has promised and what your current st current circumstances are, I ask you to face a stark reality. We are redeemed but we live in an unredeemed universe. And there are times when we can feel overwhelmed by not just what comes our way personally but what we see happening all around us. We can become full of fears and forboding. We get depressed. We get anxious. Our faith doesn't insulate us from the growing darkness of this world. In fact, I think it makes us all the more aware of it. The wickedness and the deprivation so prevalent all around us which used to just kind of go unnoticed by us suddenly comes alive in vivid color. All too apparent when we believe. It also becomes apparent there's very little we can actually do about most of it. Yeshua's advice is don't worry and don't fret. Turn to God in prayer. So I submit to you that part of the god orained process of our becoming perfected in him is when we have our eyes open to how God actually sees this fallen world. How it pains us because it pains him. And so we learn how to be more dependent upon God. And that means to pray effectively and earnestly.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-13-1",
+          "type": "paragraph",
+          "text": "請你一面思想我剛才說的話、神所應許的事，以及你目前的處境，一面正視一個嚴峻的現實。我們已蒙救贖，卻生活在一個尚未蒙救贖的宇宙裡。"
+        },
+        {
+          "id": "r19-13-2",
+          "type": "paragraph",
+          "text": "有時候，壓得我們喘不過氣來的，除了自己碰上的事，還有我們眼見四周發生的事。我們會滿心恐懼，有不祥的預感。我們會消沉，會焦慮。我們的信心並不能把我們和這世界日益加深的黑暗隔開。其實我想，信心反倒使我們更敏銳地察覺這黑暗。"
+        },
+        {
+          "id": "r19-13-3",
+          "type": "paragraph",
+          "text": "四周那麼普遍的邪惡和匱乏，從前我們幾乎都沒留意。一信主，這一切忽然像彩色畫面一樣鮮明地活現在眼前，清楚得叫人無法忽視。同時我們也看清楚，其中大部分的事，我們實在沒甚麼辦法。耶舒亞給的勸告是，別憂慮，別煩惱，轉向神禱告。"
+        },
+        {
+          "id": "r19-13-4",
+          "type": "paragraph",
+          "text": "所以我想請各位考慮，神定意讓我們在祂裡面漸漸達到完全，這過程有一部分，就是我們的眼睛被打開，看見神究竟怎樣看這個墮落的世界。那多叫我們心痛啊，因為這一切叫祂心痛。於是我們學會更加倚靠神。那就意味著要有功效地、懇切地禱告。"
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "title": "「我們知道」與以色列的蒙揀選",
+      "englishTitle": "“We know” and the election of Israel",
+      "start": "36:40",
+      "end": "39:24",
+      "timestamp": "36:40–39:24",
+      "en": "Well, the concept that begins in verse 27 flows right on into verse 28. It's it's the concept of intercession. That is the Holy Spirit intercedes. He plays an active role as he sees fit in the lives of believers, even going so far as to help us to pray. Paul begins verse 28 with the words, \"We know.\" It is meant in the sense of taking something for granted as common knowledge. Without doubt, he's expressing some kind of a traditional declaration that was well known among Jews. In fact, whereas Christianity has adopted this verse as among the most memorized and quoted, noting correctly that this is the beginning of Paul speaking of the concept of election. The reality is Paul is speaking more about the election of Israel as God's chosen people than about the election of Gentiles to form a new group of people called Christians. And it's not that it can't apply to Christians, but we must realize that God's election of Israel and his ongoing faithfulness to Israel has been an underlying theme of this letter to the Romans up to this point. Now, when Paul says that God causes everything to work together for the good of those who love God, he means good in the sense of favor. And when he speaks of those who love God, while it can certainly apply to believers, it more aptly applies in this particular context to Israel. Again, throughout Romans, an underlying message has been that God created a set aart people called by his name. And then God gave these set aart people his covenants and since doing so, he has not rejected them. He has not replaced them with somebody else. God has remained faithful to his chosen people despite their unfaithfulness to him. Paul continues that the Lord has an irresistible, unstoppable purpose for his people. And while this is referring to Israel in the main, it's certainly on another level, can include gentile believers in Yeshua.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-14-1",
+          "type": "paragraph",
+          "text": "第二十七節開始的觀念，一直延續到第二十八節，就是代求（intercession）。聖靈為人代求。祂照自己看為合宜的方式，主動參與信徒的生活，甚至幫助我們禱告。"
+        },
+        {
+          "id": "r19-14-2",
+          "type": "paragraph",
+          "text": "保羅用「我們知道」這幾個字開始第二十八節。意思是大家都知道，理所當然，不必多說。毫無疑問，他是在說一句猶太人耳熟能詳的傳統宣告。"
+        },
+        {
+          "id": "r19-14-3",
+          "type": "paragraph",
+          "text": "事實上，基督教把這一節列為最常背誦、最常引用的經文之一，也正確地指出，保羅從這裡開始談揀選（election）的觀念。實際上，保羅在這裡更多談的是神揀選以色列作祂的選民，至於揀選外邦人組成一個叫作「基督徒」的新群體，倒是其次。"
+        },
+        {
+          "id": "r19-14-4",
+          "type": "paragraph",
+          "text": "這話當然也可以用在基督徒身上。可是我們必須明白，這封寫給羅馬人的信，到目前為止一直有個貫穿其間的主題，就是神揀選以色列，並且始終信實地對待以色列。"
+        },
+        {
+          "id": "r19-14-5",
+          "type": "paragraph",
+          "text": "保羅說神使萬事一同效力，叫愛神的人得益處，這裡所謂的「益處」（good），有蒙恩寵（favor）的意思。他說「愛神的人」，當然可以指信徒，不過在這段特定的上下文裡，用在以色列身上更為貼切。"
+        },
+        {
+          "id": "r19-14-6",
+          "type": "paragraph",
+          "text": "再說一遍，《羅馬書》一直有個貫穿全書的信息。神造就了一群分別出來、歸在祂名下的子民。接著，神把祂所立的諸約賜給這群分別出來的子民。從那時起，祂沒有棄絕他們，也沒有拿別人來取代他們。儘管祂的選民對祂不忠，神對他們仍然信實。"
+        },
+        {
+          "id": "r19-14-7",
+          "type": "paragraph",
+          "text": "保羅接著說，主對祂的子民有一個誰也抗拒不了、誰也攔阻不了的旨意。這主要指以色列，不過在另一個層面上，當然也可以包括信靠耶舒亞的外邦人。"
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "title": "預先知道與預先決定",
+      "englishTitle": "Foreknowledge and predestination",
+      "start": "39:24",
+      "end": "41:03",
+      "timestamp": "39:24–41:03",
+      "en": "The next several words about knowing these people in advance and determining in advance who they would be, who would be conformed to Yeshua, bring us into this controversial topic of predestination. This is where every pastor needs a bulletproof vest. The idea that Calvin holds about predestination is that before any of us were born, God not only forneew but chose, actively chose who would trust his son for salvation. And those whom God decided would become sons of he decided that God decided we become sons of God. He called to be righteous at just the right time. We didn't choose salvation. The salvation chose us. Free will in this sense in Calvin's sense is very limited. Now, I don't want to get off track on the issue of predestination because like with the doctrine of the trinity, there's not just one doctrine of predestination. There are a few differences among them. Just for now know that it is this passage that influenced Calvin's doctrine of predestination the most.",
+      "images": [],
+      "translatorNotes": [
+        "預先知道、預先決定分別對應 προγινώσκω（proginōskō）、προορίζω（proorizō）。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-15-1",
+          "type": "paragraph",
+          "text": "接下來這幾句，談到預先認識這些人，預先決定他們會是誰，誰會被塑造成耶舒亞的樣式，就把我們帶進「預定」（predestination）這個充滿爭議的話題。講到這裡，每個牧師都得穿上防彈背心了。"
+        },
+        {
+          "id": "r19-15-2",
+          "type": "paragraph",
+          "text": "加爾文（Calvin）對預定的看法是，在我們任何一個人出生以前，神就已經預知誰會信靠祂兒子而得救，而且還作了選擇，主動選擇了這些人。至於那些神決定要成為兒子的人，我是說，神決定要成為神兒子的那些人，祂在恰到好處的時候呼召他們成為義人。救恩不是我們選的，是救恩選了我們。從這個意義上，照加爾文的理解，自由意志（free will）非常有限。"
+        },
+        {
+          "id": "r19-15-3",
+          "type": "paragraph",
+          "text": "我不想為了預定這個問題扯得太遠，因為跟三位一體的教義一樣，預定論也有好幾種，彼此有些差異。眼下只要知道，對加爾文的預定論影響最大的，就是這段經文。"
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "title": "回到第七章開頭，保羅在對誰說話？",
+      "englishTitle": "Back to Romans 7:1 — whom is Paul addressing?",
+      "start": "41:03",
+      "end": "45:32",
+      "timestamp": "41:03–45:32",
+      "en": "Now, I want to pause and reorient ourselves. >> [clears throat] >> It is close to universally agreed among Bible scholars. The Romans chapters 7 and 8 are fully linked. And I completely agree with them. It is obvious. They are very nearly a single unit. And if we want the best sense of it, we need need to mentally erase the the chapter and verse markers and read seven and eight as the whole it was originally written as and intended. Chopping it up with chapter and verse markers that never existed till about a thousand years after the New Testament was written obscures its its unity. So, let's remember back now to the opening words that started this long unified section that we're still in. This long unified section spoken by Paul begins with verse one of chapter 7. There it said, \"Surely you know, brothers, for I am speaking to those who understand Torah.\" Yours may say the law that the Torah has authority over a person only so long as he lives. Or in the complete James version, know ye not, brethren, for I speak to them that know the law, how that the law hath dominion over a man as long as he liveth. Who does Paul say he's speaking directly to? Who's he say he's speaking to? those who in this context he calls his brothers. How does he define his brothers as those who understand Torah, those who understand the law, right? Not a trick question. Clearly, he says he's speaking to his Jewish brethren. So throughout chapter 7 and 8, he continues to tie what he's saying back to this verse by regularly calling those he is addressing his brethren, my brethren. You following me? He is addressing primarily the Jewish believers because since chapter 1, he has been defending God's election, God's choosing of Israel to be his set aart people. And the gospel itself is proof of this because the gospel is how God is rescuing his people from the hole of sin and death they have dug for themselves. The inclusion of Gentiles as additional recipients of the gospel, especially by Paul, has caused some Jews to ask why God is bringing Gentiles into the fold. And in turn, some Gentiles have wondered if God accepting them means maybe he's turning his back on his ancient people and choosing a new people. That's the question. It was complicated. It was confusing. So Paul has been walking a delicate line. But my point is this. The election of God's people, those from Abraham, Isaac, and Jacob, and defending their continuing election has been an important theme of Romans, one that gentile Christian Bible students and teachers just seem to overlook. And it is in that continuing context of Paul primarily addressing Jews that we should read chapter 8. and especially so these difficult words beginning at verse 28.",
+      "images": [],
+      "translatorNotes": [
+        "complete James version 依引文推定為 King James Version。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-16-1",
+          "type": "paragraph",
+          "text": "現在我想停一停，重新認清我們讀到哪裡了。〔清喉嚨〕聖經學者幾乎一致同意，《羅馬書》第七章和第八章是完全連在一起的。我完全同意。這很明顯。這兩章幾乎就是一個整體。"
+        },
+        {
+          "id": "r19-16-2",
+          "type": "paragraph",
+          "text": "想要讀得最透徹，就得在腦子裡把章節標記擦掉，把第七章和第八章當成一個整體來讀。當初就是這樣寫的，原意也是如此。那些章節標記，直到《新約》寫成大約一千年後才出現。用它們把經文切成一小塊一小塊，反倒叫人看不清其中的連貫性。"
+        },
+        {
+          "id": "r19-16-3",
+          "type": "paragraph",
+          "text": "現在讓我們回想一下，我們還在讀的這一大段連貫的話，開頭是怎麼說的。保羅這一長段話從第七章第一節開始。那裡說："
+        },
+        {
+          "id": "r19-16-4",
+          "type": "quote",
+          "text": "弟兄們，你們一定知道，因為我這話是對明白妥拉（Torah）的人說的……"
+        },
+        {
+          "id": "r19-16-5",
+          "type": "paragraph",
+          "text": "你手上的譯本可能寫的是「律法」（the law）。"
+        },
+        {
+          "id": "r19-16-6",
+          "type": "quote",
+          "text": "……妥拉對一個人的管轄權，只在他活著的時候才有效。"
+        },
+        {
+          "id": "r19-16-7",
+          "type": "paragraph",
+          "text": "或者，照英王欽定本的說法："
+        },
+        {
+          "id": "r19-16-8",
+          "type": "quote",
+          "text": "弟兄們，你們豈不知律法管轄人，只在人活著的時候嗎？因為我這話是對懂得律法的人說的。"
+        },
+        {
+          "id": "r19-16-9",
+          "type": "paragraph",
+          "text": "保羅說他直接在對誰說話？他說他在對誰說話？對那些在這段話裡他稱為「弟兄」的人。他怎樣界定他的弟兄？就是明白妥拉的人，懂得律法的人，對吧？這可不是甚麼陷阱題。他明明說，他在對自己的猶太弟兄說話。"
+        },
+        {
+          "id": "r19-16-10",
+          "type": "paragraph",
+          "text": "所以，從第七章到第八章，他一再稱呼聽他說話的人為「弟兄們」、「我的弟兄們」，不斷把他正在說的話連回這一節。跟得上我的思路嗎？他主要在對猶太信徒說話，因為從第一章開始，他一直在為神的揀選辯護，就是神揀選以色列作祂分別出來的子民。"
+        },
+        {
+          "id": "r19-16-11",
+          "type": "paragraph",
+          "text": "福音本身就是證據。因為神正是藉著福音，把祂的子民從他們自己挖下的罪與死的深坑裡救出來。如今外邦人也被納入，成了領受福音的人，尤其是經由保羅。有些猶太人因此就問，神為甚麼要把外邦人帶進羊圈？反過來，有些外邦人也在想，神接納了他們，是不是意味著祂也許要背棄祂古時的子民，另選一群新子民？"
+        },
+        {
+          "id": "r19-16-12",
+          "type": "paragraph",
+          "text": "這就是問題所在。事情很複雜，叫人摸不著頭緒。所以保羅一路走來，兩邊都得小心拿捏。可是我要說的重點在這裡。神揀選祂的子民，也就是亞伯拉罕、以撒、雅各的後裔，而保羅為他們一直蒙揀選這件事辯護，這是《羅馬書》的一個重要主題。外邦基督徒當中研讀聖經的人和教導聖經的人，似乎就是忽略了這一點。"
+        },
+        {
+          "id": "r19-16-13",
+          "type": "paragraph",
+          "text": "我們讀第八章，應當一直記著這個上下文，保羅主要在對猶太人說話。尤其讀到從第二十八節開始這些難懂的話，更要記著這一點。"
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "title": "神若幫助「我們」，誰能敵擋？",
+      "englishTitle": "If God is for us, who can be against us?",
+      "start": "45:32",
+      "end": "50:40",
+      "timestamp": "45:32–50:40",
+      "en": "So in verse 31, now after saying all these difficult things, Paul then asks in typical rabbitical fashion, what then are we to say? And this introduces us to this standard format whereby a hawkic ruling that is a Jewish religious ruling is about to be made. And Rabbi Paul's ruling is this. If God is for us, who can be against us? That's his conclusion. That's his ruling. Hear that again. If God is for us, who can be against us? Who's us? Who's he been talking to? Who is it that God's God is for? Where in any of Paul's narrative has there been some overriding concern that people in general are against believers, Jew or Gentile, and so Paul is trying to convince them that God is for them. So don't worry about what people are saying about you. Doesn't exist. In fact, whatever opposition there's been, and although we've not found any in the book of Romans, has been from Jews. not from Gentiles and it has been against Paul specifically as the agitator of trouble. So as to what we just discussed us is Paul and his Jewish brethren as he stated to begin chapter 7 here's what Paul is arguing for. It is self-evident that if God is for his own chosen people, us, Paul says, then God has not and will not reject his people. He's not going to reject those who he's for. That's his point. As simple as it sounds, that's it. In fact, as we're going to see in Romans chapters 9-11, Paul will vigorously defend Israel on God's behalf because of the accusation that since Israel has rejected their Messiah, then God has decided to reject Israel. And by the way, before we get to those chapters, it is not that there is any historical or biblical evidence that some widescale or even meaningful protest from Gentile believers that Jews should not be regarded as judged as as God's people because most of Israel rejected their Messiah has even surfaced yet. Rather, it is that Paul anticipates that due to the controversial nature of gentile inclusion and partaking of Israel's covenants that it is an accusation that's bound to come up. So, he's going to handle it and deflect it right now. And as Paul will argue, Israel's election as God's chosen people, his elect has not been, it will not, it will never be revoked by God. And no power and no principality and no human king have the authority or the ability to do so. But guess what? The bishop of the church of Rome in the 4th century decided he could declare that the church has replaced Israel. And a large portion of Christianity to this day has declared that God has revoked Israel's election and he has replaced it with the gentile church. See, here's the thing. Although Paul is speaking directly at Israel, at the same time, these principles all apply to to believers, redeemed Israel and believers, Jew and Gentile, essentially belong to the same group spiritually speaking. And we've been delivered by the same Messiah. We're all under the same covenants. We're the fulfillment of the same prophecies. And Paul is going to go to some lengths to speak on this complex matter in chapters 9, 10, and 11. It is complex enough that it is difficult for the many denominations of believers to come to an agreement on the subject. I maintain that it is a lack of understanding of first century Judaism and Jewish culture that's the real culprit here. We're going to work to sort that out over the next several weeks.",
+      "images": [],
+      "translatorNotes": [
+        "rabbitical、hawkic 按語境讀為 rabbinical、halakhic。哈拉卡為 הֲלָכָה。第四世紀教會的說法依原講道保留。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-17-1",
+          "type": "paragraph",
+          "text": "到了第三十一節，說完這些難懂的話以後，保羅就以典型的拉比方式發問："
+        },
+        {
+          "id": "r19-17-2",
+          "type": "quote",
+          "text": "那麼，我們要說甚麼呢？"
+        },
+        {
+          "id": "r19-17-3",
+          "type": "paragraph",
+          "text": "這就帶出一種標準格式，表示接下來要作一項哈拉卡（Halakhah）的裁決，也就是猶太教的宗教裁決。保羅拉比的裁決是："
+        },
+        {
+          "id": "r19-17-4",
+          "type": "quote",
+          "text": "神若站在我們這一邊，誰能敵擋我們？"
+        },
+        {
+          "id": "r19-17-5",
+          "type": "paragraph",
+          "text": "這就是他的結論。他的裁決。再聽一遍："
+        },
+        {
+          "id": "r19-17-6",
+          "type": "quote",
+          "text": "神若站在我們這一邊，誰能敵擋我們？"
+        },
+        {
+          "id": "r19-17-7",
+          "type": "paragraph",
+          "text": "「我們」是誰？他一直在跟誰說話？神究竟站在誰這一邊？保羅這一路說下來，有哪一處把這件事當成頭等大事，說一般人都在反對信徒，不管是猶太信徒還是外邦信徒，所以保羅要設法說服他們，神站在你們這一邊，別擔心人家怎麼說你們？根本沒有。"
+        },
+        {
+          "id": "r19-17-8",
+          "type": "paragraph",
+          "text": "事實上，就算有甚麼反對的聲音，雖然我們在《羅馬書》裡還沒找到這樣的例子，那也是來自猶太人，並非來自外邦人，而且矛頭特別指向保羅，認為他是個挑起事端的人。"
+        },
+        {
+          "id": "r19-17-9",
+          "type": "paragraph",
+          "text": "所以，按我們剛才談的，「我們」就是保羅和他的猶太弟兄，正如他在第七章開頭所說的。保羅要論證的是這一點。神若站在祂自己所揀選的子民這一邊，也就是保羅所說的「我們」這一邊，那麼顯而易見，神過去沒有、將來也不會棄絕祂的子民。祂既然支持他們，怎麼會棄絕他們？這就是他的意思。聽起來就這麼簡單，說的就是這個。"
+        },
+        {
+          "id": "r19-17-10",
+          "type": "paragraph",
+          "text": "事實上，到了《羅馬書》第九到十一章，我們會看見保羅代表神，極力為以色列辯護。因為有人會提出這樣的指控，既然以色列拒絕了自己的彌賽亞，神就決定棄絕以色列。"
+        },
+        {
+          "id": "r19-17-11",
+          "type": "paragraph",
+          "text": "順帶一提，在我們讀那幾章以前，先得說明，無論歷史上還是聖經裡，都沒有證據顯示，那個時候外邦信徒中已經出現甚麼大規模、甚至稱得上有分量的抗議，主張因為大部分以色列人拒絕了自己的彌賽亞，猶太人就不該再被視為神的子民。"
+        },
+        {
+          "id": "r19-17-12",
+          "type": "paragraph",
+          "text": "事情是這樣的。外邦人被接納進來，又有分於神與以色列所立的諸約，這本身就極有爭議。保羅預見這樣的指控遲早一定會冒出來。所以他現在就要處理，先把這個指控駁回去。"
+        },
+        {
+          "id": "r19-17-13",
+          "type": "paragraph",
+          "text": "正如保羅接下來要論證的，神揀選以色列作祂的選民，作祂所揀選的人，這項揀選神過去沒有撤銷，將來也不會撤銷，永遠都不會撤銷。任何權勢、任何執政者、任何人間的君王，都沒有權柄，也沒有能力這樣做。"
+        },
+        {
+          "id": "r19-17-14",
+          "type": "paragraph",
+          "text": "可是，你猜怎麼著？到了第四世紀，羅馬教會的主教竟然認定自己可以宣告，教會已經取代了以色列。直到今天，基督教仍有很大一部分人宣稱，神已經撤銷了對以色列的揀選，用外邦人的教會取代了以色列。"
+        },
+        {
+          "id": "r19-17-15",
+          "type": "paragraph",
+          "text": "你看，問題在這裡。保羅雖然直接對以色列說話，這些原則同時也全都適用於信徒。從屬靈的角度說，蒙救贖的以色列和信徒，無論猶太人、外邦人，基本上都屬於同一群人。我們蒙同一位彌賽亞拯救。我們都在同樣的諸約之下。同樣的預言應驗在我們身上。"
+        },
+        {
+          "id": "r19-17-16",
+          "type": "paragraph",
+          "text": "保羅會在第九、十、十一章花相當多的篇幅談這個複雜的問題。這件事複雜到信徒當中許多宗派很難達成共識。我一直主張，真正的癥結在於不了解第一世紀的猶太教和猶太文化。接下來幾個星期，我們要下功夫把這件事理清楚。"
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "為「我們眾人」捨了兒子",
+      "englishTitle": "The Son given up for us all",
+      "start": "50:40",
+      "end": "52:38",
+      "timestamp": "50:40–52:38",
+      "en": "Well, verse 32 seems to be Paul widening his scope now back to being back to including gentile believers because he says Romans 8:32, he who did not spare even his own son but gave him up on behalf of us all. Is it possible that having given us a son, he would not give us everything else too? By saying us all, the ind the indication is he's no longer speaking mainly to his Jewish brothers. And he makes it clear by saying us all that regardless of racial or ethnic heritage, God giving up his only son shows that his love extends to everyone, not just to Jews. Thus reckons Paul, if God is willing to do all that, he's not suddenly going to throw in the towel and reverse course. He's not going to send his son to the cross and then turn around and punish here meaning to condemn those who his son died to save. So the meaning of the statement of verse 35 that asks us who will separate us from the love of Christ and then is followed with a list of hypothetical circumstances that theoretically could be the cause of separating believers from Messiah's love. Trouble, hardship, persecution, hunger, poverty, danger, war. is that while all these listed circumstances could certainly happen to a believer, neither the Messiah nor his father will pull back their love and be the cause of the separation.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-18-1",
+          "type": "paragraph",
+          "text": "到了第三十二節，保羅似乎又把範圍擴大，把外邦信徒也包括進來了。因為他在《羅馬書》八章三十二節說："
+        },
+        {
+          "id": "r19-18-2",
+          "type": "quote",
+          "text": "祂連自己的兒子都沒有留下，為我們眾人把祂交了出去。既然賜給我們一個兒子，難道還會不把其餘的一切也賜給我們嗎？"
+        },
+        {
+          "id": "r19-18-3",
+          "type": "paragraph",
+          "text": "他用「我們眾人」（us all）這個說法，表示他已經不再主要對自己的猶太弟兄說話。他說「我們眾人」，就把這件事說得很明白了。無論種族或族裔背景如何，神捨了自己的獨生子，表明祂的愛延伸到每一個人，絕不限於猶太人。"
+        },
+        {
+          "id": "r19-18-4",
+          "type": "paragraph",
+          "text": "所以保羅推論，神既然願意做到這個地步，就不會突然撒手不幹，掉頭走回去。祂不會先差祂兒子上十字架，然後轉過身來懲罰那些祂兒子為救他們而死的人。這裡「懲罰」的意思就是定罪。"
+        },
+        {
+          "id": "r19-18-5",
+          "type": "paragraph",
+          "text": "所以第三十五節問我們："
+        },
+        {
+          "id": "r19-18-6",
+          "type": "quote",
+          "text": "誰能使我們與基督的愛隔絕？"
+        },
+        {
+          "id": "r19-18-7",
+          "type": "paragraph",
+          "text": "接著列出一連串假設的情況，理論上可能使信徒與彌賽亞的愛隔絕的情況。患難、困苦、迫害、飢餓、貧窮、危險、戰爭。這句話的意思是，這些列出來的事，信徒確實樣樣都可能碰上，可是彌賽亞和祂的父都不會收回自己的愛，造成這種隔絕。"
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "title": "《詩篇》四十四篇的待宰之羊",
+      "englishTitle": "Sheep for slaughter in Psalm 44",
+      "start": "52:38",
+      "end": "53:55",
+      "timestamp": "52:38–53:55",
+      "en": "Paul then quotes scripture to support his doctrine. For your sake, we are being put to death all day long. We are considered sheep to be slaughtered. Now, this passage is from Psalm 44. towards verse 23. And it is about Israel being persecuted by her enemies and exiled to the nations yet remaining faithful to God's covenant under the harshest of circumstances. Thus, the psalm writer is appear appealing to God to come and deliver his people from their tribulation. This is to back up what he has just said about trouble, hardship, war, etc. of itself. itself not being able to separate God from his chosen people. And since believers have now been included as among God's elect, then this is to say that hardships and persecutions are nothing new for those who love God and that we can not only withstand it when it happens, we ought to expect it to happen. Shouldn't surprise us. Paul does not own a pair of rosecoled glasses.",
+      "images": [],
+      "translatorNotes": [
+        "此句在《和合本》為詩 44:22，希伯來文編號為 44:23。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-19-1",
+          "type": "paragraph",
+          "text": "接著保羅引用聖經，支持他的教導："
+        },
+        {
+          "id": "r19-19-2",
+          "type": "quote",
+          "text": "為了你的緣故，我們終日被置於死地，人把我們看作待宰的羊。"
+        },
+        {
+          "id": "r19-19-3",
+          "type": "paragraph",
+          "text": "這段話出自《詩篇》四十四篇，大約在第二十三節。說的是以色列遭仇敵迫害，被放逐到列國，卻在最嚴酷的環境裡仍然忠於神的約。因此，詩人向神呼求，求祂來救祂的子民脫離患難。"
+        },
+        {
+          "id": "r19-19-4",
+          "type": "paragraph",
+          "text": "這是為了印證保羅剛說的話。患難、困苦、戰爭等等，這些事本身，單憑這些事，不能使神與祂的選民隔絕。如今信徒也已經被列在神的選民當中，這就是說，對愛神的人來講，艱難和迫害根本不是甚麼新鮮事。事情臨到，我們不但承受得住，還應當預料到它會臨到。不該覺得意外。保羅可沒有一副玫瑰色的眼鏡。"
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "title": "外在的力量與我們自己的選擇",
+      "englishTitle": "Outside forces and our own choices",
+      "start": "53:55",
+      "end": "56:20",
+      "timestamp": "53:55–56:20",
+      "en": "Thus to end this long line of thought that began with Romans 7:1 and concludes with Romans 8:39, Paul says, \"In conclusion, nothing dead, nothing alive, not God's own loyal spiritual beings like angels, nothing that currently exists, nothing that will ever exist by any means. No type of wicked spiritual force or power that refuses to take direction from God. Nothing that God will create by means of his own will. None of this will be able to snatch us away from God's love shown through his Messiah. That is comfort, people. That is comfort. Paul is fully convinced that neither God nor anything whatsoever can stand between us and him. But notice all of these things that theoretically could but won't be able to separate us from God's love are external to us. You notice that it's external to us, completely out of our control. Also notice that there's never an implication that as believers, we've lost our freedom, our freedom of thought, freedom of our bodies, freedom of our choices. That once saved, we are somehow blocked by God from walking away from his love at our own choosing. In fact, a dire warning. Some passages earlier in Romans 8, Paul says this in Romans 8:12 and 13. So then, brothers, we don't owe a thing to our old nature that would require us to live according to our old nature. For if you live according to your old nature, you will die. But if by spirit you keep putting to death the practices of the body, you will live. We'll take up Romans chapter 9 next time.",
+      "images": [],
+      "translatorNotes": [
+        "開頭是講道中對經文的重述。請與前面 11:10 起的讀經段落對照。"
+      ],
+      "blocks": [
+        {
+          "id": "r19-20-1",
+          "type": "paragraph",
+          "text": "這一長串思路從《羅馬書》七章一節開始，到八章三十九節結束。保羅這樣收尾："
+        },
+        {
+          "id": "r19-20-2",
+          "type": "quote",
+          "text": "總而言之，沒有一樣死的東西，沒有一樣活的東西，連神自己那些忠於祂的靈界受造者，像天使，也不能。現在存在的一切，將來無論以甚麼方式出現的一切，任何拒絕聽從神指揮的邪惡靈界勢力或權能，神憑自己旨意所要創造的任何事物，這一切都不能把我們從神藉著祂的彌賽亞所顯明的愛裡奪走。"
+        },
+        {
+          "id": "r19-20-3",
+          "type": "paragraph",
+          "text": "各位，這就是安慰。這就是安慰！保羅深信，無論是神自己，還是任何事物，都不會阻隔在我們和祂之間。"
+        },
+        {
+          "id": "r19-20-4",
+          "type": "paragraph",
+          "text": "不過，請留意，這一切理論上可能、實際上卻無法使我們與神的愛隔絕的事物，都在我們自身以外。你注意到了嗎？都在我們之外，完全不在我們的掌控之中。"
+        },
+        {
+          "id": "r19-20-5",
+          "type": "paragraph",
+          "text": "還要留意，這裡從來沒有暗示，我們作了信徒，就失去了自由，失去了思想的自由、身體的自由、選擇的自由。也從來沒有暗示，我們一旦得救，神就會用某種方式攔著我們，使我們無法自己選擇離開祂的愛。"
+        },
+        {
+          "id": "r19-20-6",
+          "type": "paragraph",
+          "text": "事實上，這裡有個非常嚴厲的警告。在《羅馬書》第八章稍早幾段，保羅在八章十二、十三節這樣說："
+        },
+        {
+          "id": "r19-20-7",
+          "type": "quote",
+          "text": "所以，弟兄們，我們一點也不欠舊本性甚麼，沒有義務非照著舊本性生活不可。你們若照著舊本性生活，就會死。但你們若靠著聖靈，不斷把身體的種種行為治死，就會活。"
+        },
+        {
+          "id": "r19-20-8",
+          "type": "paragraph",
+          "text": "下次我們要開始研讀《羅馬書》第九章。"
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "title": "片尾資訊",
+      "englishTitle": "Closing announcement",
+      "start": "56:20",
+      "end": "56:31",
+      "timestamp": "56:20–56:31",
+      "en": ">> For more teachings of real Bible study and to rediscover God's word with Tom Bradford, visit Torah class today on the web, streaming TV, or download the Torah class mobile app.",
+      "images": [],
+      "translatorNotes": [],
+      "blocks": [
+        {
+          "id": "r19-21-1",
+          "type": "paragraph",
+          "text": "想收看更多扎實研讀聖經的教導，跟湯姆・布拉德福德（Tom Bradford）一起重新發現神的話，今天就請造訪 Torah Class 網站、透過串流電視收看，或下載 Torah Class 行動應用程式。"
+        }
+      ]
+    }
+  ]
+}
