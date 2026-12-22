@@ -1,5 +1,9 @@
-const CACHE = 'sermon-library-v28';
+const CACHE = 'sermon-library-v29';
 const NEW_LESSONS = [
+  "./data/romans-23.json",
+  "./source/romans-23/Romans-23-zh-Hant.md",
+  "./source/romans-23/english-transcript.txt",
+  "./source/romans-23/original-transcript.txt",
   "./data/romans-22.json",
   "./source/romans-22/Romans-22-zh-Hant.md",
   "./source/romans-22/english-transcript.txt",
